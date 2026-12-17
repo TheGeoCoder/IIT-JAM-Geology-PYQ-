@@ -2,7 +2,7 @@
 // Leave a URL empty to reserve its place without creating a broken link.
 export const creator = {
   name: "Muhammed Jasim",
-  portfolio: "",
+  portfolio: "https://thegeocoder.vercel.app/",
   social: {
     LinkedIn: "https://www.linkedin.com/in/muhammed-jasim-3b404b303/",
     GitHub: "https://github.com/TheGeoCoder",
