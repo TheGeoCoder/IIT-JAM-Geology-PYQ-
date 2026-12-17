@@ -15,6 +15,7 @@ scripts/*.sql
 scripts/*.py
 scripts/*.mjs
 docs/
-tests/
+# Keep app/tests/page.tsx, which serves the Mock Tests library.
+*.test.mjs
 README.md
 AGENTS.md

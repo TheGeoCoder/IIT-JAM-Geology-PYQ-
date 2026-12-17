@@ -33,7 +33,14 @@ async function check(path, status, body) {
 for (const path of ["/", "/tests", "/mock?year=2025", "/preview?year=2005",
   "/topics", "/lab", "/feedback", "/privacy", "/admin"]) {
   const page = await check(path, 200);
-  assert.match(await page.text(), /<title>[^<]*Strata/i, path);
+  const html = await page.text();
+  assert.match(html, /<title>[^<]*Strata/i, path);
+  if (path === "/tests") {
+    for (let year = 2005; year <= 2025; year++) {
+      const href = `/${year < 2015 ? "preview" : "mock"}?year=${year}`;
+      assert.ok(html.includes(`href="${href}"`), `Missing paper link: ${href}`);
+    }
+  }
 }
 for (const path of [diagrams[0], diagrams.at(-1)]) {
   const image = await check(path, 200);
