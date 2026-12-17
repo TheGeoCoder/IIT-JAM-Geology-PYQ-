@@ -58,7 +58,7 @@ nav a[aria-current]::after { content: ""; position: absolute; inset: auto 0 0; b
 .hero { isolation: isolate; overflow: hidden; position: relative; background: var(--hero); padding-block: clamp(56px, 5.2vw, 88px); }
 .landscape {
   position: absolute; z-index: -1; inset: 0 0 0 auto; width: min(81%, 1500px);
-  background: url(/art/himalaya.webp) right 12% / cover no-repeat;
+  background: url(/art/hendrik-cornelissen--qrcOR33ErA-unsplash.jpg) right 12% / cover no-repeat;
   mask-image: linear-gradient(to right,transparent 4%,#0002 21%,#000 48%);
   transform-origin: right center; animation: approach 1.6s ease-out both;
 }
