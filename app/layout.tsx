@@ -7,6 +7,7 @@ import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
 import { Suspense } from "react";
 import { Usage } from "@/components/usage";
+import { Analytics } from "@vercel/analytics/next";
 
 export const metadata: Metadata = {
   title: { default: "Strata — IIT JAM Geology Mock Tests", template: "%s | Strata" },
@@ -25,6 +26,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Suspense fallback={null}><Usage /></Suspense>
         <main id="main">{children}</main>
         <Footer />
+        <Analytics />
       </body>
     </html>
   );
