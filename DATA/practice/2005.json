@@ -1,0 +1,1164 @@
+[
+  {
+    "id": "jam-gg-2005-001",
+    "year": 2005,
+    "questionNumber": 1,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The incorrectly matched pair among the following is",
+    "options": {
+      "A": "forsterite — orthosilicate",
+      "B": "augite — double chain silicate",
+      "C": "biotite — sheet silicate",
+      "D": "orthoclase — framework silicate"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q001.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Mineral identification",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-002",
+    "year": 2005,
+    "questionNumber": 2,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Of the following, pick the mineral that is not associated with pegmatites",
+    "options": {
+      "A": "Mica",
+      "B": "Emerald",
+      "C": "Feldspar",
+      "D": "Kyanite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q002.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Mineral identification",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-003",
+    "year": 2005,
+    "questionNumber": 3,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The lithosphere of the earth is made up of",
+    "options": {
+      "A": "crust",
+      "B": "crust and upper mantle",
+      "C": "crust and part of the upper mantle",
+      "D": "upper mantle"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q003.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Earth systems",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-004",
+    "year": 2005,
+    "questionNumber": 4,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The continuous line on a folded surface connecting points of maximum curvature is known as the",
+    "options": {
+      "A": "axis",
+      "B": "axial trace",
+      "C": "hinge line",
+      "D": "crest"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q004.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Folds",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-005",
+    "year": 2005,
+    "questionNumber": 5,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Vertebrate fossils are most important for the study of the",
+    "options": {
+      "A": "Intratrappean beds",
+      "B": "Gondwana rocks",
+      "C": "Siwalik rocks",
+      "D": "Zewan beds"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q005.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Vertebrate palaeontology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-006",
+    "year": 2005,
+    "questionNumber": 6,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Varves are typical products of",
+    "options": {
+      "A": "flood planes",
+      "B": "periglacial lakes",
+      "C": "coastal lagoons",
+      "D": "coal basins"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q006.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Landforms and surface processes",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-007",
+    "year": 2005,
+    "questionNumber": 7,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Supergene sulfide enrichment occurs",
+    "options": {
+      "A": "below the water table",
+      "B": "above the water table",
+      "C": "at depths independent of water table",
+      "D": "both above and below the water table"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q007.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Ore genesis",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-008",
+    "year": 2005,
+    "questionNumber": 8,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "A mineral has steel-grey colour, metallic lusture, two sets of perfect octahedral cleavage and very high specific gravity. The mineral is",
+    "options": {
+      "A": "galena",
+      "B": "magnetite",
+      "C": "molybdenite",
+      "D": "barite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q008.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Physical properties",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-009",
+    "year": 2005,
+    "questionNumber": 9,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Artesian condition results when the",
+    "options": {
+      "A": "water table is perched",
+      "B": "aquifer is unconfined",
+      "C": "piezometric surface is above ground level",
+      "D": "watertable is above ground level"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q009.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Geological applications",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-010",
+    "year": 2005,
+    "questionNumber": 10,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The Devonian marker horizon in the Himalayas is known as",
+    "options": {
+      "A": "Lipak Formation",
+      "B": "Muth Quartzite",
+      "C": "Po Formation",
+      "D": "Syringothyris Limestone"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q010.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Indian stratigraphy",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-011",
+    "year": 2005,
+    "questionNumber": 11,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "If a crystal face has Weiss parameters of la, 2b, 1/2 c, its Miller indices will be",
+    "options": {
+      "A": "124",
+      "B": "214",
+      "C": "421",
+      "D": "412"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q011.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Crystallography",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-012",
+    "year": 2005,
+    "questionNumber": 12,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Among the following, commercial asbestos is",
+    "options": {
+      "A": "cristobalite",
+      "B": "chrysotile",
+      "C": "cryolite",
+      "D": "chaistolite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q012.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Mineral resources",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-013",
+    "year": 2005,
+    "questionNumber": 13,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Exsolution texture results from",
+    "options": {
+      "A": "eutectic crystallization",
+      "B": "phase separation in the solid state",
+      "C": "crystallization following phase separation",
+      "D": "replacement"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q013.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Igneous petrology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-014",
+    "year": 2005,
+    "questionNumber": 14,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "When crystals are in equilibrium with their coexisting melt in the bi-component albite- anorthite system, the CalNa ratio of crystals will at all times be",
+    "options": {
+      "A": "higher than that of coexisting melt",
+      "B": "lower than that of coexisting melt",
+      "C": "same as that of coexisting melt",
+      "D": "same as that of the initial melt"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q014.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Igneous petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-015",
+    "year": 2005,
+    "questionNumber": 15,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "A river that maintains its course by valley deepening during uplift is termed",
+    "options": {
+      "A": "subsequent",
+      "B": "insequent",
+      "C": "consequent",
+      "D": "antecedent"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q015.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Fluvial processes",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-016",
+    "year": 2005,
+    "questionNumber": 16,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Among the following the glacial landform is",
+    "options": {
+      "A": "hanging valley",
+      "B": "bajada",
+      "C": "monadnock",
+      "D": "blind valley"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q016.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Glacial landforms",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-017",
+    "year": 2005,
+    "questionNumber": 17,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Match the following (i) myrmekite (a) augite grains enclosed by laths of plagioclase (ii) perthite (b) intergrowth of quartz and K-feldspar (iii) graphic (c) vermicular quartz in plagioclase (iv) ophitic (d) intergrowth of albite in K-feldspar i —c, ii — d, 111 — a, iv — b",
+    "options": {
+      "A": "i – c, ii – d, iii – a, iv – b",
+      "B": "i – c, ii – d, iii – b, iv – a",
+      "C": "i – c, ii – b, iii – d, iv – a",
+      "D": "i – b, ii – d, iii – c, iv – a"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q017.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Sedimentary petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-018",
+    "year": 2005,
+    "questionNumber": 18,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Character of sutures is the sole criterion for recognizing the evolution of ammonoids during the",
+    "options": {
+      "A": "Early Paleozoic Periods",
+      "B": "Late Paleozoic Periods",
+      "C": "Mesozoic Era",
+      "D": "Cenozoic Era"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q018.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-019",
+    "year": 2005,
+    "questionNumber": 19,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Nonconformity can be recognized by occurrence of",
+    "options": {
+      "A": "contact effect below and above the plane of unconformity",
+      "B": "pebbles of non-sedimentary rock over the plane of unconformity",
+      "C": "paraconformable bedding planes",
+      "D": "angular discordance at the plane of unconformity"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q019.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Unconformities",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-020",
+    "year": 2005,
+    "questionNumber": 20,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "A metamorphic rock has garnet and omphacite. The metamorphic facies of the rock is",
+    "options": {
+      "A": "greenschist",
+      "B": "granulite",
+      "C": "amphibolite",
+      "D": "eclogite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q020.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Metamorphic petrology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-021",
+    "year": 2005,
+    "questionNumber": 21,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "As index fossils, brachiopods were important during the",
+    "options": {
+      "A": "Late Cretaceous",
+      "B": "Middle Jurassic",
+      "C": "Early Jurassic",
+      "D": "Late Paleozoic"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q021.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-022",
+    "year": 2005,
+    "questionNumber": 22,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The presence of a pallial sinus in a bivalve shell indicates its",
+    "options": {
+      "A": "infaunal habitat",
+      "B": "epifaunal habitat",
+      "C": "planktonic habitat",
+      "D": "pelagic habitat"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q022.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-023",
+    "year": 2005,
+    "questionNumber": 23,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The 010 section of a monoclinic mineral necessarily shows",
+    "options": {
+      "A": "inclined extinction",
+      "B": "straight extinction",
+      "C": "symmetric extinction",
+      "D": "undulose extinction"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q023.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Mineral identification",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-024",
+    "year": 2005,
+    "questionNumber": 24,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "For the construction of a gravity dam choose the most favorable geological condition of the following",
+    "options": {
+      "A": "Strata dipping downstream in narrow valley",
+      "B": "Strata dipping upstream in wide valley",
+      "C": "Strata dipping downstream in wide valley",
+      "D": "Strata dipping upstream in narrow valley"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q024.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Engineering geology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-025",
+    "year": 2005,
+    "questionNumber": 25,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Of the following features, one that is not useful in determination of the order of superposition is",
+    "options": {
+      "A": "truncated cross-bedding",
+      "B": "graded bedding",
+      "C": "mud-cracks",
+      "D": "current ripples"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q025.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Rocks and their origins",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-026",
+    "year": 2005,
+    "questionNumber": 26,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The explored part of the Moon consists dominantly of",
+    "options": {
+      "A": "basalts and anorthosites",
+      "B": "basalts",
+      "C": "basalts and granites",
+      "D": "basalts and andesites"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q026.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Solar system",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-027",
+    "year": 2005,
+    "questionNumber": 27,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Reversal of magnetic polarity in strips of ocean floor basalt parallel to ridge axis, results due to",
+    "options": {
+      "A": "bimodal volcanism",
+      "B": "seafloor spreading",
+      "C": "transform faults",
+      "D": "alteration of seafloor basalt"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q027.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Plate tectonics",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-028",
+    "year": 2005,
+    "questionNumber": 28,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The amplitude of seismic waves in an earthquake of magnitude 2 on the Richter scale is larger than that of an earthquake of magnitude 1 by",
+    "options": {
+      "A": "100 times",
+      "B": "10 times",
+      "C": "2 times",
+      "D": "1000 times"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q028.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Geophysics",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-029",
+    "year": 2005,
+    "questionNumber": 29,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "In a sequence of layered rock, the bedding plane indicates a single minor period of",
+    "options": {
+      "A": "erosion",
+      "B": "sublevation",
+      "C": "non-deposition or scour",
+      "D": "peneplanation"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q029.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Structural geometry",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-030",
+    "year": 2005,
+    "questionNumber": 30,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "When the minimum principal stress (63) is vertical, the resultant fault is a",
+    "options": {
+      "A": "strike-slip fault",
+      "B": "oblique-slip fault",
+      "C": "thrust",
+      "D": "normal fault"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q030.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Faults and shear zones",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-031",
+    "year": 2005,
+    "questionNumber": 31,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) Draw the contour maps of valleys showing the traces of outcrops indicating beds dipping downstream at an angle (i) greater than the valley gradient, (ii) less than the valley gradient. (b) Three drill holes X, Y and Z intersect a marker horizon at 945 m, 595 m and 445 m, respectively. The locations of the drill holes X, Y and Z are given below. Drill holes Y and Z are located due north and N 300 E, respectively, from X. Make necessary constructions to determine the (i) strike of marker horizon, and (ii) amount and direction of the dip of marker horizon. 200 m",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q031.webp",
+    "sourcePages": [
+      8
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Geological maps and sections",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-032",
+    "year": 2005,
+    "questionNumber": 32,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) (i) Give typical mineral assemblage of pelitic rocks of the amphibolite facies, (3) a (ii) list the Barrovian metamorphic in order of increasing P and T, and (3) zones (iii) list three agents responsible for metamorphism. (3) (b) Distinguish between schsitosity and gneissosity. (6)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q032.webp",
+    "sourcePages": [
+      9
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Metamorphic petrology",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-033",
+    "year": 2005,
+    "questionNumber": 33,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) (i) The average density of the earth's crust is 2.8. Determine the lithostatic pressure (in kbar) at a depth of IO km (given, g 9.81 m/sec2, I bar 105 P a). (3) = = (ii) Differentiate between fault scarp and fault line scarp. (6) (b) An igneous rock has 47.5% quartz, 28.5% K-feldspar, 19% plagioclase, and 5% accessory minerals. Plot this composition in the ternary diagram given below. Suggest a name for the rock. (6) QZ AVAVAVAVA AVAVAVAVAVA AVAVAVAVAVAVA AVAVAVAVAVAVAVA AVAVAVAVAVAVAVAVA• K-felsp mag.",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q033.webp",
+    "sourcePages": [
+      10
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Geophysics",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-034",
+    "year": 2005,
+    "questionNumber": 34,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) (i) Where the located trilobite cephalon with facial suture? are eyes on a (ii) What happens when there is facial suture in trilobite cephalon? no a (b) Name the commonly occurring longitudinal and transverse skeletal of structures anthozoan skeletons. (9)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q034.webp",
+    "sourcePages": [
+      11
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-035",
+    "year": 2005,
+    "questionNumber": 35,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) Name the factors that control the depth of the baselevel of erosion in submarine a profile the continental shelf. (6) across (b) Define extinction, extermination and asylum of organisms in geological (9) past.",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q035.webp",
+    "sourcePages": [
+      12
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Weathering and erosion",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-036",
+    "year": 2005,
+    "questionNumber": 36,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "\"observed\" and \"inferred\" units in stratigraphy. (6) 36. (a) Give example each for one Fenestella Shale, (ii) Uttatur Group, and (iii) Spiti Shale. (b) State the of (i) ages",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q036.webp",
+    "sourcePages": [
+      13
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Geological time scale",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-037",
+    "year": 2005,
+    "questionNumber": 37,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) Name the (i) oldest of rock within group the Dharwar Supergroup of South India that includes of the primordial some remnants crust, (ii) Permian of rocks of the group Damodar-Son-Narbada graben, and (iii) Cretaceous-Tertiary volcano-sedimentary of the Peninsular India. sequence (9) (b) Name two Indian Mesozoic successions where ammonoids have been used for detailed biozonation. (6)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q037.webp",
+    "sourcePages": [
+      14
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Indian stratigraphy",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-038",
+    "year": 2005,
+    "questionNumber": 38,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) Distinguish between flysch and molasse in the context of an orogen. (b) (i) Name the chief orthochemical components of both matrix and in carbonate cement rocks, (ii) sandstone has high (>25%) feldspathic content. Name the rock. (3 a 3 3) + +",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q038.webp",
+    "sourcePages": [
+      15
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Sedimentary petrology",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-039",
+    "year": 2005,
+    "questionNumber": 39,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) (i) What is hydrothermal deposit? a (ii) Give three possible of hydrothermal fluids. sources (iii) Briefly state two important diagnostic features of hydrothermal deposits. (b) What gossans? Mention the significance of their are occurrence.",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q039.webp",
+    "sourcePages": [
+      16
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Ore genesis",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-040",
+    "year": 2005,
+    "questionNumber": 40,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) (i) What is the principal of aluminium and what is its broad chemical/ ore mineralogical composition? (ii) State the mechanism of formation of such in nature. ores (iii) Mention the parent rock, climatic and topographic controls formation of these on ores. (b) What \"orthomagmatic\" deposits? Describe briefly two orthomagmatic are processes leading to deposits. ore",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q040.webp",
+    "sourcePages": [
+      17
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Ore deposits",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-041",
+    "year": 2005,
+    "questionNumber": 41,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "In the figure representing the T-X phase diagram of the albite orthoclase system (given — below) (i) Identify the nature of lines LI 102 and L3 (ii) label the fields X and Y in terms of , , phases present in the system and identify the nature of point Q, and (iii) trace the crystallization path of a melt (in terms of T and composition) of initial composition P up to 7000C. 1200 x 1000 1-2 800 Or",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q041.webp",
+    "sourcePages": [
+      18
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Phase equilibria",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-042",
+    "year": 2005,
+    "questionNumber": 42,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) (i) When observed under crossed nicols, of grain quartz remains dark 3600 a on rotation of the stage explain. - (ii) Why is quartz called positive uniaxial mineral? a (b) Explain the procedure of determination of sign of uniaxial minerals using length— a slow quartz wedge. (9)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q042.webp",
+    "sourcePages": [
+      19
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Optical mineralogy",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-043",
+    "year": 2005,
+    "questionNumber": 43,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "The figure below is the geological cross-section of an area comprising metasedimentary (A), two sedimentary sequences (B & C), batholith (D), dykes (E & F), and sequences features I, II, III and I V. State the (i) nature of breaks in stratigraphic record, (ii) sequence of igneous activity, (iii) nature and sequence of structural disturbance, and (iv) complete geological succession in the order of younging. O O 11 11",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q043.webp",
+    "sourcePages": [
+      20
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Geological maps and sections",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2005-044",
+    "year": 2005,
+    "questionNumber": 44,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) Draw cross-section of the interior of the earth and a identify at least three different discontinuities. (9) (b) Distinguish between 'spheroid' and 'geoid'. (6)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2005/q044.webp",
+    "sourcePages": [
+      21
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Geophysics",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  }
+]

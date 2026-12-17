@@ -1,0 +1,127 @@
+[
+  {
+    "id": "jam-gg-2020-011",
+    "year": 2020,
+    "questionNumber": 11,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Hardness of groundwater is determined by",
+    "options": {
+      "A": "Mohs’ scale of hardness",
+      "B": "concentrations of calcium and magnesium",
+      "C": "Bernoulli equation",
+      "D": "Darcy’s law"
+    },
+    "correctAnswer": "B",
+    "explanation": "Dissolved calcium and magnesium ions account for most groundwater hardness. The Mohs scale measures how readily a mineral can be scratched.",
+    "explanationStatus": "AI-generated",
+    "topic": "Applied Geology",
+    "subtopic": "Groundwater chemistry",
+    "difficulty": "Easy",
+    "hasImage": false
+  },
+  {
+    "id": "jam-gg-2020-033",
+    "year": 2020,
+    "questionNumber": 33,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "Which of the following is/are correctly matched?",
+    "options": {
+      "A": "Dendritic drainage pattern – uniform substrate and gentle slope",
+      "B": "Trellis drainage pattern – parallel valleys and ridges",
+      "C": "Radial drainage pattern – uniform flat topography",
+      "D": "Rectangular drainage pattern – joints and faults"
+    },
+    "correctAnswer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Dendritic streams branch over fairly uniform rock. Trellis streams follow parallel valleys, and rectangular channels turn along intersecting fractures. Radial streams flow away from a central high such as a volcanic cone, so C is incorrect.",
+    "explanationStatus": "AI-generated",
+    "topic": "Geomorphology",
+    "subtopic": "Drainage patterns",
+    "difficulty": "Medium",
+    "hasImage": false
+  },
+  {
+    "id": "jam-gg-2021-031",
+    "year": 2021,
+    "questionNumber": 31,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "Fossils from which of the following invertebrate classes show pentameral symmetry?",
+    "options": {
+      "A": "Echinoidea",
+      "B": "Anthozoa",
+      "C": "Cephalopoda",
+      "D": "Trilobita"
+    },
+    "correctAnswer": [
+      "A"
+    ],
+    "alternativeAnswers": [
+      [
+        "A",
+        "B"
+      ]
+    ],
+    "explanation": "Echinoids typically have five ambulacral areas arranged around the body. The supplied key accepts A alone or A and B together. It gives no explanation for accepting B in combination with A.",
+    "explanationStatus": "AI-generated",
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate symmetry",
+    "difficulty": "Medium",
+    "hasImage": false
+  },
+  {
+    "id": "jam-gg-2020-043",
+    "year": 2020,
+    "questionNumber": 43,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "In the block diagram, the net slip (=100 m) is resolved into strike slip (s) and dip slip (d) components. The value (in m, correct to two decimal places) of “s” is ____",
+    "options": null,
+    "correctAnswer": {
+      "min": 86.0,
+      "max": 87.0
+    },
+    "explanation": "The diagram shows a 30° angle between the net slip and the strike direction. The strike component is the adjacent side of the right triangle, so s = 100 × cos(30°) = 86.60 m to two decimal places.",
+    "explanationStatus": "AI-generated",
+    "topic": "Structural Geology",
+    "subtopic": "Fault slip components",
+    "difficulty": "Medium",
+    "hasImage": true,
+    "imageUrl": "/images/questions/2020/q043.jpg"
+  },
+  {
+    "id": "jam-gg-2019-047",
+    "year": 2019,
+    "questionNumber": 47,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "The difference between Si/O ratios of K-feldspar and olivine is _________ (answer in two decimal places).",
+    "options": null,
+    "correctAnswer": {
+      "min": 0.25,
+      "max": 0.25
+    },
+    "alternativeAnswers": [
+      {
+        "min": 0.12,
+        "max": 0.13
+      }
+    ],
+    "explanation": "K-feldspar (KAlSi₃O₈) has a Si/O ratio of 3/8. Olivine ((Mg,Fe)₂SiO₄) has a ratio of 1/4. The difference is 0.125, within the accepted interval 0.12–0.13. The key also accepts 0.25 as a separate value.",
+    "explanationStatus": "AI-generated",
+    "topic": "Mineralogy",
+    "subtopic": "Silicate mineral chemistry",
+    "difficulty": "Medium",
+    "hasImage": false
+  }
+]

@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IIT JAM Geology (GG) mock questions, 2015 onward",
+  "description": "A full paper or a subset. Earlier written papers belong in DATA/practice.",
+  "type": "array",
+  "minItems": 1,
+  "uniqueItems": true,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id", "year", "questionNumber", "section", "type", "marks",
+      "questionText", "options", "correctAnswer", "explanation", "explanationStatus",
+      "topic", "subtopic", "difficulty", "hasImage"
+    ],
+    "properties": {
+      "id": { "type": "string", "pattern": "^jam-gg-[0-9]{4}-[0-9]{3}$" },
+      "year": { "type": "integer", "minimum": 2015 },
+      "questionNumber": { "type": "integer", "minimum": 1, "maximum": 60 },
+      "section": { "enum": ["A", "B", "C"] },
+      "type": { "enum": ["MCQ", "MSQ", "NAT"] },
+      "marks": { "enum": [1, 2] },
+      "questionText": { "$ref": "#/$defs/text" },
+      "options": { "description": "A-D for choice questions, null for NAT." },
+      "correctAnswer": { "description": "A letter, complete selection, inclusive interval or an explicit marks-to-all decision." },
+      "alternativeAnswers": {
+        "description": "Other complete answers accepted by the key. Never merge disjoint ranges or MSQ selections.",
+        "type": "array", "minItems": 1, "uniqueItems": true
+      },
+      "explanation": { "anyOf": [{ "$ref": "#/$defs/text" }, { "type": "null" }] },
+      "explanationStatus": { "enum": ["AI-generated", "Reviewed", "Pending"] },
+      "topic": {
+        "enum": [
+          "The Planet Earth", "Geomorphology", "Structural Geology",
+          "Palaeontology", "Stratigraphy", "Mineralogy", "Petrology",
+          "Economic Geology", "Applied Geology"
+        ]
+      },
+      "subtopic": { "$ref": "#/$defs/text" },
+      "difficulty": { "enum": ["Easy", "Medium", "Hard"] },
+      "hasImage": { "type": "boolean" },
+      "imageIncludesText": { "type": "boolean" },
+      "sourcePages": { "type": "array", "items": { "type": "integer", "minimum": 1 }, "minItems": 1, "uniqueItems": true },
+      "sectionNumber": { "type": "integer", "minimum": 1, "maximum": 30 },
+      "transcription": { "enum": ["PDF", "OCR"] },
+      "imageUrl": { "type": "string", "pattern": "^/images/questions/[0-9]{4}/[A-Za-z0-9_-]+[.](png|jpg|jpeg|webp|svg)$" }
+    },
+    "oneOf": [
+      {
+        "properties": {
+          "section": { "const": "A" }, "type": { "const": "MCQ" },
+          "questionNumber": { "maximum": 30 },
+          "options": { "$ref": "#/$defs/options" },
+          "correctAnswer": { "oneOf": [{ "$ref": "#/$defs/letter" }, { "$ref": "#/$defs/awardAll" }] },
+          "alternativeAnswers": { "maxItems": 3, "items": { "$ref": "#/$defs/letter" } }
+        }
+      },
+      {
+        "properties": {
+          "section": { "const": "B" }, "type": { "const": "MSQ" },
+          "questionNumber": { "minimum": 31, "maximum": 40 },
+          "options": { "$ref": "#/$defs/options" },
+          "correctAnswer": { "oneOf": [{ "$ref": "#/$defs/selection" }, { "$ref": "#/$defs/awardAll" }] },
+          "alternativeAnswers": { "items": { "$ref": "#/$defs/selection" } }
+        }
+      },
+      {
+        "properties": {
+          "section": { "const": "C" }, "type": { "const": "NAT" },
+          "questionNumber": { "minimum": 41 },
+          "options": { "type": "null" },
+          "correctAnswer": { "oneOf": [{ "$ref": "#/$defs/interval" }, { "$ref": "#/$defs/awardAll" }] },
+          "alternativeAnswers": { "items": { "$ref": "#/$defs/interval" } }
+        }
+      }
+    ],
+    "allOf": [
+      {
+        "if": { "required": ["imageIncludesText"], "properties": { "imageIncludesText": { "const": true } } },
+        "then": { "required": ["sourcePages", "transcription"], "properties": { "hasImage": { "const": true } } }
+      },
+      {
+        "if": { "properties": { "correctAnswer": { "$ref": "#/$defs/awardAll" } } },
+        "then": { "not": { "required": ["alternativeAnswers"] } }
+      },
+      {
+        "if": { "properties": { "questionNumber": { "anyOf": [
+          { "maximum": 10 }, { "minimum": 41, "maximum": 50 }
+        ] } } },
+        "then": { "properties": { "marks": { "const": 1 } } },
+        "else": { "properties": { "marks": { "const": 2 } } }
+      },
+      {
+        "if": { "properties": { "hasImage": { "const": true } } },
+        "then": { "required": ["imageUrl"] },
+        "else": { "not": { "required": ["imageUrl"] } }
+      },
+      {
+        "if": { "properties": { "explanationStatus": { "const": "Pending" } } },
+        "then": { "properties": { "explanation": { "type": "null" } } },
+        "else": { "properties": { "explanation": { "$ref": "#/$defs/text" } } }
+      }
+    ]
+  },
+  "$defs": {
+    "text": { "type": "string", "pattern": "\\S" },
+    "awardAll": { "const": { "award": "all" } },
+    "selection": {
+      "type": "array", "minItems": 1, "maxItems": 4, "uniqueItems": true,
+      "items": { "$ref": "#/$defs/letter" }
+    },
+    "interval": {
+      "type": "object", "required": ["min", "max"], "additionalProperties": false,
+      "properties": { "min": { "type": "number" }, "max": { "type": "number" } }
+    },
+    "letter": { "enum": ["A", "B", "C", "D"] },
+    "options": {
+      "type": "object", "required": ["A", "B", "C", "D"],
+      "propertyNames": { "$ref": "#/$defs/letter" },
+      "additionalProperties": { "$ref": "#/$defs/text" }
+    }
+  }
+}

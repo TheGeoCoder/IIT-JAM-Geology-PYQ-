@@ -1,0 +1,842 @@
+[
+  {
+    "id": "jam-gg-2007-001",
+    "year": 2007,
+    "questionNumber": 1,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Isostasy involves",
+    "options": {
+      "A": "eustatic change",
+      "B": "gravitational balance",
+      "C": "magnetic reversal",
+      "D": "thermal balance"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q001.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Geophysics",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-002",
+    "year": 2007,
+    "questionNumber": 2,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The basaltic lava flow having ropy and wavy surface is known as",
+    "options": {
+      "A": "aa",
+      "B": "pahoehoe",
+      "C": "tuff",
+      "D": "volcanic breccia"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q002.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Igneous petrology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-003",
+    "year": 2007,
+    "questionNumber": 3,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "A graded stream is characterized by",
+    "options": {
+      "A": "increase in erosion relative to deposition",
+      "B": "increase in deposition relative to erosion",
+      "C": "equilibrium between erosion and deposition",
+      "D": "formation of graded bedding"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q003.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Fluvial processes",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-004",
+    "year": 2007,
+    "questionNumber": 4,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Continued crystallization of augite after the formation of plagioclase can result in",
+    "options": {
+      "A": "hyalopilitic texture",
+      "B": "ophitic texture",
+      "C": "porphyritic texture",
+      "D": "trachytic texture"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q004.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Igneous petrology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-005",
+    "year": 2007,
+    "questionNumber": 5,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Barchans are crescent—shaped dunes in which the ends of the crescent",
+    "options": {
+      "A": "point in the upwind direction",
+      "B": "are at right angles to the wind direction",
+      "C": "have no relation to the wind direction",
+      "D": "point in the downwind direction"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q005.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Landforms and surface processes",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-006",
+    "year": 2007,
+    "questionNumber": 6,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "A fold in which the hinge line plunges in the direction of dip of the axial plane is",
+    "options": {
+      "A": "overturned fold",
+      "B": "reclined fold",
+      "C": "recumbent fold",
+      "D": "upright fold"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q006.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Folds",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-007",
+    "year": 2007,
+    "questionNumber": 7,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Match the plutonic rocks listed in Group I with their corresponding volcanic equivalents in Group II. Group I Group II P. Granite 1. Dacite Q. Granodiorite 2. Trachyte R. Diorite 3. Rhyolite S. Syenite 4. Andesite",
+    "options": {
+      "A": "P-1, Q-2, R-4, S-3",
+      "B": "P-2, Q-1, R-3, S-4",
+      "C": "P-3, Q-1, R-4, S-2",
+      "D": "P-3, Q-2, R-4, S-1"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q007.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Igneous petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-008",
+    "year": 2007,
+    "questionNumber": 8,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Which of the following is a strike-slip fault?",
+    "options": {
+      "A": "Normal fault",
+      "B": "Reverse fault",
+      "C": "Thrust fault",
+      "D": "Transform fault"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q008.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Faults and shear zones",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-009",
+    "year": 2007,
+    "questionNumber": 9,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Staurolite, andalusite and sillimanite form during progressive regional metamorphism of",
+    "options": {
+      "A": "arenaceous rocks",
+      "B": "siliceous carbonate rocks",
+      "C": "basic igneous rocks",
+      "D": "argillaceous rocks"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q009.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Metamorphic petrology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-010",
+    "year": 2007,
+    "questionNumber": 10,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The pressure—temperature ranges of the metamorphic facies P: Granulite, Q: Zeolite, R: Amphibolite, S: Greenschist increase in the order",
+    "options": {
+      "A": "Q < R < S < P",
+      "B": "Q < P < R < S",
+      "C": "Q < S < R < P",
+      "D": "Q < R < P < S"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q010.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Metamorphic petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-011",
+    "year": 2007,
+    "questionNumber": 11,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Match the following landforms (Group I) with the corresponding geological agents (Group II). Group I Group II P. Point Bar 1. Sea Q. Cirque 2. River R. Yardang 3. Glacier S. Berm 4. Wind",
+    "options": {
+      "A": "P-2, Q-3, R-4, S-1",
+      "B": "P-3, Q-1, R-4, S-2",
+      "C": "P-2, Q-1, R-3, S-4",
+      "D": "P-3, Q-2, R-1, S-4"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q011.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Fluvial processes",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-012",
+    "year": 2007,
+    "questionNumber": 12,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "A geomorphic feature produced at divergent plate boundary is",
+    "options": {
+      "A": "folded mountain belt",
+      "B": "guyot",
+      "C": "island arc",
+      "D": "oceanic ridge"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q012.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Plate tectonics",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-013",
+    "year": 2007,
+    "questionNumber": 13,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Which of the following sedimentary rocks is/are formed by chemical precipitation? P : limestone Q : chert R : sandstone S : shale",
+    "options": {
+      "A": "P only",
+      "B": "both P and Q",
+      "C": "both P and R",
+      "D": "both Q and S"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q013.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Sedimentary petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-014",
+    "year": 2007,
+    "questionNumber": 14,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "A mineral with patchy blue colour and variable hardness is",
+    "options": {
+      "A": "azurite",
+      "B": "kaolinite",
+      "C": "kyanite",
+      "D": "sillimanite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q014.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Physical properties",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-015",
+    "year": 2007,
+    "questionNumber": 15,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The occurrence of ammonites in suggests a sequence",
+    "options": {
+      "A": "Cenozoic age and freshwater environment",
+      "B": "Cenozoic age and marine environment",
+      "C": "Mesozoic age and freshwater environment",
+      "D": "Mesozoic age and marine environment"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q015.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-016",
+    "year": 2007,
+    "questionNumber": 16,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Group I contains some minerals and Group II gives list of a crystal systems. Find the correct match. Group I Group II P. Gypsum 1. Hexagonal Q. Beryl 2. Triclinic R. Galena 3. Monoclinic S. Axinite 4. Cubic",
+    "options": {
+      "A": "P-3, Q-2, R-4, S-1",
+      "B": "P-1, Q-3, R-4, S-2",
+      "C": "P-2, Q-1, R-4, S-3",
+      "D": "P-3, Q-1, R-4, S-2"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q016.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Crystallography",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-017",
+    "year": 2007,
+    "questionNumber": 17,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Which of the following sedimentary structures is erosional in nature?",
+    "options": {
+      "A": "Cross-stratification",
+      "B": "Flute casts",
+      "C": "Graded bedding",
+      "D": "Ripple marks"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q017.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Sedimentary petrology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-018",
+    "year": 2007,
+    "questionNumber": 18,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The presence of reef corals in a sedimentary sequence indicates that deposition took place",
+    "options": {
+      "A": "near the equator",
+      "B": "near the poles",
+      "C": "in fluvial environment",
+      "D": "in deep sea environment"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q018.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-019",
+    "year": 2007,
+    "questionNumber": 19,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Minerals in which of the following pairs do NOT form a natural association?",
+    "options": {
+      "A": "Corundum Sillimanite —",
+      "B": "Nepheline — Quartz",
+      "C": "Olivine — Clinopyroxene",
+      "D": "Olivine — Orthopyroxene"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q019.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Mineral identification",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-020",
+    "year": 2007,
+    "questionNumber": 20,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Match the organisms listed in Group I with their respective symmetry elements in Group II. Group I Group II P. Brachiopods 1. Asymmetric Q. Pelecypods 2. Plane of symmetry bisects the two valves R. Echinoids 3. Plane of symmetry lies between the two valves S. Helically coiled gastropods 4. Five-fold radial symmetry",
+    "options": {
+      "A": "P-1, Q-2, R-3, S-4",
+      "B": "P-4, Q-1, R-2, S-3",
+      "C": "P-3, Q-4, R-2, S-1",
+      "D": "P-2, Q-3, R-4, S-1"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q020.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-021",
+    "year": 2007,
+    "questionNumber": 21,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Scratches produced on the fault plane are known as",
+    "options": {
+      "A": "boudins",
+      "B": "mullions",
+      "C": "plumose structure",
+      "D": "slickensides"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q021.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Faults and shear zones",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-022",
+    "year": 2007,
+    "questionNumber": 22,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Which of the following processes of ore formation produces gold deposits in the form of reef?",
+    "options": {
+      "A": "Hydrothermal",
+      "B": "Magmatic injection",
+      "C": "Magmatic segregation",
+      "D": "Supergene enrichment"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q022.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Ore deposits",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-023",
+    "year": 2007,
+    "questionNumber": 23,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Match the fossil taxa listed in Group I with their characteristic morphological features in Group II. Group I Group II P. Paradoxides 1. Two pendent stipes Q. Didymograptus 2. Sinistral coiling R. Physa 3. Genal spines S. Ceratites 4. Sutures with undivided saddles",
+    "options": {
+      "A": "P-3, Q-2, R-4, S-1",
+      "B": "P-3, Q-1, R-2, S-4",
+      "C": "P-2, Q-1, R-4, S-3",
+      "D": "P-2, Q-1, R-3, S-4"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q023.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-024",
+    "year": 2007,
+    "questionNumber": 24,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Which of the following stratigraphic units contains dinosaur fossils?",
+    "options": {
+      "A": "Lameta",
+      "B": "Muth Quartzite",
+      "C": "Siwalik",
+      "D": "Subathu"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q024.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Indian stratigraphy",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-025",
+    "year": 2007,
+    "questionNumber": 25,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Beach placers in India are an important source of",
+    "options": {
+      "A": "copper",
+      "B": "lead",
+      "C": "thorium",
+      "D": "uranium"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q025.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Mineral resources",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-026",
+    "year": 2007,
+    "questionNumber": 26,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The reservoir rock for petroleum in Bombay High is",
+    "options": {
+      "A": "feldspathic sandstone",
+      "B": "graywacke",
+      "C": "limestone",
+      "D": "orthoquartzite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q026.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Fuels",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-027",
+    "year": 2007,
+    "questionNumber": 27,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Match sedimentary formations in Group I with their corresponding ages in Group II. Group I Group II P. Maleri 1. Oligocene Q. Karewa 2. Plio-Pleistocene R. Ariyalur 3. Cretaceous S. Barail 4. Triassic",
+    "options": {
+      "A": "P-1, Q-2, R-3, S-4",
+      "B": "P-2, Q-1, R-4, S-3",
+      "C": "P-4, Q-3, R-2, S-1",
+      "D": "P-4, Q-2, R-3, S-1"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q027.webp",
+    "sourcePages": [
+      8
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Geological time scale",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-028",
+    "year": 2007,
+    "questionNumber": 28,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Which of the following rocks can form good aquifers?",
+    "options": {
+      "A": "Sandstone and highly jointed granite",
+      "B": "Sandstone and massive granite",
+      "C": "Sandstone and shale",
+      "D": "Shale and massive granite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q028.webp",
+    "sourcePages": [
+      8
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Hydrogeology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-029",
+    "year": 2007,
+    "questionNumber": 29,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Of the following alternatives, the most suitable condition for a road cut in a hilly terrain is where the foliations",
+    "options": {
+      "A": "are vertical",
+      "B": "dip away from the slope",
+      "C": "dip towards the slope at high angle",
+      "D": "dip towards the slope at low angle"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q029.webp",
+    "sourcePages": [
+      8
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Engineering geology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2007-030",
+    "year": 2007,
+    "questionNumber": 30,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Which of the following series of stratigraphic units is arranged in the order from older to younger age?",
+    "options": {
+      "A": "Cheyair – Rewa – Sausar – Gondwana",
+      "B": "Sausar – Cheyair – Rewa – Gondwana",
+      "C": "Gondwana – Rewa – Cheyair – Sausar",
+      "D": "Rewa – Gondwana – Sausar – Cheyair"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2007/q030.webp",
+    "sourcePages": [
+      8
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Geological time scale",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  }
+]

@@ -1,0 +1,109 @@
+{
+  "2005": {
+    "file": "JAM2005_GG.pdf",
+    "pages": 22,
+    "sha256": "e5ec426d04b15d5cfd9920e3d9521b0a71aba56f08e7b5426bed1f0173afe25d"
+  },
+  "2006": {
+    "file": "JAM2006_GG.pdf",
+    "pages": 9,
+    "sha256": "3dab868a8e37b98adb759dcb697943b8498aae5d4ca9f5176ca89700e0db52e7"
+  },
+  "2007": {
+    "file": "JAM2007_GG.pdf",
+    "pages": 9,
+    "sha256": "78ec539c1916db80cec8022b4f5bddc2fcae9d12e8677425bb7da7f4edf5588e"
+  },
+  "2008": {
+    "file": "JAM2008_GG.pdf",
+    "pages": 26,
+    "sha256": "c558678408950f2eb6b6d0def489b589735dd2f2b9182824507354d8c715ad3c"
+  },
+  "2009": {
+    "file": "JAM2009_GG.pdf",
+    "pages": 19,
+    "sha256": "45584ad2ac4f38a62e173a9fe45276dba2fbde1f11957be2390ab296e856f003"
+  },
+  "2010": {
+    "file": "JAM2010_GG.pdf",
+    "pages": 28,
+    "sha256": "e7160dcd7caa7794c1aecc378c50930f63e7b9902308602e8d4e69afd7282523"
+  },
+  "2011": {
+    "file": "JAM2011_GG.pdf",
+    "pages": 27,
+    "sha256": "73deecbbd90abc831040bd92e7124bad29a31e9234f24ed9b9faceadcb81d9e8"
+  },
+  "2012": {
+    "file": "JAM2012_GG.pdf",
+    "pages": 25,
+    "sha256": "6f2c1526b30c773350ff6c8808ed82efb4e6a8dfa228c734653b636b0bca6fd8"
+  },
+  "2013": {
+    "file": "JAM2013_GG.pdf",
+    "pages": 22,
+    "sha256": "ddca5fee88b75cba9ad0f8dabba6dc521aac2e70c33e439c419f40dd746113bc"
+  },
+  "2014": {
+    "file": "GG2014.pdf",
+    "pages": 26,
+    "sha256": "5f71c9e2c0c3eaecce87286248135e71397dd5993f9667de623120e19a0c8452"
+  },
+  "2015": {
+    "file": "GG2015.pdf",
+    "pages": 14,
+    "sha256": "1dbf081328c0508aebae4a135be9e444cea39546c3f1193a0dc395e9de4c3741"
+  },
+  "2016": {
+    "file": "GG2016.pdf",
+    "pages": 13,
+    "sha256": "91050db156534510af11a262fc29bb16866fadd901a51068cd65b5c1197df671"
+  },
+  "2017": {
+    "file": "GG2017.pdf",
+    "pages": 13,
+    "sha256": "331b789aa0c624aad9cb5646423b964315bfc8075f4e74afc492aeaeb0e232f0"
+  },
+  "2018": {
+    "file": "GG2018.pdf",
+    "pages": 13,
+    "sha256": "556c54623d2924e4acccc9414fb5b06f7c1dd99f50c4d8a54a4aca3d6c134983"
+  },
+  "2019": {
+    "file": "GG2019.pdf",
+    "pages": 14,
+    "sha256": "ee3f4266b44c1c35c4f09352f272039b0beac287728b79df0779c126df709d14"
+  },
+  "2020": {
+    "file": "GG2020.pdf",
+    "pages": 15,
+    "sha256": "94ed5e8807ae5938579bb136d9d2e20b978b5d0763a4ba4c716fdb85f143450c"
+  },
+  "2021": {
+    "file": "GG2021.pdf",
+    "pages": 17,
+    "sha256": "4cee4c2c125547197bf52b4f763d787ef122c0bf922e60da0736844dc12b9077"
+  },
+  "2022": {
+    "file": "GG2022.pdf",
+    "pages": 32,
+    "sha256": "da010bbb2a0e442ddd1756d848ca75d0f1e4163f1d2a52c6408e0c80891da7bc"
+  },
+  "2023": {
+    "file": "GG2023_230430_084056.pdf",
+    "pages": 32,
+    "sha256": "2e5e7a6ba4ad7fb90c7d76b8a32b620ad24a0ee68d7a6e27ebe86d0ab0df3685"
+  },
+  "2024": {
+    "file": "GG2024.pdf",
+    "pages": 31,
+    "sha256": "b7e367faf6b1b13e3397b7279e449e3b7183e284fd7b8e1611f691b34e8c0c1e",
+    "keySha256": "5445ea1ea96b890628a407a45063fa4715765ac0b4bafb5f904e7a9f4da81302"
+  },
+  "2025": {
+    "file": "GG2025.pdf",
+    "pages": 38,
+    "sha256": "eb94f74e9895ace6383a1b64ecb70d48a0e3db47568975755908c7f770114c13",
+    "keySha256": "4cf1708459250d546af2f5da94b2120e2e451ceb365d516e92d334f461057213"
+  }
+}

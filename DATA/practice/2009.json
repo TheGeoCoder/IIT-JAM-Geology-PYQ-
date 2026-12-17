@@ -1,0 +1,996 @@
+[
+  {
+    "id": "jam-gg-2009-001",
+    "year": 2009,
+    "questionNumber": 1,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The raised area adjacent to a stream channel that is produced by frequent flooding and overbank deposition is",
+    "options": {
+      "A": "Crevasse",
+      "B": "Point bar",
+      "C": "Levee",
+      "D": "Oxbow lake"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q001.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Fluvial processes",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-002",
+    "year": 2009,
+    "questionNumber": 2,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The following two figures, I and II, show outcrop patterns flat grounds. What the on are correct interpretations of structures in I and II? Fig. 1 Fig. 11",
+    "options": {
+      "A": "I-fold; II-fold",
+      "B": "I-fold; II-fault",
+      "C": "I-fault; II-fault",
+      "D": "I-fault; II-fold"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q002.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Geological maps and sections",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-003",
+    "year": 2009,
+    "questionNumber": 3,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "If the Reynolds Number is > 2000, the flow regime is",
+    "options": {
+      "A": "Laminar",
+      "B": "Turbulent",
+      "C": "Transitional",
+      "D": "Critical"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q003.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Landforms and surface processes",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-004",
+    "year": 2009,
+    "questionNumber": 4,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Which of the following is a product of aeolian processes?",
+    "options": {
+      "A": "Point bar",
+      "B": "Tillite",
+      "C": "Calcrete",
+      "D": "Loess"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q004.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Landforms and surface processes",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-005",
+    "year": 2009,
+    "questionNumber": 5,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Which one of the following suggests the presence of an unconformity?",
+    "options": {
+      "A": "Gouge",
+      "B": "Mylonite",
+      "C": "Cataclasite",
+      "D": "Basal conglomerate"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q005.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Unconformities",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-006",
+    "year": 2009,
+    "questionNumber": 6,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "An igneous rock contains SiO₂, Al₂O₃, Na₂O, K₂O, FeO, MnO, CaO and MgO. Assuming that the degree of freedom is 2, the number of minerals present in the rock is",
+    "options": {
+      "A": "4",
+      "B": "8",
+      "C": "10",
+      "D": "1"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q006.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Igneous petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-007",
+    "year": 2009,
+    "questionNumber": 7,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Following two figures (I & II) show the optical indicatrix of uniaxial crystals. Which one of the following interpretations is correct? Fig. 1 Fig. 11",
+    "options": {
+      "A": "I-positive, II-negative",
+      "B": "I-negative, II-positive",
+      "C": "I-positive, II-positive",
+      "D": "I-negative, II-negative"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q007.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Optical mineralogy",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-008",
+    "year": 2009,
+    "questionNumber": 8,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Match the following : Group I Group II (Silicate Structure) (Mineral) P. Nesosilicate 1. Muscovite Q. Cyclosilicate 2. Quartz R. Phyllosilicate 3. Forsterite S. Tektosilicate 4. Beryl",
+    "options": {
+      "A": "P-1, Q-2, R-3, S-4",
+      "B": "P-4, Q-3, R-2, S-1",
+      "C": "P-3, Q-4, R-1, S-2",
+      "D": "P-2, Q-1, R-4, S-3"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q008.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Mineral chemistry",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-015",
+    "year": 2009,
+    "questionNumber": 15,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "rock containing equal proportions of plagioclase, pyroxene and olivine is",
+    "options": {
+      "A": "Anorthosite",
+      "B": "Dunite",
+      "C": "Lherzolite",
+      "D": "Norite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q015.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Rocks and their origins",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-016",
+    "year": 2009,
+    "questionNumber": 16,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "of the following is an ore mineral of uranium?",
+    "options": {
+      "A": "Sphalerite",
+      "B": "Pitchblende",
+      "C": "Cassiterite",
+      "D": "Wolframite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q016.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Ore deposits",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-017",
+    "year": 2009,
+    "questionNumber": 17,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "one of the following minerals is characterized by black streak?",
+    "options": {
+      "A": "Hematite",
+      "B": "Sphalerite",
+      "C": "Magnetite",
+      "D": "Malachite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q017.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Physical properties",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-018",
+    "year": 2009,
+    "questionNumber": 18,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "igneous rocks graphic texture forms at",
+    "options": {
+      "A": "Peritectic conditions",
+      "B": "Eutectic conditions",
+      "C": "Triple point",
+      "D": "Critical point"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q018.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Igneous petrology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-019",
+    "year": 2009,
+    "questionNumber": 19,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "of the following is formed by storm waves?",
+    "options": {
+      "A": "Herring-bone cross beds",
+      "B": "Antidunes",
+      "C": "Linguoid ripples",
+      "D": "Hummocky cross beds"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q019.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Rocks and their origins",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-020",
+    "year": 2009,
+    "questionNumber": 20,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "one of the following assemblages is characteristic of the eclogite facies?",
+    "options": {
+      "A": "Hornblende + plagioclase + staurolite",
+      "B": "Orthopyroxene + clinopyroxene + plagioclase (no staurolite, no muscovite)",
+      "C": "Omphacite + garnet (no plagioclase)",
+      "D": "Actinolite + chlorite + epidote + albite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q020.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Mineral resources",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-021",
+    "year": 2009,
+    "questionNumber": 21,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "and Tungsten mineralization is commonly associated with",
+    "options": {
+      "A": "Basalt",
+      "B": "Gabbro",
+      "C": "Dunite",
+      "D": "Granite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q021.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Ore deposits",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-022",
+    "year": 2009,
+    "questionNumber": 22,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "is the porosity of sandstone with solid rock volume of 70%?",
+    "options": {
+      "A": "0.7",
+      "B": "0.4",
+      "C": "0.3",
+      "D": "007"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q022.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Hydrogeology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-023",
+    "year": 2009,
+    "questionNumber": 23,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "one of the following fault types is developed if the intermediate principal stress axis (02) is vertical?",
+    "options": {
+      "A": "Normal",
+      "B": "Reverse",
+      "C": "Thrust",
+      "D": "Strike-slip"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q023.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Faults and shear zones",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-024",
+    "year": 2009,
+    "questionNumber": 24,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "of the following is a Middle Cambrian Trilobite?",
+    "options": {
+      "A": "Olenus",
+      "B": "Paradoxides",
+      "C": "Olenellus",
+      "D": "Phacops"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q024.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-025",
+    "year": 2009,
+    "questionNumber": 25,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "one of the following is a Lower Gondwana flora?",
+    "options": {
+      "A": "Gangamopteris",
+      "B": "Ptilophyllum",
+      "C": "Otozamites",
+      "D": "Nilssonia"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q025.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Palaeobotany",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-026",
+    "year": 2009,
+    "questionNumber": 26,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "one of the following stratigraphic units is marine?",
+    "options": {
+      "A": "Umaria Beds",
+      "B": "Kamthi Beds",
+      "C": "Pali Beds",
+      "D": "Barren Measures"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q026.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Indian stratigraphy",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-027",
+    "year": 2009,
+    "questionNumber": 27,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "true dip of a limestone bed is 450 towards NE. The trace of this bed appears horizontal on a road section. What is the alignment of the road section?",
+    "options": {
+      "A": "NE",
+      "B": "NNE",
+      "C": "NW",
+      "D": "NNW"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q027.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Geological maps and sections",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-028",
+    "year": 2009,
+    "questionNumber": 28,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "a pelecypod shell, if umbos curve is in such a way that the beak points in an anterior direction, the umbos are",
+    "options": {
+      "A": "Opisthogyrate",
+      "B": "Prosogyrate",
+      "C": "Orthogyrate",
+      "D": "Spirogyrate"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q028.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-029",
+    "year": 2009,
+    "questionNumber": 29,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "the stratigraphic units listed in Group I with their respective ages mentioned in Group II. Group I Group II P. Neobolus Beds 1. Devonian Q. Muth Quartzites 2. Miocene R. Katrol Group 3. Jurassic S. Tipam Sandstone 4. Cambrian",
+    "options": {
+      "A": "P-1, Q-2, R-3, S-4",
+      "B": "P-2, Q-3, R-1, S-4",
+      "C": "P-4, Q-1, R-3, S-2",
+      "D": "P-2, Q-1, R-4, S-3"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q029.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Geological time scale",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-030",
+    "year": 2009,
+    "questionNumber": 30,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "is the most commonly agreed age of the Archean-Proterozoic boundary?",
+    "options": {
+      "A": "1500 Ma",
+      "B": "2500 Ma",
+      "C": "570 Ma",
+      "D": "3500 Ma"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q030.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Geological time scale",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-031",
+    "year": 2009,
+    "questionNumber": 31,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) Draw two labeled figures to depict the differences between a transform fault and a transcurrent fault. (6) (b) Define isostasy. Draw two labeled diagrams to illustrate Airy's and Pratt's hypotheses. (3+6)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q031.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Faults and shear zones",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-032",
+    "year": 2009,
+    "questionNumber": 32,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "Draw a labeled diagram and explain the 'Equilibrium Line' of a glacier. (9) (b) What are barchans and parabolic dunes? With labeled diagram show different components as well as wind directions in these two types of dunes.",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q032.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Rocks and their origins",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-033",
+    "year": 2009,
+    "questionNumber": 33,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) Draw labeled figures to show profile sections of the following folds : (i) Anticline, (ii) Antiformal syncline and (iii) Synformal anticline (9) (b) The following figures, I, II, and III, show stereographic projections of axial planes and hinge lines of different folds. Name the type of fold represented in each stereogram. (6) Fig. 1 Fig. 11 Fig. 111",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q033.webp",
+    "sourcePages": [
+      8
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Folds",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-034",
+    "year": 2009,
+    "questionNumber": 34,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) Plot positions of the principal stress directions and show the sense of movement on faults shown in the following stereograms. (9) Normal fault Strike-slip fault Thrust fault (b) Draw labeled figures showing a mylonite and a fault-breccia. (6)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q034.webp",
+    "sourcePages": [
+      9
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Faults and shear zones",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-035",
+    "year": 2009,
+    "questionNumber": 35,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) Draw diagrams showing the dip-isogon patterns and geometries of Class IA and Class 3 folds. (6) (b) Draw labeled figures to show (i) slaty cleavage, (ii) crenulation cleavage, and (iii) pressure solution cleavage. (9)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q035.webp",
+    "sourcePages": [
+      10
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Folds",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-036",
+    "year": 2009,
+    "questionNumber": 36,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "Name the following : (i) The five plates of the apical system that lie above ambulacra in Echinoids (ii) The facial suture that meets the genal angle in Cephalon of Trilobite a a shell (iii) A Cephalopod suture in which lobes are subdivided and saddles are smooth. (b) Arrange the following in the stratigraphic order : Nallamalai Group, Kistna Group, Papaghani Group and Cheyair Group. (6)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q036.webp",
+    "sourcePages": [
+      11
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-037",
+    "year": 2009,
+    "questionNumber": 37,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "Name the type area of Jurassic sequence in India. Write in brief about their depositional environment and the dominant class of fossils found in the sequence. (6) (b) With the help of a curve that shows the relationship between generic diversity and time, write the radiation history of Brachiopoda in brief. (9)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q037.webp",
+    "sourcePages": [
+      12
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Geological time scale",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-038",
+    "year": 2009,
+    "questionNumber": 38,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "What are Pteridophytes? Give three examples of Lycopodiales. (b) Write in brief the ecology of Anthozoans. (6)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q038.webp",
+    "sourcePages": [
+      13
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Palaeobotany",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-039",
+    "year": 2009,
+    "questionNumber": 39,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) Name the six crystal systems. List two classes of symmetry for any two of the crystal systems. (3+3) (b) Define isomorphism and polymorphism with an example of each. Which factors are responsible for causing isomorphism and polymorphism in minerals? (6+3)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q039.webp",
+    "sourcePages": [
+      14
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Crystallography",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-040",
+    "year": 2009,
+    "questionNumber": 40,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) What are perthite and antiperthite intergrowths? (b) Complete the following reactions : cacoa + Si02 (calcite) (quartz) KA12 (AISi3010) (OH)2 + Si02= (muscovite) (quartz) 4 Mg2 Si04 + 6H20 = (forsterite) (water)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q040.webp",
+    "sourcePages": [
+      15
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Mineral identification",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-041",
+    "year": 2009,
+    "questionNumber": 41,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "Using the figure below answer the following questions c (a) Which is the oldest terrace amongst A, B and C? Are these terraces paired or un-paired? (6) (b) Draw a labeled diagram showing the main units of a classical \"Bouma Sequence\". (9)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q041.webp",
+    "sourcePages": [
+      16
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Landforms and surface processes",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-042",
+    "year": 2009,
+    "questionNumber": 42,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "With the help of diagrams, define porphyroblast and phenocryst. (6) (b) What are the essential minerals present in (i) Tonalite (ii) Khondalite (iii) Dunite? and (9)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q042.webp",
+    "sourcePages": [
+      17
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Igneous petrology",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-043",
+    "year": 2009,
+    "questionNumber": 43,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) What are the conditions for the formation of hydrothermal deposits? (9) (b) What are stockworks? Enumerate the causes of their formation. (6)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q043.webp",
+    "sourcePages": [
+      18
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Ore genesis",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2009-044",
+    "year": 2009,
+    "questionNumber": 44,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) What is Darcy's Law? What is the difference between primary porosity and secondary porosity? (b) Draw a stress — strain diagram showing yield strength, ultimate strength and rupture strength. (6)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2009/q044.webp",
+    "sourcePages": [
+      19
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Hydrogeology",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  }
+]

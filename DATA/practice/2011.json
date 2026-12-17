@@ -1,0 +1,1164 @@
+[
+  {
+    "id": "jam-gg-2011-001",
+    "year": 2011,
+    "questionNumber": 1,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Glaciers are downward moving bodies of",
+    "options": {
+      "A": "only snow",
+      "B": "mostly ice and some snow at the top",
+      "C": "mostly snow and some ice at the top",
+      "D": "snow and ice in alternate layers"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q001.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Glacial landforms",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-002",
+    "year": 2011,
+    "questionNumber": 2,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The basal section of amphibole is six-sided while the same of pyroxene is eight-sided. This is because of the absence of the crystal face",
+    "options": {
+      "A": "{100}",
+      "B": "{011}",
+      "C": "{111}",
+      "D": "{010}"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q002.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Crystallography",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-003",
+    "year": 2011,
+    "questionNumber": 3,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The mean density of Earth is about",
+    "options": {
+      "A": "2650 kg m-3",
+      "B": "2750 kg m-3",
+      "C": "4400 kg m-3",
+      "D": "5500 kg m-3"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q003.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Earth systems",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-004",
+    "year": 2011,
+    "questionNumber": 4,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The surface slope of shield volcano is gentle, but strato-volcano is steep-sided. This is due to variation in",
+    "options": {
+      "A": "environment of eruption",
+      "B": "duration of eruption",
+      "C": "viscosity of magma",
+      "D": "position with respect to latitude"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q004.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Igneous petrology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-005",
+    "year": 2011,
+    "questionNumber": 5,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Identify the correct stereogram depicting the6 symmetry in crystals.",
+    "options": {
+      "A": "(A)",
+      "B": "(B)",
+      "C": "(C)",
+      "D": "(D)"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q005.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Crystallography",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-006",
+    "year": 2011,
+    "questionNumber": 6,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Match the mineral in Group I with corresponding property in Group II. Group I Group II P. Fayalite 1. Purple colour Q. Calcite 2. Specific gravity ~ 4.4 R. Autunite 3. Radioactive S. Amethyst 4. Scalenohedron",
+    "options": {
+      "A": "P-3, Q-4, R-2, S-1",
+      "B": "P-2, Q-1, R-4, S-2",
+      "C": "P-4, Q-2, R-3, S-1",
+      "D": "P-2, Q-4, R-3, S-1"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q006.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Physical properties",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-007",
+    "year": 2011,
+    "questionNumber": 7,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Match the item in Group-I with appropriate item in Group-II. Group I Group II P. Beach placers 1. Submarine hydrothermal system Q. Sulfide chimney 2. Mechanical concentration R. Bauxite 3. Biogenic S. Phosphorite 4. Residual Concentration",
+    "options": {
+      "A": ". P-4, Q-3, R-2, S-1",
+      "B": ". P-4, Q-1, R-3, S-2",
+      "C": ". P-2, Q-1, R-4, S-3",
+      "D": ". P-4, Q-2, R-3, S-1"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q007.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Ore genesis",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-008",
+    "year": 2011,
+    "questionNumber": 8,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Which of the following landforms is NOT the result of strike-slip faulting?",
+    "options": {
+      "A": "stream deflection",
+      "B": "river terrace",
+      "C": "pressure ridge",
+      "D": "sag pond"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q008.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Landforms and surface processes",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-009",
+    "year": 2011,
+    "questionNumber": 9,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "An apatite crystal cut perpendicular to c-axis shows outward movement of isochromes in NE and SW quadrants on insertion of quartz wedge from SE quadrant because apatite is",
+    "options": {
+      "A": "uniaxial positive",
+      "B": "biaxial negative",
+      "C": "uniaxial negative",
+      "D": "biaxial positive"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q009.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Crystallography",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-010",
+    "year": 2011,
+    "questionNumber": 10,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Which of the given minerals is a product of reaction between siliceous magmatic fluid and limestone?",
+    "options": {
+      "A": "andalusite",
+      "B": "fayalite",
+      "C": "muscovite",
+      "D": "wollastonite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q010.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Sedimentary petrology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-011",
+    "year": 2011,
+    "questionNumber": 11,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Determine the correctness or otherwise of the following Assertion [a] and Reason [r]. Assertion: Blueschist can form in the subduction zone. Reason: Geothermal gradient in the subduction zone is low compared to that in stable cratons.",
+    "options": {
+      "A": "Both [a] and [r] are true and [r] is the correct reason for [a]",
+      "B": "Both [a] and [r] are true but [r] is NOT the correct reason for [a]",
+      "C": "Both [a] and [r] are false",
+      "D": "[a] is true but [r] is false"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q011.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Metamorphic petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-012",
+    "year": 2011,
+    "questionNumber": 12,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "A plutonic rock consisting only of plagioclase, pyroxene and hornblende as major minerals is known as",
+    "options": {
+      "A": "dunite",
+      "B": "lherzolite",
+      "C": "granite",
+      "D": "diorite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q012.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Igneous petrology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-013",
+    "year": 2011,
+    "questionNumber": 13,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Match the feature in Group I with appropriate taxon in Group II. Group I Group II P. Monomyarian 1. Echinoidea Q. Deltidial plates 2. Anthozoa R. Corona 3. Pelecypoda S. Epitheca 4. Brachiopoda",
+    "options": {
+      "A": "P-3, Q-4, R-1, S-2",
+      "B": "P-4, Q-2, R-1, S-3",
+      "C": "P-4, Q-3, R-2, S-1",
+      "D": "P-3, Q-4, R-2, S-1"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q013.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-014",
+    "year": 2011,
+    "questionNumber": 14,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "A normal fault has a dip of 45o towards east, and a throw of 100 metres. The heave of the fault (in metres) is",
+    "options": {
+      "A": "50",
+      "B": "100",
+      "C": "200",
+      "D": "400"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q014.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Faults and shear zones",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-015",
+    "year": 2011,
+    "questionNumber": 15,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Leakage through rock fractures below a dam can be reduced significantly by",
+    "options": {
+      "A": "bolting",
+      "B": "grouting",
+      "C": "drilling",
+      "D": "blasting"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q015.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Engineering geology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-016",
+    "year": 2011,
+    "questionNumber": 16,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Consider the following statements regarding way-up criteria in sets of trough cross-beds. P: Cross-beds are concave upwards Q: Cross-beds are truncated towards the top R: Cross-beds have tangential contact towards the bottom",
+    "options": {
+      "A": "P is true, Q is false and R is true",
+      "B": "P is false, Q is true and R is true",
+      "C": "P is true, Q is true and R is true",
+      "D": "P is false, Q is false and R is false"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q016.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Rocks and their origins",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-017",
+    "year": 2011,
+    "questionNumber": 17,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Match the fossil group in Group I with corresponding stratigraphic unit in Group II. Group I Group II P. Equidae 1. Triassic of Spiti Q. Stromatolites 2. Gondwana Supergroup R. Dinosaurs 3. Siwalik Group S. Brachiopoda 4. Vindhyan Supergroup",
+    "options": {
+      "A": "P-4, Q-3, R-2, S-1",
+      "B": "P-3, Q-4, R-2, S-1",
+      "C": "P-3, Q-1, R-4, S-2",
+      "D": "P-3, Q-2, R-4, S-1"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q017.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-018",
+    "year": 2011,
+    "questionNumber": 18,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The correct sequence of rocks from top to bottom in an ophiolite is",
+    "options": {
+      "A": "radiolarian chert – pillow basalt – dolerite dyke – gabbro – peridotite",
+      "B": "peridotite – pillow basalt – gabbro – dolerite dyke – radiolarian chert",
+      "C": "pillow basalt – radiolarian chert – dolerite dyke – gabbro – peridotite",
+      "D": "gabbro – pillow basalt – dolerite dyke – radiolarian chert – peridotite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q018.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Earth systems",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-019",
+    "year": 2011,
+    "questionNumber": 19,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Extensional regime in an area is characterized by the presence of",
+    "options": {
+      "A": "synform and antiform",
+      "B": "thrust fault",
+      "C": "normal fault",
+      "D": "strike-slip fault"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q019.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Structural analysis",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-020",
+    "year": 2011,
+    "questionNumber": 20,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Adit is an underground excavation, which is",
+    "options": {
+      "A": "a horizontal opening giving access to main tunnel",
+      "B": "a horizontal opening used for transporting water to powerhouse",
+      "C": "a vertical opening used for multiple purposes",
+      "D": "an inclined opening providing access to main tunnel"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q020.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Hydrogeology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-021",
+    "year": 2011,
+    "questionNumber": 21,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Match the scale in Group I with corresponding parameter in Group II. Group I Group II P. Richter scale 1. Earthquake damage Q. Mercalli scale 2. Hardness R. Moh’s scale 3. Particle size S. Udden-Wentworth scale 4. Earthquake magnitude",
+    "options": {
+      "A": "P-1, Q-4, R-2, S-3",
+      "B": "P-4, Q-1, R-2, S-3",
+      "C": "P-3, Q-4, R-2, S-1",
+      "D": "P-4, Q-3, R-2, S-1"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q021.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Geophysics",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-022",
+    "year": 2011,
+    "questionNumber": 22,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The ratio of volume of underground water released under gravity to the total volume of saturated aquifer is called",
+    "options": {
+      "A": "transmissivity",
+      "B": "permeability",
+      "C": "storage coefficient",
+      "D": "specific yield"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q022.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Hydrogeology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-023",
+    "year": 2011,
+    "questionNumber": 23,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Hanging valley is developed when rate of glacial erosion",
+    "options": {
+      "A": "is greater in the main valley as compared to the side valley",
+      "B": "is greater in the side valley as compared to the main valley",
+      "C": "is the same in both the main valley and the side valley",
+      "D": "has no effect on either the main valley or the side valley"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q023.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Glacial landforms",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-024",
+    "year": 2011,
+    "questionNumber": 24,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Match the geomorphic features in Group I with its corresponding details in Group II. Group I Group II P. Tombol 1. Lowering of sea level Q. Bajada 2. Sand ridge connecting islands R. Erratic 3. Coalescence of alluvial fans S. Rejuvenated valley 4. Rock fragment carried by glacier",
+    "options": {
+      "A": "P-2, Q-4, R-1, S-3",
+      "B": "P-2, Q-4, R-3, S-1",
+      "C": "P-2, Q-3, R-4, S-1",
+      "D": "P-4, Q-3, R-2, S-1"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q024.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Glacial landforms",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-025",
+    "year": 2011,
+    "questionNumber": 25,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Choose the correct sequence of ore minerals arranged in the increasing order of hardness.",
+    "options": {
+      "A": "Pyrite < Galena < Sphalerite < Magnetite",
+      "B": "Galena < Sphalerite < Magnetite < Pyrite",
+      "C": "Pyrite < Magnetite < Sphalerite < Galena",
+      "D": "Galena < Sphalerite < Pyrite < Magnetite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q025.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Physical properties",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-026",
+    "year": 2011,
+    "questionNumber": 26,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Ammonoid genus Macrocephalites is found in",
+    "options": {
+      "A": "Talchir Formation of Satpura Basin",
+      "B": "Bijori Formation of Satpura Basin",
+      "C": "Patcham Formation of Kachchh",
+      "D": "Bhuj Formation of Kachchh"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q026.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-027",
+    "year": 2011,
+    "questionNumber": 27,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Match the item in Group I with corresponding item in Group II. Group I Group II P. Compositional zoning 1. High grade metamorphism Q. Perthitic texture 2. Low grade metamorphism R. Segregation banding 3. Disequilibrium crystallization S. Slaty cleavage 4. Exsolution",
+    "options": {
+      "A": "P-2, Q-4, R-1, S-3",
+      "B": "P-2, Q-1, R-4, S-2",
+      "C": "P-4, Q-3, R-2, S-1",
+      "D": "P-3, Q-4, R-1, S-2"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q027.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Metamorphic petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-028",
+    "year": 2011,
+    "questionNumber": 28,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Which of the given mineral species of gold is rare to form in nature?",
+    "options": {
+      "A": "Au-sulfide",
+      "B": "Au-telluride",
+      "C": "Native Au",
+      "D": "Au-Ag alloy"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q028.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Mineral resources",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-029",
+    "year": 2011,
+    "questionNumber": 29,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Which of the following sequences of lithostratigraphic units is arranged in the correct order from older to younger age?",
+    "options": {
+      "A": "Kamlial – Nagri – Chinji – Dhokpathan – Pinjor – Tatrot",
+      "B": "Papaghni – Cheyair – Nallamalai – Kistna",
+      "C": "Talchir – Barakar – Pachmarhi – Bijori – Motur – Bagra",
+      "D": "Banded Gneissic Complex – Raialo – Aravalli – Delhi"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q029.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Geological time scale",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-030",
+    "year": 2011,
+    "questionNumber": 30,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Match the lithostratigraphic unit in Group I with corresponding time unit in Group II. Group I Group II P. Kolhan Group 1. Triassic Q. Kaharbari Formation 2. Proterozoic R. Kota Formation 3. Permian S. Kamthi Formation 4. Jurassic",
+    "options": {
+      "A": "P-2, Q-3, R-4, S-1",
+      "B": "P-3, Q-1, R-4, S-2",
+      "C": "P-2, Q-4, R-1, S-2",
+      "D": "P-3, Q-2, R-4, S-1"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q030.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Geological time scale",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-031",
+    "year": 2011,
+    "questionNumber": 31,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "Draw a sketch of a Roche moutonnees. (i) Indicate stoss side and lee side on the sketch. (3) (ii) Show the direction of movement of glacier on the sketch. (3) (b) Five features marked 1 to 5 in a coastal environment are shown in the given (9) diagram. Name any three features along with the corresponding numbers.",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q031.webp",
+    "sourcePages": [
+      10
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Glacial landforms",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-032",
+    "year": 2011,
+    "questionNumber": 32,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(i) Indicate the range of Reynold`s number for laminar flow of groundwater. (3) (ii) How does ‘acid rain’ form in nature? (3) (b) A section of a valley along with geological formations is shown in the figure below. A road is planned to be constructed in the valley. Three sites A, B and C are marked on the section. (i) Choose a stable site for road construction out of the three locations. (3) (ii) State two reasons for the site selection. (6)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q032.webp",
+    "sourcePages": [
+      11
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Landforms and surface processes",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-033",
+    "year": 2011,
+    "questionNumber": 33,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) Name the depositional environment of the following sedimentary structures: (i) Lateral accretion surfaces (3) (ii) Herringbone cross stratification (3) (iii) Hummocky cross stratification (3) (b) Give the names of the following sedimentary structures. (i) Fluid-eddy generated erosional scours found at the sole of sandstone beds which (3) are elongate, subconical, bulbous in the up-current direction and flaring out in the down-current direction. (ii) Intrastratal convolutions of laminae that remain confined within the bed and do (3) not affect overlying and underlying beds.",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q033.webp",
+    "sourcePages": [
+      12
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Sedimentary petrology",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-034",
+    "year": 2011,
+    "questionNumber": 34,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) Distinguish between the following: (i) Septa and sutures of Cephalopoda (3) ii) Columella and umbilicus of Gastropoda (3) (b) Name the following features: (i) Facial suture of trilobite that meets the cephalon margin behind the genal angle. (3) (ii) Depression on the calyx of a corallite formed due to absence of prosepta. (3) (iii) Coiling of a shell on the same plane around a vertical median axis. (3)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q034.webp",
+    "sourcePages": [
+      13
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-035",
+    "year": 2011,
+    "questionNumber": 35,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) Name the following lithostratigraphic units: (i) Lower Vindhyan group of rocks (3) (ii) Early Triassic rocks of the Damodar basin (3) (iii) Carboniferous rocks of Tethys domain of Himalaya (3) (b) (i) Distinguish between Assemblage Zone and Acme Zone. (3) (ii) What is a Formation? Name the unit next higher in rank in lithostratigraphy. (3)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q035.webp",
+    "sourcePages": [
+      14
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Geological time scale",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-036",
+    "year": 2011,
+    "questionNumber": 36,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) (i) Felsic magmas are more likely to give rise to hydrothermal deposits than mafic (6) magmas. Why? Name two metals that form deposits associated with felsic magmatism. (ii) Mineable humic coal seams occur in the Tertiary rocks of Assam. Name the (3) Group along with its approximate age. (b) Differentiate between stratiform and podiform chromite deposits in terms of (6) (i) age and (ii) tectonic environment.",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q036.webp",
+    "sourcePages": [
+      15
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Igneous petrology",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-037",
+    "year": 2011,
+    "questionNumber": 37,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) What do you understand by an inverted sedimentary sequence? How does it (6) develop? (b) With the help of block diagrams, show how faulting causes repetition of beds. (9) The block diagrams should depict the situations: (i) before displacement, (ii) after displacement but before erosion, and (iii) after erosion.",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q037.webp",
+    "sourcePages": [
+      16
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Faults and shear zones",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-038",
+    "year": 2011,
+    "questionNumber": 38,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) A gypsum crystal cleaved along {010} section has ZC = 53o () i) Name the type of interference figure produced and draw the indicatrix for the (6) above section. ii) Determine the extinction angle ‘’. (3) (b) As shown in the following figure, the transmitted ray PQ entering the gypsum crystal makes an incident angle of 40o and the refracted ray QR makes an angle of 25o with the normal. i) Determine the 2V optic angle : _______ (3) ii) Determine the apparent optic angle 2E : _________ (3)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q038.webp",
+    "sourcePages": [
+      17
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Optical mineralogy",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-039",
+    "year": 2011,
+    "questionNumber": 39,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) The Mg-O and Cr-O bond distances in MgCr2O4 are 1.98 Å and 2.02 Å respectively. The ionic radius of O2- is 1.40 Å. i) Determine the ionic radii of Mg2+ and Cr3+. (3) ii) Determine the radius ratio for each of Mg2+ and Cr3+ ions. Based on the values of (6) radius ratios, comment on the possible coordination number for each cation. (b) i) Name a polymorph of silica found in impact craters. (3) ii) Name the minerals resulting from 100% replacement of Mg by Fe in phlogopite (3) and diopside.",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q039.webp",
+    "sourcePages": [
+      18
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Mineral chemistry",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-040",
+    "year": 2011,
+    "questionNumber": 40,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "a) i) Name two common processes of chemical weathering. (3) ii) Give the chemical reaction that would lead to the formation of caverns in a limestone (3) terrain. b) i) What is a craton? Give examples of two cratonic blocks of India. (6) (ii) In the Eastern Ghats Mobile Belt (EGMB), granulites are exposed at the surface. (3) Suggest a mechanism by which these rocks have come to the surface.",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q040.webp",
+    "sourcePages": [
+      19
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Weathering and erosion",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-041",
+    "year": 2011,
+    "questionNumber": 41,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) A suite of igneous rocks is formed by differentiation of a parental basic magma (6) containing 50 weight % SiO2 and 6 weight % MgO along with other components. Draw a schematic graph to show the variation of MgO with SiO2 in these rocks. (b) A heating experiment is conducted under isobaric condition in a rock containing (9) eutectic proportions of anorthite and diopside. Draw a schematic T (temperature) – X (composition) diagram and show the following: (i) beginning of melting; (ii) end of melting; (iii) path of evolution of melt with further heating.",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q041.webp",
+    "sourcePages": [
+      20
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Phase equilibria",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-042",
+    "year": 2011,
+    "questionNumber": 42,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) (i) What is a hornfels? (ii) In which metamorphic facies does the pelitic assemblage quartz + muscovite + biotite + garnet + kyanite form? (9) (iii) What metamorphic facies is indicated by the assemblage orthopyroxene + clinopyroxene + plagioclase? (b) The following figure shows the microtexture of a metamorphic rock. Interpret the (6) temporal relation between external foliation and porphyroblasts. What is this type of porphyroblast called?",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q042.webp",
+    "sourcePages": [
+      21
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Metamorphic petrology",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-043",
+    "year": 2011,
+    "questionNumber": 43,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "The figure given below is the geological map of a flat terrain. It shows three unconformities and four magmatic bodies, one of which has intruded along a fault. (a) (I) Identify the type of unconformity: (6) (i) P-P’: ______________ (ii) Q-Q’: _______________ (iii) R-R’: ______________ (II) Identify the type of fault A-A’ dipping 42 towards east: ______________ (3) (b) Arrange the three magmatic bodies X, Y and Z from older to younger age. (6) Youngest: ______ Younger: _______ Older: _______",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q043.webp",
+    "sourcePages": [
+      22
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Faults and shear zones",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2011-044",
+    "year": 2011,
+    "questionNumber": 44,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) How do we know that Earth’s magnetic poles underwent reversals many a time in (9) the geologic past? Explain with a sketch. (b) (i) Why radiocarbon method cannot be used for dating Precambrian rocks? (3) (ii) Name two radiometric methods for dating Precambrian rocks. (3)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2011/q044.webp",
+    "sourcePages": [
+      23
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Geochronology",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  }
+]

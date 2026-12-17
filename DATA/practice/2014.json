@@ -1,0 +1,1166 @@
+[
+  {
+    "id": "jam-gg-2014-001",
+    "year": 2014,
+    "questionNumber": 1,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Identify the pole to the great circle π in the given stereographic projection.",
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "O"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q001.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Structural geometry",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-002",
+    "year": 2014,
+    "questionNumber": 2,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Transform fault is a",
+    "options": {
+      "A": "strike-slip fault",
+      "B": "normal fault",
+      "C": "reverse fault",
+      "D": "thrust fault"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q002.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Faults and shear zones",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-003",
+    "year": 2014,
+    "questionNumber": 3,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "In what type of country rock do sink-holes develop?",
+    "options": {
+      "A": "Phyllite",
+      "B": "Gneiss",
+      "C": "Limestone",
+      "D": "Sandstone"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q003.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Landforms and surface processes",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-004",
+    "year": 2014,
+    "questionNumber": 4,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "The Gutenberg discontinuity lies between",
+    "options": {
+      "A": "crust and mantle",
+      "B": "lithosphere and asthenosphere",
+      "C": "outer core and lower mantle",
+      "D": "inner core and outer core"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q004.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Geophysics",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-005",
+    "year": 2014,
+    "questionNumber": 5,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Among the following ores, of which is gossan a characteristic surface indicator?",
+    "options": {
+      "A": "pyrite-chalcopyrite",
+      "B": "chromite-magnetite",
+      "C": "pyrolusite-psilomelane",
+      "D": "columbite-tantalite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q005.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Ore deposits",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-006",
+    "year": 2014,
+    "questionNumber": 6,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Which of the following physical properties characterize galena?",
+    "options": {
+      "A": "Prismatic form",
+      "B": "Cherry red streak",
+      "C": "Yellow colour",
+      "D": "High specific gravity"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q006.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Mineral identification",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-007",
+    "year": 2014,
+    "questionNumber": 7,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "In which of the following rocks does groundwater flow obey Darcy's law?",
+    "options": {
+      "A": "Shale",
+      "B": "Sandstone",
+      "C": "Marble",
+      "D": "Granite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q007.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Hydrogeology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-008",
+    "year": 2014,
+    "questionNumber": 8,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Which of the following minerals belongs to the cubic system?",
+    "options": {
+      "A": "Orthöclase",
+      "B": "Quartz",
+      "C": "Garnet",
+      "D": "Apatite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q008.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Mineral identification",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-009",
+    "year": 2014,
+    "questionNumber": 9,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Which one of the following rocks has maximum compressive strength?",
+    "options": {
+      "A": "Marble",
+      "B": "Slate",
+      "C": "Sandstone",
+      "D": "Granite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q009.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Engineering geology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-010",
+    "year": 2014,
+    "questionNumber": 10,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "From the sedimentary rocks listed below, select the most fine-grained.",
+    "options": {
+      "A": "Sandstone",
+      "B": "Conglomerate",
+      "C": "Siltstone",
+      "D": "Claystone"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q010.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Sedimentary petrology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-011",
+    "year": 2014,
+    "questionNumber": 11,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which combination of geological entities occurs in the same craton?",
+    "options": {
+      "A": "Chitradurga schist belt-Closepet Granite- Hutti gold mine",
+      "B": "Bhilwara Supergroup- Sittampundi anorthosite-Zawar Pb-Zn deposit",
+      "C": "Kolar schist belt- Malani rhyolite - Malanjkhand copper deposit",
+      "D": "Mansar Formation-Makrana marble- Sukinda chromite deposit"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q011.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Indian stratigraphy",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-012",
+    "year": 2014,
+    "questionNumber": 12,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Choose the correct statement from the following :",
+    "options": {
+      "A": "Vindhyan Supergroup is devoid of limestone",
+      "B": "The top of the Cuddapah Supergroup is Phanerozoic",
+      "C": "Kaladgi basin is situated in the Bastar Craton",
+      "D": "The Mesozoic Bhuj Formation consists predominantly of sandstone GC,-2/20"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q012.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Stratigraphic relationships",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-013",
+    "year": 2014,
+    "questionNumber": 13,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Identify the correct chronostratigraphic sequence of the Siwalik Group from the following (oldest to youngest):",
+    "options": {
+      "A": "Pinjor-Nagri-Dhok Pathan-Tatrot",
+      "B": "Nagri-Dhok Pathan-Tatrot-Pinjor",
+      "C": "Dhok Pathan-Tatrot-Nagri-Pinjor",
+      "D": "Tatrot-Pinjor-Nagri-Dhok Pathan"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q013.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Geological time scale",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-014",
+    "year": 2014,
+    "questionNumber": 14,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Ifthe strike of an inclined bed is Nl 50E, the dip direction can be",
+    "options": {
+      "A": "S750W",
+      "B": "N750E",
+      "C": "S750E",
+      "D": "S150W"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q014.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Structural geometry",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-015",
+    "year": 2014,
+    "questionNumber": 15,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Parallel fold is one in which",
+    "options": {
+      "A": "the orthogonal thickness is same all around the fold.",
+      "B": "the thickness is same parallel to the axial plane of the fold.",
+      "C": "the outer and inner arcs have same curvature.",
+      "D": "the dip isogons are parallel to each other."
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q015.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Folds",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-016",
+    "year": 2014,
+    "questionNumber": 16,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "'Comb structure' with 'symmetrical banding' is formed by",
+    "options": {
+      "A": "Early magmatic process",
+      "B": "Hydrothermal process",
+      "C": "Chemical sedimentary process",
+      "D": "Residual concentration process"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q016.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Mineral resources",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-017",
+    "year": 2014,
+    "questionNumber": 17,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Match the items of Group-I with appropriate items in Group-II. Group-I Group-II P. Banded Iron Formation 1. Copper Q. Andesite porphyry 2. Diamond R. Lamproite 3. Rare metals S. Pegmatite 4. Blue dust",
+    "options": {
+      "A": "P-4, Q-1, R-2, S-3",
+      "B": "P-3, Q-2, R-4, S-1",
+      "C": "P-4, Q-3, R-1, S-2",
+      "D": "P-4, Q-1, R-3, S-2"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q017.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Ore deposits",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-018",
+    "year": 2014,
+    "questionNumber": 18,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one of the following minerals is commonly used for determination of vibration direction of the polarizer in a petrological microscope?",
+    "options": {
+      "A": "Muscovite",
+      "B": "Hornblende",
+      "C": "Augite",
+      "D": "Tourmaline"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q018.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Optical mineralogy",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-019",
+    "year": 2014,
+    "questionNumber": 19,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "A mafic rock in the eclogite facies may contain the assemblage",
+    "options": {
+      "A": "chlorite-epidote-albite",
+      "B": "garnet-clinopyroxene-hornblende-plagioclase",
+      "C": "garnet-clinopyroxene",
+      "D": "garnet-clinopyroxene-orthopyroxene-plagioclase"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q019.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Metamorphic petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-020",
+    "year": 2014,
+    "questionNumber": 20,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Elevation contours of ground surface (values in parenthesis) and groundwater table (values in normal font) are given in the figure below. 7 6 10 _ (8) (9) 4 — Elevation of ground surface (m) - - Elevation of groundwater table (m) What do the points P, Q and R represent?",
+    "options": {
+      "A": "P-recharge area, Q-spring, R-discharge area",
+      "B": "P-discharge area, Q-spring, R-recharge area",
+      "C": "P-spring, Q-recharge area, R-discharge area",
+      "D": "P-discharge area, Q-recharge area, R-spring"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q020.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Geological maps and sections",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-021",
+    "year": 2014,
+    "questionNumber": 21,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Airy's model of isostasy",
+    "options": {
+      "A": "requires mountains to have higher density than the oceanic crust",
+      "B": "requires mountains to have lower density than the oceanic crust",
+      "C": "requires mountains to have the same density as oceanic crust",
+      "D": "does NOT consider the densities of mountain and oceanic crust"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q021.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Geophysics",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-022",
+    "year": 2014,
+    "questionNumber": 22,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Choose the correct statement about the igneous forms, lopolith and laccolith.",
+    "options": {
+      "A": "Both are concordant; lopolith is convex upward while laccolith is concave upward.",
+      "B": "Both are discordant; both are convex upward.",
+      "C": "Both are concordant; laccolith is convex upward, while lopolith is convex downward.",
+      "D": "Both are discordant; both are convex downward."
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q022.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Igneous petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-023",
+    "year": 2014,
+    "questionNumber": 23,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one of the following belongs to the Equidae family?",
+    "options": {
+      "A": "Stegodon",
+      "B": "Stegolophodon",
+      "C": "Ramapithecus",
+      "D": "Gigantopithecus"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q023.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Vertebrate palaeontology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-024",
+    "year": 2014,
+    "questionNumber": 24,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one of the following flora is a conifer?",
+    "options": {
+      "A": "Glossopteris",
+      "B": "Gangamopteris",
+      "C": "Buriadia",
+      "D": "Schizoneura"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q024.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Palaeobotany",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-025",
+    "year": 2014,
+    "questionNumber": 25,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Match sedimentary features in Group-I with the processes in Group-II. Group-I Group-II P. Flute cast 1. Deformation of sediments Q. Convolute lamination 2. Erosion R. Cross-stratification 3. Fluctuating current S. Flaser bedding 4. Migration of bed forms",
+    "options": {
+      "A": "P-2, Q-1, R-3, S-4",
+      "B": "P-2, Q-1, R-4, S-3",
+      "C": "P-1, Q-2, R-4, S-3",
+      "D": "P-2, Q-3, R-4, S-1"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q025.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Sedimentary petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-026",
+    "year": 2014,
+    "questionNumber": 26,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Stress-strain deformation curves for four rocks",
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q026.webp",
+    "sourcePages": [
+      8
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Stress and strain",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-027",
+    "year": 2014,
+    "questionNumber": 27,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "A closed form belonging to crystal class 2 intercepts the axes at a = 1, b = I and c 00. The name and the Miller Indices of the form are",
+    "options": {
+      "A": "Octahedron (l I l)",
+      "B": "Hexoctahedron (321)",
+      "C": "Cube (100)",
+      "D": "Dodecahedron (1 10)"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q027.webp",
+    "sourcePages": [
+      8
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Crystallography",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-028",
+    "year": 2014,
+    "questionNumber": 28,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Match the mineral deposits in Group-I with the localities of their occurrences in Group-II. Group-I Group-II P. Lignite 1. Dariba Q. Fluorite 2. Noamundi R. Chromite 3. Panandhro s. Sphalerite-Galena 4. Amba Dongar 5. Naushahi",
+    "options": {
+      "A": "P-2, Q-3, R-4, S-5",
+      "B": "P-3, Q-4, R-5, S-1",
+      "C": "P-3, Q-4, R-2, S-1",
+      "D": "P-4, Q-5, R-1, S-2"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q028.webp",
+    "sourcePages": [
+      8
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Fuels",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-029",
+    "year": 2014,
+    "questionNumber": 29,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Match the minerals in Group-I with their optical properties in Group-II. Group-I Group-II P. Quartz 1. Oblique extinction Q. Hornblende 2. Isotropic R. Muscovite 3. Mottled extinction S. Garnet 4. Uniaxial positive",
+    "options": {
+      "A": "P-3, Q-2, R-1, S-4",
+      "B": "P-4, Q-3, R-2, S-1",
+      "C": "P-4, Q-1, R-3, S-2",
+      "D": "P-3, Q-4, R-1, S-2"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q029.webp",
+    "sourcePages": [
+      9
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Optical mineralogy",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-030",
+    "year": 2014,
+    "questionNumber": 30,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Two minerals, P and Q, were studied under the microscope. Mineral P is characterized by two orthogonal cleavages. Mineral Q has more than one set of cleavage, but these are NOT at right angles; Q also changes relief on rotation of the stage. Identify P and Q from the following alternatives:",
+    "options": {
+      "A": "P - hornblende, Q - calcite",
+      "B": "P - calcite, Q - diopside",
+      "C": "P - diopside, Q - hornblende",
+      "D": "P - diopside, Q - calcite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q030.webp",
+    "sourcePages": [
+      9
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Optical mineralogy",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-031",
+    "year": 2014,
+    "questionNumber": 31,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "A potash-rich ultrabasic rock containing phlogopite both as megacrysts and groundmass is",
+    "options": {
+      "A": "leucite syenite",
+      "B": "K-rich granite",
+      "C": "carbonatite",
+      "D": "kimberlite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q031.webp",
+    "sourcePages": [
+      9
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Rocks and their origins",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-032",
+    "year": 2014,
+    "questionNumber": 32,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Identify the interference figure given below.",
+    "options": {
+      "A": "Biaxial optic normal figure",
+      "B": "Biaxial acute bisectrix figure",
+      "C": "Uniaxial optic axis figure",
+      "D": "Uniaxial flash figure"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q032.webp",
+    "sourcePages": [
+      9
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Optical mineralogy",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-033",
+    "year": 2014,
+    "questionNumber": 33,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Match the genera in Group-I with the phyla in Group-II. Group-I Group-II P. Mya 1. Echinodermata Q. Micraster 2. Mollusca R. Olenoides 3. Brachiopoda S. Leptaena 4. Arthropoda",
+    "options": {
+      "A": "P-3, Q-4, R-1, S-2",
+      "B": "P-2, Q-1, R-3, S-4",
+      "C": "P-2, Q-4, R-1, S-3",
+      "D": "P-2, Q-1, R-4, S-3"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q033.webp",
+    "sourcePages": [
+      10
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-034",
+    "year": 2014,
+    "questionNumber": 34,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Match the landforms given in Group-I with the causative processes given in Group-II. Group-I Group-II P. Strath 1. Glacial deposition Q. Drumlins 2. Glacial erosion R. Cirque 3. Fluvial deposition S. Point bar 4. Fluvial erosion p-4, Q-1, R-2, S-3",
+    "options": {
+      "A": "P-4, Q-1, R-2, S-3",
+      "B": "P-3, Q-1, R-2, S-4",
+      "C": "P-4, Q-2, R-1, S-3",
+      "D": "P-1, Q-2, R-3, S-4"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q034.webp",
+    "sourcePages": [
+      10
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Glacial landforms",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-035",
+    "year": 2014,
+    "questionNumber": 35,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which of the following symbols indicates a synform?",
+    "options": {
+      "A": "(A)",
+      "B": "(B)",
+      "C": "(C)",
+      "D": "(D)"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q035.webp",
+    "sourcePages": [
+      10
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Structural analysis",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-036",
+    "year": 2014,
+    "questionNumber": 36,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 5,
+    "questionText": "The figure below is a schematic section across an ocean-ocean subduction zone. Identify the features A, B and C that are characterized by sedimentary accumulations. What does the elevated zone D represent? What is the zone E that lies on both sides of the subducting oceanic lithosphere? mean sea level mean sea level c oceanic lithosphere oceanic lithosphere B: c: D: E:",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q036.webp",
+    "sourcePages": [
+      11
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Plate tectonics",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-037",
+    "year": 2014,
+    "questionNumber": 37,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 5,
+    "questionText": "Given below is a list of gastropods. Conus, Turritella, Vermetus, Calliostoma, Aporrhais, Acteonella, Schizostoma, Bellerophon Identify the biconical, discoidal and turretted forms. Biconical: Discoidal: Turretted: Distinguish between holostomatous and siphonostomatous apertures in gastropods.",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q037.webp",
+    "sourcePages": [
+      12
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-038",
+    "year": 2014,
+    "questionNumber": 38,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 5,
+    "questionText": "Based on the geological map, answer the questions below. s 30 plane and axis of tE fold Dip of tie s s s s 50 F s s s 100 Identify the nature of the surface passing through A. Identify the sets of beds and the relative ages of those sets. Identify the nature of the fold at B. In the map, vertical fault F-F cuts across the dyke and adjacent beds. Find the nature of slip along the fault. Why is the dyke NOT displaced by the fault?",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q038.webp",
+    "sourcePages": [
+      13
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Faults and shear zones",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-039",
+    "year": 2014,
+    "questionNumber": 39,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 5,
+    "questionText": "Which type of topography and climatic conditions are suitable for formation of plateau-type bauxite deposits? Name two essential minerals found in bauxite. The figure below shows an idealized anticlinal hydrocarbon reservoir containing oil, gas and water. Which zone out of A, B and C will be occupied predominantly by oil, and why?",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q039.webp",
+    "sourcePages": [
+      14
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Fuels",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-040",
+    "year": 2014,
+    "questionNumber": 40,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 5,
+    "questionText": "Study the textural relations given below: Schistosity (muscovite + biotite) Garnet Chlorite Staurolite In what sequence are the minerals garnet, chlorite and staurolite formed? Give reasons for your answer. Two pelitic rocks, A and B, contain the following assemblages: A : Quartz-sillimanite-garnet-muscovite-biotite-graphite B : Quartz-sillimanite-garnet-K-feldspar-biotite-graphite Which of the two can be called a 'khondalite', and why?",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q040.webp",
+    "sourcePages": [
+      15
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Metamorphic petrology",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-041",
+    "year": 2014,
+    "questionNumber": 41,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 5,
+    "questionText": "The figure below represents an isobaric binary system involving the solid phases A, B and C and their liquidus phase relations. Based on the figure, answer the following questions. Liquid X Liquid Y liquidus s Field 2 Field 1 c Composition What phases (among A, B, C and liquid) are stable in Field 1 and Field 2, respectively? At which point in this figure can a 'corona' texture develop? Trace the equilibrium crystallization histories of liquid X and liquid Y.",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q041.webp",
+    "sourcePages": [
+      16
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Phase equilibria",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-042",
+    "year": 2014,
+    "questionNumber": 42,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 5,
+    "questionText": "The figure below is a stereographic projection of the symmetry elements in the class 4/m of the Tetragonal system, with a tetrad axis normal to a plane of symmetry. Given the projection of one face (marked by a dot in the figure), how many faces will the form have? What is the name of this form? Write the Si:O ratios of olivine, diopside and nepheline.",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q042.webp",
+    "sourcePages": [
+      17
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Crystallography",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2014-043",
+    "year": 2014,
+    "questionNumber": 43,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 5,
+    "questionText": "A stratigraphic column, consisting of formations A, B and C (from bottom to top), having mutual gradational contacts, is characterized as follows: C — shore-face sandstone B — inner to middle shelf sandstone-shale alternation A — outer shelf mud with occasional thin sandstone What does this stratigraphic column indicate — transgression or regression? Justify. Which formation has the sandstone with the least matrix, and why? Which formation has the most rounded sand grains?",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2014/q043.webp",
+    "sourcePages": [
+      18
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Indian stratigraphy",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "OCR",
+    "correctAnswer": null
+  }
+]

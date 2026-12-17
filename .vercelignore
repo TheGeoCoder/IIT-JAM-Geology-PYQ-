@@ -1,0 +1,20 @@
+.strata/
+.env*
+tmp/
+.next/
+node_modules/
+*.tsbuildinfo
+*.log
+out/
+__pycache__/
+DATA/JAM previous questions/
+**/*.pdf
+DATA/*.json
+scripts/*.ps1
+scripts/*.sql
+scripts/*.py
+scripts/*.mjs
+docs/
+tests/
+README.md
+AGENTS.md

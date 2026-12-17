@@ -1,0 +1,1676 @@
+[
+  {
+    "id": "jam-gg-2018-001",
+    "year": 2018,
+    "questionNumber": 1,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Which one among the following planets in the Solar system is most similar in size to the Earth?",
+    "options": {
+      "A": "Mercury",
+      "B": "Venus",
+      "C": "Neptune",
+      "D": "Uranus"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q001.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Solar system",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "B"
+  },
+  {
+    "id": "jam-gg-2018-002",
+    "year": 2018,
+    "questionNumber": 2,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "In which one of the following tectonic settings are the highest mountain chains and thickest crust found?",
+    "options": {
+      "A": "Island arc",
+      "B": "Continental arc",
+      "C": "Continental collision",
+      "D": "Transcurrent"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q002.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Plate tectonics",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "C"
+  },
+  {
+    "id": "jam-gg-2018-003",
+    "year": 2018,
+    "questionNumber": 3,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "The second-most abundant oxide in the Earth’s crust is",
+    "options": {
+      "A": "Al2O3",
+      "B": "SiO2",
+      "C": "CaO",
+      "D": "Na2O"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q003.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Geophysics",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "A"
+  },
+  {
+    "id": "jam-gg-2018-004",
+    "year": 2018,
+    "questionNumber": 4,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "The type of dentition found in Trigonia is",
+    "options": {
+      "A": "schizodont",
+      "B": "taxodont",
+      "C": "pachydont",
+      "D": "isodont"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q004.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "A"
+  },
+  {
+    "id": "jam-gg-2018-005",
+    "year": 2018,
+    "questionNumber": 5,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Which one of the following minerals has isolated (SiO4)4– tetrahedra linked by divalent cations in octahedral coordination?",
+    "options": {
+      "A": "Muscovite",
+      "B": "Quartz",
+      "C": "Beryl",
+      "D": "Olivine"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q005.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Mineral chemistry",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "D"
+  },
+  {
+    "id": "jam-gg-2018-006",
+    "year": 2018,
+    "questionNumber": 6,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Which one of the following is NOT found in an extensional setting?",
+    "options": {
+      "A": "Normal faults",
+      "B": "Horsts",
+      "C": "Rifts",
+      "D": "Thrust faults"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q006.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Structural analysis",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "D"
+  },
+  {
+    "id": "jam-gg-2018-007",
+    "year": 2018,
+    "questionNumber": 7,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "The texture characterized by exsolved lamellae of albite in K-feldspar is known as",
+    "options": {
+      "A": "myrmekite",
+      "B": "graphic",
+      "C": "perthite",
+      "D": "antiperthite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q007.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Mineral identification",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "C"
+  },
+  {
+    "id": "jam-gg-2018-008",
+    "year": 2018,
+    "questionNumber": 8,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Fissility is best shown by",
+    "options": {
+      "A": "sandstone",
+      "B": "siltstone",
+      "C": "shale",
+      "D": "limestone"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q008.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Rocks and their origins",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "C"
+  },
+  {
+    "id": "jam-gg-2018-009",
+    "year": 2018,
+    "questionNumber": 9,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Petroleum is NOT commercially produced from",
+    "options": {
+      "A": "Krishna–Godavari basin",
+      "B": "Cauvery–Palar basin",
+      "C": "Cambay basin",
+      "D": "Vindhyan basin"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q009.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Fuels",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "D"
+  },
+  {
+    "id": "jam-gg-2018-010",
+    "year": 2018,
+    "questionNumber": 10,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Among the following, the mineral showing acicular habit is",
+    "options": {
+      "A": "kyanite",
+      "B": "tourmaline",
+      "C": "biotite",
+      "D": "sillimanite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q010.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Physical properties",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "D"
+  },
+  {
+    "id": "jam-gg-2018-011",
+    "year": 2018,
+    "questionNumber": 11,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Isostasy involves ___________ continental mountain belts.",
+    "options": {
+      "A": "compensation in",
+      "B": "creation of",
+      "C": "destruction of",
+      "D": "thrusting in"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q011.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Geophysics",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "A"
+  },
+  {
+    "id": "jam-gg-2018-012",
+    "year": 2018,
+    "questionNumber": 12,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Identify the pair from the following list that is NOT correctly matched.",
+    "options": {
+      "A": "Caldera – stratovolcano",
+      "B": "Pillow basalt – subaerial eruption",
+      "C": "Ropy lava – pahoehoe flow",
+      "D": "Amygdales – filled vesicles"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q012.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Rocks and their origins",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "B"
+  },
+  {
+    "id": "jam-gg-2018-013",
+    "year": 2018,
+    "questionNumber": 13,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Wilson orogenic cycle in continents is initiated by",
+    "options": {
+      "A": "collision",
+      "B": "rifting",
+      "C": "drifting",
+      "D": "subduction"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q013.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Earth systems",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "B"
+  },
+  {
+    "id": "jam-gg-2018-014",
+    "year": 2018,
+    "questionNumber": 14,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Match the processes in Group I with corresponding geomorphic features in Group II. Group I Group II P. Dissolution 1. Mushroom rocks Q. Abrasion 2. Exfoliation domes R. Deposition 3. Sinkholes S. Onion skin weathering 4. Moraines",
+    "options": {
+      "A": "P-1 Q-3 R-2 S-4",
+      "B": "P-3 Q-1 R-2 S-4",
+      "C": "P-3 Q-1 R-4 S-2",
+      "D": "P-2 Q-1 R-4 S-3"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q014.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Glacial landforms",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "C"
+  },
+  {
+    "id": "jam-gg-2018-015",
+    "year": 2018,
+    "questionNumber": 15,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "The orientations of the fold axis and axial plane in the given figure indicate",
+    "options": {
+      "A": "reclined fold",
+      "B": "vertical fold",
+      "C": "recumbent fold",
+      "D": "horizontal fold"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q015.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Folds",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "A"
+  },
+  {
+    "id": "jam-gg-2018-016",
+    "year": 2018,
+    "questionNumber": 16,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Identify the correct morphological features corresponding to numbers I – IV in the echinoid illustrated below:",
+    "options": {
+      "A": "I-Periproct II-Ambulacra III-Interambulacra IV-Peristome",
+      "B": "I-Periproct II-Interambulacra III-Ambulacra IV-Peristome",
+      "C": "I-Peristome II-Interambulacra III-Ambulacra IV-Periproct",
+      "D": "I-Peristome II-Ambulacra III-Interambulacra IV-Periproct"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q016.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "A"
+  },
+  {
+    "id": "jam-gg-2018-017",
+    "year": 2018,
+    "questionNumber": 17,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "The correct order of marine benthic habitats with increasing water depths is",
+    "options": {
+      "A": "abyssal, bathyal, neritic",
+      "B": "neritic, abyssal, bathyal",
+      "C": "neritic, bathyal, abyssal",
+      "D": "bathyal, abyssal, neritic"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q017.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Fossil identification",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "C"
+  },
+  {
+    "id": "jam-gg-2018-018",
+    "year": 2018,
+    "questionNumber": 18,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one of the following invertebrates has the most primitive visual system?",
+    "options": {
+      "A": "Ammonites",
+      "B": "Brachiopods",
+      "C": "Gastropods",
+      "D": "Trilobites"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q018.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "D"
+  },
+  {
+    "id": "jam-gg-2018-019",
+    "year": 2018,
+    "questionNumber": 19,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "The correct chronological sequence (older to younger) of the Precambrian stratigraphic units listed below is",
+    "options": {
+      "A": "Sargur Group, Chitradurga Group, Alwar Group, Kaimur Group",
+      "B": "Chitradurga Group, Sargur Group, Kaimur Group, Alwar Group",
+      "C": "Sargur Group, Alwar Group, Chitradurga Group, Kaimur Group",
+      "D": "Sargur Group, Chitradurga Group, Kaimur Group, Alwar Group"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q019.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Indian stratigraphy",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "A"
+  },
+  {
+    "id": "jam-gg-2018-020",
+    "year": 2018,
+    "questionNumber": 20,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Match the Formations in Group I with corresponding characteristic fossils in Group II. Group I Group II P. Barakar Formation 1. Stegodon Q. Uttatur Formation 2. Sauropoda R. Dhok Pathan Formation 3. Belemnites S. Lameta Formation 4. Glossopteris",
+    "options": {
+      "A": "P-3 Q-1 R-4 S-2",
+      "B": "P-4 Q-3 R-1 S-2",
+      "C": "P-3 Q-4 R-1 S-2",
+      "D": "P-4 Q-3 R-2 S-1"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q020.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Indian stratigraphy",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "B"
+  },
+  {
+    "id": "jam-gg-2018-021",
+    "year": 2018,
+    "questionNumber": 21,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one of the following sedimentary structures is NOT used for determining top and bottom of beds?",
+    "options": {
+      "A": "Mud cracks",
+      "B": "Load and flame structures",
+      "C": "Sharp-crested wave ripples",
+      "D": "Plane lamination"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q021.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Sedimentary petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "D"
+  },
+  {
+    "id": "jam-gg-2018-022",
+    "year": 2018,
+    "questionNumber": 22,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Identify the rocks P and Q in the diagram as per the IUGS classification.",
+    "options": {
+      "A": "P – Websterite, Q – Wehrlite",
+      "B": "P – Dunite, Q – Websterite",
+      "C": "P – Websterite, Q – Dunite",
+      "D": "P – Harzburgite, Q – Wehrlite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q022.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Rocks and their origins",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "D"
+  },
+  {
+    "id": "jam-gg-2018-023",
+    "year": 2018,
+    "questionNumber": 23,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one of the following is produced by a closed-system metamorphic reaction between muscovite and quartz?",
+    "options": {
+      "A": "orthoclase + sillimanite",
+      "B": "orthoclase + biotite",
+      "C": "plagioclase + biotite",
+      "D": "plagioclase + sillimanite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q023.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Metamorphic petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "A"
+  },
+  {
+    "id": "jam-gg-2018-024",
+    "year": 2018,
+    "questionNumber": 24,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "The assemblage staurolite + garnet + biotite + muscovite + quartz in pelites is stable in",
+    "options": {
+      "A": "greenschist facies",
+      "B": "amphibolite facies",
+      "C": "granulite facies",
+      "D": "pyroxene hornfels facies"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q024.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Metamorphic petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "B"
+  },
+  {
+    "id": "jam-gg-2018-025",
+    "year": 2018,
+    "questionNumber": 25,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Conglomerates are commonly deposited in",
+    "options": {
+      "A": "aeolian dunes",
+      "B": "tidal flats",
+      "C": "alluvial fans",
+      "D": "river flood plains"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q025.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Sedimentary petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "C"
+  },
+  {
+    "id": "jam-gg-2018-026",
+    "year": 2018,
+    "questionNumber": 26,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Match the mineral deposits in Group I with corresponding Indian occurrences in Group II. Group I Group II P. Iron 1. Mangampet, Andhra Pradesh Q. Uranium 2. Balaghat, Madhya Pradesh R. Manganese 3. Narwa Pahar, Jharkhand S. Baryte 4. Hospet, Karnataka",
+    "options": {
+      "A": "P-1 Q-3 R-4 S-2",
+      "B": "P-4 Q-1 R-3 S-2",
+      "C": "P-3 Q-4 R-2 S-1",
+      "D": "P-4 Q-3 R-2 S-1"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q026.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Ore deposits",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "D"
+  },
+  {
+    "id": "jam-gg-2018-027",
+    "year": 2018,
+    "questionNumber": 27,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one of the following processes is responsible for the formation of syngenetic Ni-Cu sulphide ore in gabbro-noritic rocks?",
+    "options": {
+      "A": "Hydrothermal replacement",
+      "B": "Volcanic exhalation",
+      "C": "Liquid immiscibility",
+      "D": "Contact metamorphism"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q027.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Ore genesis",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "C"
+  },
+  {
+    "id": "jam-gg-2018-028",
+    "year": 2018,
+    "questionNumber": 28,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Dashed lines in the figures given below represent joints. Considering only the orientations of the joints and the slope face, which one of the following represents the most stable slope?",
+    "options": {
+      "A": "(A)",
+      "B": "(B)",
+      "C": "(C)",
+      "D": "(D)"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q028.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Engineering geology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "B"
+  },
+  {
+    "id": "jam-gg-2018-029",
+    "year": 2018,
+    "questionNumber": 29,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Match the morphological features/life processes in Group I with corresponding organisms in Group II. Group I Group II P. Water vascular system 1. Cephalopoda Q. Moulting 2. Echinodermata R. Jet propulsion locomotion 3. Brachiopoda S. Lophophore 4. Trilobita",
+    "options": {
+      "A": "P-2 Q-3 R-1 S-4",
+      "B": "P-3 Q-4 R-2 S-1",
+      "C": "P-2 Q-4 R-1 S-3",
+      "D": "P-4 Q-3 R-2 S-1"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q029.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "C"
+  },
+  {
+    "id": "jam-gg-2018-030",
+    "year": 2018,
+    "questionNumber": 30,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Match the plutonic rocks in Group I with corresponding volcanic equivalents in Group II. Group I Group II P. Granite 1. Andesite Q. Syenite 2. Basalt R. Diorite 3. Rhyolite S. Gabbro 4. Trachyte",
+    "options": {
+      "A": "P-2 Q-3 R-4 S-1",
+      "B": "P-3 Q-4 R-1 S-2",
+      "C": "P-4 Q-3 R-1 S-2",
+      "D": "P-3 Q-4 R-2 S-1"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q030.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Igneous petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "B"
+  },
+  {
+    "id": "jam-gg-2018-031",
+    "year": 2018,
+    "questionNumber": 31,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "Which of the following change(s) when a dipping bed with a plunging lineation is rotated about a vertical axis?",
+    "options": {
+      "A": "Dip amount of bed",
+      "B": "Plunge amount of lineation",
+      "C": "Plunge direction of lineation",
+      "D": "Strike of bed"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q031.webp",
+    "sourcePages": [
+      8
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Structural geometry",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "jam-gg-2018-032",
+    "year": 2018,
+    "questionNumber": 32,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "Which of the following indicate(s) the presence of directed stress in a rock?",
+    "options": {
+      "A": "Porphyritic texture",
+      "B": "Schistosity",
+      "C": "Gneissosity",
+      "D": "Mylonitic texture"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q032.webp",
+    "sourcePages": [
+      8
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Stress and strain",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "jam-gg-2018-033",
+    "year": 2018,
+    "questionNumber": 33,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "The correct combination(s) of ranks and corresponding categories of stratigraphic units is/are",
+    "options": {
+      "A": "Formation – Lithostratigraphy",
+      "B": "System – Chronostratigraphy",
+      "C": "Period – Chronostratigraphy",
+      "D": "Group – Biostratigraphy"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q033.webp",
+    "sourcePages": [
+      8
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Indian stratigraphy",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "id": "jam-gg-2018-034",
+    "year": 2018,
+    "questionNumber": 34,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "The correct order(s) of stability of silica polymorphs with increasing pressure is/are",
+    "options": {
+      "A": "Quartz – Coesite – Stishovite",
+      "B": "Quartz – Stishovite – Coesite",
+      "C": "Tridymite – Coesite – Stishovite",
+      "D": "Tridymite – Stishovite – Coesite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q034.webp",
+    "sourcePages": [
+      8
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Mineral identification",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "A",
+      "C"
+    ]
+  },
+  {
+    "id": "jam-gg-2018-035",
+    "year": 2018,
+    "questionNumber": 35,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "Which of the following statement(s) is/are correct for the upper hemisphere stereographic projection of a crystal given below?",
+    "options": {
+      "A": "Angle between the axes, α = β = γ = 90º",
+      "B": "Crystal contains 1 tetrad",
+      "C": "Crystal contains 4 diads",
+      "D": "Crystal contains 5 mirror planes"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q035.webp",
+    "sourcePages": [
+      8
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Crystallography",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "jam-gg-2018-036",
+    "year": 2018,
+    "questionNumber": 36,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "Which of the following statement(s) is/are correct?",
+    "options": {
+      "A": "An isotropic mineral remains dark through 360º rotation of stage under crossed polars",
+      "B": "Pleochroism is the change of colour of a mineral during rotation under crossed polars",
+      "C": "Minerals of the Triclinic system are optically uniaxial",
+      "D": "Melatope in an interference figure marks the emergence of an optic axis"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q036.webp",
+    "sourcePages": [
+      8
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Mineral identification",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "A",
+      "D"
+    ]
+  },
+  {
+    "id": "jam-gg-2018-037",
+    "year": 2018,
+    "questionNumber": 37,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "Hermatypic corals are typically found in",
+    "options": {
+      "A": "the photic zone",
+      "B": "warm and clear water",
+      "C": "cool deep water",
+      "D": "reefs"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q037.webp",
+    "sourcePages": [
+      9
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "A",
+      "B",
+      "D"
+    ]
+  },
+  {
+    "id": "jam-gg-2018-038",
+    "year": 2018,
+    "questionNumber": 38,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "Choose the characteristic mineral(s) formed in the supergene enriched zone of a sulphide deposit.",
+    "options": {
+      "A": "Psilomelane",
+      "B": "Covellite",
+      "C": "Cassiterite",
+      "D": "Chalcocite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q038.webp",
+    "sourcePages": [
+      9
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Ore genesis",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "B",
+      "D"
+    ]
+  },
+  {
+    "id": "jam-gg-2018-039",
+    "year": 2018,
+    "questionNumber": 39,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "Which of the following is/are true for crystallization of plagioclase phenocrysts from a basic magma forming a layered intrusion?",
+    "options": {
+      "A": "Cumulus texture at the base",
+      "B": "Anorthite-rich early plagioclase at the base",
+      "C": "Albite-rich late plagioclase at the top",
+      "D": "Quench texture at the base"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q039.webp",
+    "sourcePages": [
+      9
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Igneous petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "jam-gg-2018-040",
+    "year": 2018,
+    "questionNumber": 40,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "Major mass extinction events occurred in the",
+    "options": {
+      "A": "end Silurian",
+      "B": "end Carboniferous",
+      "C": "end Permian",
+      "D": "early Devonian"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q040.webp",
+    "sourcePages": [
+      9
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Fossil record",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "C"
+    ]
+  },
+  {
+    "id": "jam-gg-2018-041",
+    "year": 2018,
+    "questionNumber": 41,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "When plotted on a map of 1:50000 scale, a 2 km long dyke exposed on a horizontal surface has a length of _____cm (answer in one decimal place).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q041.webp",
+    "sourcePages": [
+      10
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Topographic maps",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 4.0,
+      "max": 4.0
+    }
+  },
+  {
+    "id": "jam-gg-2018-042",
+    "year": 2018,
+    "questionNumber": 42,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "The valency of iron in hematite is _____.",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q042.webp",
+    "sourcePages": [
+      10
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Mineral identification",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 3.0,
+      "max": 3.0
+    }
+  },
+  {
+    "id": "jam-gg-2018-043",
+    "year": 2018,
+    "questionNumber": 43,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "A crustal rock is at a lithostatic pressure of 3 kbar and a temperature of 275ºC. If the lithostatic pressure increases at a uniform rate of 0.3 kbar/km, and the surface temperature is 25ºC, the geothermal gradient (in ºC/km) is_____ (answer in one decimal place).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q043.webp",
+    "sourcePages": [
+      10
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Geophysics",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 25.0,
+      "max": 25.0
+    }
+  },
+  {
+    "id": "jam-gg-2018-044",
+    "year": 2018,
+    "questionNumber": 44,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "The absolute difference in the Moh’s hardness values of the two silicates among the minerals listed below is _____. Apatite, Corundum, Gypsum, Talc, Topaz",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q044.webp",
+    "sourcePages": [
+      10
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Mineral chemistry",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 7.0,
+      "max": 7.0
+    }
+  },
+  {
+    "id": "jam-gg-2018-045",
+    "year": 2018,
+    "questionNumber": 45,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "Attitudes of beds in sequences A (younger) and B (older), separated by an unconformity UU, are given in the following sectional view. If UU was horizontal when sequence A was deposited, the dip amount of beds in sequence B at that time was _____ (answer in one decimal place).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q045.webp",
+    "sourcePages": [
+      10
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Geological maps and sections",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 50.0,
+      "max": 50.0
+    }
+  },
+  {
+    "id": "jam-gg-2018-046",
+    "year": 2018,
+    "questionNumber": 46,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "The number of alpha (α) particles emitted to produce a daughter isotope of 206Pb from a parent isotope of 238U by radioactive decay is _____.",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q046.webp",
+    "sourcePages": [
+      10
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Geochronology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 8.0,
+      "max": 8.0
+    }
+  },
+  {
+    "id": "jam-gg-2018-047",
+    "year": 2018,
+    "questionNumber": 47,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "The dip slip on a fault 000º, 30ºE is 10 m. Assuming slip equals separation here, the throw on the fault is _____ m (answer in one decimal place).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q047.webp",
+    "sourcePages": [
+      10
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Faults and shear zones",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 5.0,
+      "max": 5.0
+    }
+  },
+  {
+    "id": "jam-gg-2018-048",
+    "year": 2018,
+    "questionNumber": 48,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "A continuous 10 m thick sequence of shale was deposited in 10,000 years at uniform rate of sedimentation. The number of samples that must be collected at equal stratigraphic intervals to sample the succession every 500 years is ______.",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q048.webp",
+    "sourcePages": [
+      11
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Sedimentary petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 20.0,
+      "max": 20.0
+    }
+  },
+  {
+    "id": "jam-gg-2018-049",
+    "year": 2018,
+    "questionNumber": 49,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "Attitudes of the two limbs of a non-plunging kink fold shown below are 045º, 20ºSE and 045º, 40ºNW. The dip amount (in degrees) of the axial plane of the kink fold is _____ (answer in one decimal place).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q049.webp",
+    "sourcePages": [
+      11
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Folds",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 70.0,
+      "max": 90.0
+    }
+  },
+  {
+    "id": "jam-gg-2018-050",
+    "year": 2018,
+    "questionNumber": 50,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "In the garnet formula (Fe2.5Mg0.3Cax)Al2Si3O12, x represents the number of atoms of Ca. The mole % of grossular in the garnet is _____ (answer in one decimal place).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q050.webp",
+    "sourcePages": [
+      11
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Mineral chemistry",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 6.6,
+      "max": 6.8
+    }
+  },
+  {
+    "id": "jam-gg-2018-051",
+    "year": 2018,
+    "questionNumber": 51,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "Assuming the Earth to be an ideal sphere, the volume % of the core relative to the total volume of the Earth is _____ (answer in one decimal place).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q051.webp",
+    "sourcePages": [
+      11
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Geophysics",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 14.0,
+      "max": 18.0
+    }
+  },
+  {
+    "id": "jam-gg-2018-052",
+    "year": 2018,
+    "questionNumber": 52,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "Based on 8 oxygen atoms, the number of silicon atoms in a plagioclase of composition Ab20An80 is ____ (answer in one decimal place).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q052.webp",
+    "sourcePages": [
+      11
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Mineral chemistry",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 2.2,
+      "max": 2.2
+    }
+  },
+  {
+    "id": "jam-gg-2018-053",
+    "year": 2018,
+    "questionNumber": 53,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "600 tons of low grade iron ore (40% Fe) are blended with 400 tons of high grade iron ore (65% Fe). The grade of the blended ore is _____ % Fe (answer in one decimal place).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q053.webp",
+    "sourcePages": [
+      11
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Ore reserves and mining",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 50.0,
+      "max": 50.0
+    }
+  },
+  {
+    "id": "jam-gg-2018-054",
+    "year": 2018,
+    "questionNumber": 54,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "The mass of a fully dried rock sample of volume 100 cm3 is 300 g. The mass of the sample, when fully saturated with water of density 1.00 g/cm3, is 325 g. Assuming no volume change, the computed porosity of the rock is _____ % (answer in one decimal place).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q054.webp",
+    "sourcePages": [
+      11
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Hydrogeology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 25.0,
+      "max": 25.0
+    }
+  },
+  {
+    "id": "jam-gg-2018-055",
+    "year": 2018,
+    "questionNumber": 55,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "When a dunite comprising pure forsterite undergoes melting, the weight % of MgO in the melt is _____ (answer in one decimal place; given molecular weights of SiO2 = 60.08; MgO = 40.30).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q055.webp",
+    "sourcePages": [
+      11
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Igneous petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 57.0,
+      "max": 57.5
+    }
+  },
+  {
+    "id": "jam-gg-2018-056",
+    "year": 2018,
+    "questionNumber": 56,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "A block of rock with a mass of 72 kg slides on a surface inclined at an angle of 30º as shown in the figure. Assuming no cohesion and friction, the force ‘F’ is _____ Newton (answer in one decimal place; acceleration due to gravity = 9.8 m/s2).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q056.webp",
+    "sourcePages": [
+      12
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Engineering geology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 352.8,
+      "max": 352.8
+    }
+  },
+  {
+    "id": "jam-gg-2018-057",
+    "year": 2018,
+    "questionNumber": 57,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "The true thickness of Bed A in the map given below is _____ m (answer in one decimal place).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q057.webp",
+    "sourcePages": [
+      12
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Geological maps and sections",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 89.0,
+      "max": 90.0
+    }
+  },
+  {
+    "id": "jam-gg-2018-058",
+    "year": 2018,
+    "questionNumber": 58,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "A melt containing 900 moles of anorthite and 100 moles of diopside undergoes crystallization. The number of moles of anorthite that crystallizes as the melt composition moves from P to Q is ____.",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q058.webp",
+    "sourcePages": [
+      12
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Igneous petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 800.0,
+      "max": 800.0
+    }
+  },
+  {
+    "id": "jam-gg-2018-059",
+    "year": 2018,
+    "questionNumber": 59,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "A confined sandstone aquifer with a uniform cross-sectional area of 7 m2 and a hydraulic conductivity of 2 m/s, transmits water across a hydraulic gradient of 3.2. Assuming steady state Darcian flow, the volumetric flow rate through the aquifer is _____ m3/s (answer in one decimal place).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q059.webp",
+    "sourcePages": [
+      13
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Hydrogeology",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 44.8,
+      "max": 44.8
+    }
+  },
+  {
+    "id": "jam-gg-2018-060",
+    "year": 2018,
+    "questionNumber": 60,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "A diamondiferous lamproite is ultrapotassic and has a molar K2O/Na2O ratio of 11. If the Na2O content of the rock is 0.62 wt%, the K2O content is _____ wt% (answer in one decimal place; molecular weight of Na2O = 61.98, and K2O = 94.20).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2018/q060.webp",
+    "sourcePages": [
+      13
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Rocks and their origins",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 10.3,
+      "max": 10.5
+    }
+  }
+]

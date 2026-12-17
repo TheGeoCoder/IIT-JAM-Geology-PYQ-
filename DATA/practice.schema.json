@@ -1,0 +1,281 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IIT JAM Geology practice questions, 2005\u20132014",
+  "description": "Practice only. Original printed numbering retained. Keys unavailable.",
+  "type": "array",
+  "minItems": 1,
+  "uniqueItems": true,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "year",
+      "questionNumber",
+      "section",
+      "type",
+      "marks",
+      "questionText",
+      "options",
+      "correctAnswer",
+      "explanation",
+      "explanationStatus",
+      "topic",
+      "subtopic",
+      "difficulty",
+      "hasImage"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^jam-gg-[0-9]{4}-[0-9]{3}$"
+      },
+      "year": {
+        "type": "integer",
+        "minimum": 2005,
+        "maximum": 2014
+      },
+      "questionNumber": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 44
+      },
+      "section": {
+        "enum": [
+          "Objective",
+          "Descriptive",
+          "Fill in the blank"
+        ]
+      },
+      "type": {
+        "enum": [
+          "MCQ",
+          "Written",
+          "Fill"
+        ]
+      },
+      "marks": {
+        "enum": [
+          1,
+          2,
+          3,
+          5,
+          15
+        ]
+      },
+      "questionText": {
+        "$ref": "#/$defs/text"
+      },
+      "options": {
+        "description": "A-D for choice questions, null for NAT."
+      },
+      "correctAnswer": {
+        "type": "null"
+      },
+      "explanation": {
+        "anyOf": [
+          {
+            "$ref": "#/$defs/text"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "explanationStatus": {
+        "enum": [
+          "AI-generated",
+          "Reviewed",
+          "Pending"
+        ]
+      },
+      "topic": {
+        "enum": [
+          "The Planet Earth",
+          "Geomorphology",
+          "Structural Geology",
+          "Palaeontology",
+          "Stratigraphy",
+          "Mineralogy",
+          "Petrology",
+          "Economic Geology",
+          "Applied Geology"
+        ]
+      },
+      "subtopic": {
+        "$ref": "#/$defs/text"
+      },
+      "difficulty": {
+        "enum": [
+          "Easy",
+          "Medium",
+          "Hard"
+        ]
+      },
+      "hasImage": {
+        "type": "boolean"
+      },
+      "imageIncludesText": {
+        "type": "boolean"
+      },
+      "sourcePages": {
+        "type": "array",
+        "items": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "minItems": 1,
+        "uniqueItems": true
+      },
+      "transcription": {
+        "enum": [
+          "PDF",
+          "OCR"
+        ]
+      },
+      "imageUrl": {
+        "type": "string",
+        "pattern": "^/images/questions/[0-9]{4}/[A-Za-z0-9_-]+[.](png|jpg|jpeg|webp|svg)$"
+      }
+    },
+    "oneOf": [
+      {
+        "properties": {
+          "type": {
+            "const": "MCQ"
+          },
+          "section": {
+            "const": "Objective"
+          },
+          "options": {
+            "$ref": "#/$defs/options"
+          }
+        }
+      },
+      {
+        "properties": {
+          "type": {
+            "const": "Written"
+          },
+          "section": {
+            "const": "Descriptive"
+          },
+          "options": {
+            "type": "null"
+          }
+        }
+      },
+      {
+        "properties": {
+          "type": {
+            "const": "Fill"
+          },
+          "section": {
+            "const": "Fill in the blank"
+          },
+          "options": {
+            "type": "null"
+          }
+        }
+      }
+    ],
+    "allOf": [
+      {
+        "if": {
+          "required": [
+            "imageIncludesText"
+          ],
+          "properties": {
+            "imageIncludesText": {
+              "const": true
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "sourcePages",
+            "transcription"
+          ],
+          "properties": {
+            "hasImage": {
+              "const": true
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "hasImage": {
+              "const": true
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "imageUrl"
+          ]
+        },
+        "else": {
+          "not": {
+            "required": [
+              "imageUrl"
+            ]
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "explanationStatus": {
+              "const": "Pending"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "explanation": {
+              "type": "null"
+            }
+          }
+        },
+        "else": {
+          "properties": {
+            "explanation": {
+              "$ref": "#/$defs/text"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "$defs": {
+    "text": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "letter": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "options": {
+      "type": "object",
+      "required": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "propertyNames": {
+        "$ref": "#/$defs/letter"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/text"
+      }
+    }
+  }
+}

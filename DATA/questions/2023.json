@@ -1,0 +1,1679 @@
+[
+  {
+    "id": "jam-gg-2023-001",
+    "year": 2023,
+    "questionNumber": 1,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Hollandite is an ore mineral of which one of the following elements?",
+    "options": {
+      "A": "Fe",
+      "B": "Mn",
+      "C": "Pt",
+      "D": "Cr"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q001.webp",
+    "sourcePages": [
+      1
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Manganese ores",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "B"
+  },
+  {
+    "id": "jam-gg-2023-002",
+    "year": 2023,
+    "questionNumber": 2,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "The transition from spinel to perovskite structure occurs between _________.",
+    "options": {
+      "A": "lower mantle and outer core",
+      "B": "outer core and inner core",
+      "C": "upper mantle and lower mantle",
+      "D": "lower crust and upper mantle"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q002.webp",
+    "sourcePages": [
+      1
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Mantle phase transitions",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "C"
+  },
+  {
+    "id": "jam-gg-2023-003",
+    "year": 2023,
+    "questionNumber": 3,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Which one of the following textures shows cuneiform-shape intergrowth between alkali feldspar and quartz?",
+    "options": {
+      "A": "Spherulite texture",
+      "B": "Graphic texture",
+      "C": "Porphyritic texture",
+      "D": "Spinifex texture"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q003.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Igneous textures",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "B"
+  },
+  {
+    "id": "jam-gg-2023-004",
+    "year": 2023,
+    "questionNumber": 4,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "A pelitic rock consisting of cordierite + garnet + K-feldspar + sillimanite belongs to which one of the following metamorphic facies?",
+    "options": {
+      "A": "Granulite",
+      "B": "Eclogite",
+      "C": "Greenschist",
+      "D": "Blueschist"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q004.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Metamorphic facies",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "A"
+  },
+  {
+    "id": "jam-gg-2023-005",
+    "year": 2023,
+    "questionNumber": 5,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Which one of the following dams resists external forces by its own weight?",
+    "options": {
+      "A": "Earthen dam",
+      "B": "Gravity dam",
+      "C": "Storage dam",
+      "D": "Detention dam"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q005.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Types of dams",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "B"
+  },
+  {
+    "id": "jam-gg-2023-006",
+    "year": 2023,
+    "questionNumber": 6,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Which one of the following minerals is NOT a framework silicate?",
+    "options": {
+      "A": "Feldspar",
+      "B": "Zeolite",
+      "C": "Chlorite",
+      "D": "Quartz"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q006.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Silicate structures",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "C"
+  },
+  {
+    "id": "jam-gg-2023-007",
+    "year": 2023,
+    "questionNumber": 7,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Crustal thickness is maximum at the ___________.",
+    "options": {
+      "A": "ocean-ocean convergent plate boundary",
+      "B": "ocean-continent convergent plate boundary",
+      "C": "continent-continent convergent plate boundary",
+      "D": "continent-continent divergent plate boundary"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q007.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Plate boundaries and crustal thickness",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "C"
+  },
+  {
+    "id": "jam-gg-2023-008",
+    "year": 2023,
+    "questionNumber": 8,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Which one of the following causes sediment movement parallel to shoreline in the coastal area?",
+    "options": {
+      "A": "Longshore current",
+      "B": "Rip current",
+      "C": "Backwash",
+      "D": "Edge wave"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q008.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Coastal sediment transport",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "A"
+  },
+  {
+    "id": "jam-gg-2023-009",
+    "year": 2023,
+    "questionNumber": 9,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Which one of the following dinosaur fossils is a theropod?",
+    "options": {
+      "A": "Kotasaurus",
+      "B": "Titanosaurus",
+      "C": "Rajasaurus",
+      "D": "Barapasaurus"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q009.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Dinosaur classification",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "C"
+  },
+  {
+    "id": "jam-gg-2023-010",
+    "year": 2023,
+    "questionNumber": 10,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Spiti Shale was deposited during the _______ time.",
+    "options": {
+      "A": "Palaeozoic",
+      "B": "Mesozoic",
+      "C": "Cenozoic",
+      "D": "Proterozoic"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q010.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Spiti Shale",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "B"
+  },
+  {
+    "id": "jam-gg-2023-011",
+    "year": 2023,
+    "questionNumber": 11,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one of the following is a gently sloping (< 10°) volcanic landform resulting from eruption of basaltic lava?",
+    "options": {
+      "A": "Shield volcano",
+      "B": "Composite volcano",
+      "C": "Lava dome",
+      "D": "Caldera"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q011.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Volcanic landforms",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "A"
+  },
+  {
+    "id": "jam-gg-2023-012",
+    "year": 2023,
+    "questionNumber": 12,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "On the magnetic polarity time scale, the present day epoch/chron is called __________.",
+    "options": {
+      "A": "Matuyama",
+      "B": "Gilbert",
+      "C": "Gauss",
+      "D": "Bruhnes"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q012.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Geomagnetic polarity time scale",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "D"
+  },
+  {
+    "id": "jam-gg-2023-013",
+    "year": 2023,
+    "questionNumber": 13,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one of the following options is the CORRECT sequence of seismic waves in order of arrival time recorded on a seismogram after an earthquake?",
+    "options": {
+      "A": "P-waves, S-waves, Rayleigh waves, Love waves",
+      "B": "P-waves, Rayleigh waves, S-waves, Love waves",
+      "C": "S-waves, P-waves, Love waves, Rayleigh waves",
+      "D": "P-waves, S-waves, Love waves, Rayleigh waves"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q013.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Seismic wave arrivals",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "D"
+  },
+  {
+    "id": "jam-gg-2023-014",
+    "year": 2023,
+    "questionNumber": 14,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Match the geomorphic agents in Column-I with their corresponding landforms in Column-II.\nColumn-I | Column-II\nP. Wind | 1. Backswamp\nQ. Groundwater | 2. Yardang\nR. Glacier | 3. Doline\nS. River | 4. Drumlin",
+    "options": {
+      "A": "P – 2, Q – 3, R – 4, S – 1",
+      "B": "P – 3, Q – 1, R – 2, S – 4",
+      "C": "P – 2, Q – 1, R – 4, S – 3",
+      "D": "P – 4, Q – 3, R – 2, S – 1"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q014.webp",
+    "sourcePages": [
+      8
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Geomorphic agents and landforms",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "A"
+  },
+  {
+    "id": "jam-gg-2023-015",
+    "year": 2023,
+    "questionNumber": 15,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one of the following processes is NOT a mechanism for bedload sediment transport in a river channel?",
+    "options": {
+      "A": "Cavitation",
+      "B": "Sliding",
+      "C": "Rolling",
+      "D": "Saltation"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q015.webp",
+    "sourcePages": [
+      9
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Fluvial bedload transport",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "A"
+  },
+  {
+    "id": "jam-gg-2023-016",
+    "year": 2023,
+    "questionNumber": 16,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one of the following relationships between the topographic contour value (t) and the stratum contour value (x) of a bed must be TRUE for an outcrop of the bed to occur on the topographic surface?",
+    "options": {
+      "A": "t = x",
+      "B": "t = 2x",
+      "C": "t = 3x",
+      "D": "t = 4x"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q016.webp",
+    "sourcePages": [
+      9
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Structure contours and outcrops",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "A"
+  },
+  {
+    "id": "jam-gg-2023-017",
+    "year": 2023,
+    "questionNumber": 17,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "As per Ramsay’s classification of folds, the maximum thickening of fold hinge and the maximum thinning of the fold limbs are observed in ____________.",
+    "options": {
+      "A": "Class 1A",
+      "B": "Class 1B",
+      "C": "Class 2",
+      "D": "Class 3"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q017.webp",
+    "sourcePages": [
+      10
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Ramsay fold classification",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "D"
+  },
+  {
+    "id": "jam-gg-2023-018",
+    "year": 2023,
+    "questionNumber": 18,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "The number of hinge(s) in a monocline is _______.",
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "3"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q018.webp",
+    "sourcePages": [
+      10
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Monoclines",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "C"
+  },
+  {
+    "id": "jam-gg-2023-019",
+    "year": 2023,
+    "questionNumber": 19,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one of the following Gondwana flora is a seed?",
+    "options": {
+      "A": "Dadoxylon",
+      "B": "Cordaicarpus",
+      "C": "Taeniopteris",
+      "D": "Palaeovittaria"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q019.webp",
+    "sourcePages": [
+      11
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Gondwana flora",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "B"
+  },
+  {
+    "id": "jam-gg-2023-020",
+    "year": 2023,
+    "questionNumber": 20,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one of the following gastropod genera displays sinistral coiling?",
+    "options": {
+      "A": "Physa",
+      "B": "Cypraea",
+      "C": "Murex",
+      "D": "Conus"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q020.webp",
+    "sourcePages": [
+      11
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Gastropod coiling",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "A"
+  },
+  {
+    "id": "jam-gg-2023-021",
+    "year": 2023,
+    "questionNumber": 21,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one of the following was emplaced in the Neoproterozoic time?",
+    "options": {
+      "A": "Singhbhum Granite",
+      "B": "Dongargarh Granite",
+      "C": "Closepet Granite",
+      "D": "Erinpura Granite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q021.webp",
+    "sourcePages": [
+      12
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Precambrian granites of India",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "D"
+  },
+  {
+    "id": "jam-gg-2023-022",
+    "year": 2023,
+    "questionNumber": 22,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Match the lithostratigraphic groups in Column-I with their corresponding formations in Column-II.\nColumn-I | Column-II\nP. Papaghni Group | 1. Kajrahat Formation\nQ. Uttatur Group | 2. Nagri Formation\nR. Siwalik Group | 3. Vempalle Formation\nS. Semri Group | 4. Karai Formation",
+    "options": {
+      "A": "P – 4, Q – 3, R – 1, S – 2",
+      "B": "P – 3, Q – 4, R – 2, S – 1",
+      "C": "P – 3, Q – 1, R – 2, S – 4",
+      "D": "P – 2, Q – 4, R – 3, S – 1"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q022.webp",
+    "sourcePages": [
+      13
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Indian lithostratigraphic units",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "B"
+  },
+  {
+    "id": "jam-gg-2023-023",
+    "year": 2023,
+    "questionNumber": 23,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one of the following symmetry elements is an INCORRECT representation of rotoinversion operation?",
+    "options": {
+      "A": "1A₃ + inversion centre = 3̅",
+      "B": "1A₂ = 4̅",
+      "C": "Mirror plane = 2̅",
+      "D": "1A₃/m = 6̅"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q023.webp",
+    "sourcePages": [
+      14
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Rotoinversion symmetry",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "B"
+  },
+  {
+    "id": "jam-gg-2023-024",
+    "year": 2023,
+    "questionNumber": 24,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "A plutonic igneous rock is composed of 50% orthopyroxene, 45% olivine and 5% clinopyroxene. What is the appropriate name of the rock according to the IUGS classification?",
+    "options": {
+      "A": "Norite",
+      "B": "Wehrlite",
+      "C": "Troctolite",
+      "D": "Harzburgite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q024.webp",
+    "sourcePages": [
+      14
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "IUGS classification of ultramafic rocks",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "D"
+  },
+  {
+    "id": "jam-gg-2023-025",
+    "year": 2023,
+    "questionNumber": 25,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one of the following is NOT a sediment-gravity flow?",
+    "options": {
+      "A": "Hypopycnal flow",
+      "B": "Cohesive debris flow",
+      "C": "Turbidity flow",
+      "D": "Mud flow"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q025.webp",
+    "sourcePages": [
+      15
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Sediment gravity flows",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "A"
+  },
+  {
+    "id": "jam-gg-2023-026",
+    "year": 2023,
+    "questionNumber": 26,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one among the following mineral pairs crystallise early during the cooling of a basaltic melt?",
+    "options": {
+      "A": "Forsterite and albite",
+      "B": "Biotite and anorthite",
+      "C": "Enstatite and bytownite",
+      "D": "Forsterite and quartz"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q026.webp",
+    "sourcePages": [
+      15
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Crystallisation of basaltic magma",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "C"
+  },
+  {
+    "id": "jam-gg-2023-027",
+    "year": 2023,
+    "questionNumber": 27,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Match the ore deposits in Column-I with their corresponding ores in Column-II.\nColumn-I | Column-II\nP. Malanjkhand | 1. Uranium ore\nQ. Tummalapalle | 2. Gold ore\nR. Bhukia | 3. Tin ore\nS. Tosham | 4. Copper ore",
+    "options": {
+      "A": "P – 4, Q – 3, R – 2, S – 1",
+      "B": "P – 3, Q – 1, R – 4, S – 2",
+      "C": "P – 4, Q – 1, R – 2, S – 3",
+      "D": "P – 2, Q – 4, R – 1, S – 3"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q027.webp",
+    "sourcePages": [
+      16
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Indian mineral deposits",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "C"
+  },
+  {
+    "id": "jam-gg-2023-028",
+    "year": 2023,
+    "questionNumber": 28,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one of the following statements is CORRECT?",
+    "options": {
+      "A": "Banded Iron Formations are of chemogenic origin",
+      "B": "Porphyry-type deposits are formed purely by sedimentary processes",
+      "C": "Quartz-Pebble Conglomerate hosted gold deposits are formed by supergene enrichment",
+      "D": "Fullerene is formed by residual concentration process"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q028.webp",
+    "sourcePages": [
+      17
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Ore genesis",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "A"
+  },
+  {
+    "id": "jam-gg-2023-029",
+    "year": 2023,
+    "questionNumber": 29,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one of the following statements about the hydrological cycle is CORRECT?",
+    "options": {
+      "A": "Groundwater represents the largest share of fresh water on Earth",
+      "B": "‘Precipitation rate greater than infiltration rate’ is a necessary condition to generate surface runoff",
+      "C": "All precipitation falling on the land finally ends up as groundwater",
+      "D": "Groundwater flows in curved and concave-upward path"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q029.webp",
+    "sourcePages": [
+      17
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Hydrological cycle",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "D"
+  },
+  {
+    "id": "jam-gg-2023-030",
+    "year": 2023,
+    "questionNumber": 30,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one of the following mineral deposits is NOT related to the mining for energy production?",
+    "options": {
+      "A": "Narwapahar",
+      "B": "Rampura-Agucha",
+      "C": "Jaduguda",
+      "D": "Turamdih"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q030.webp",
+    "sourcePages": [
+      18
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Uranium mining in India",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "B"
+  },
+  {
+    "id": "jam-gg-2023-031",
+    "year": 2023,
+    "questionNumber": 31,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "At which of the following locations do lignite deposits occur in India?",
+    "options": {
+      "A": "Raniganj",
+      "B": "Singrauli",
+      "C": "Barmer",
+      "D": "Neyveli"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q031.webp",
+    "sourcePages": [
+      18
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Lignite deposits of India",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "jam-gg-2023-032",
+    "year": 2023,
+    "questionNumber": 32,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "Which of the following types of dunes form(s) primarily by uni-directional wind?",
+    "options": {
+      "A": "Linear dunes",
+      "B": "Parabolic dunes",
+      "C": "Barchan dunes",
+      "D": "Star dunes"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q032.webp",
+    "sourcePages": [
+      19
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Aeolian dunes",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "jam-gg-2023-033",
+    "year": 2023,
+    "questionNumber": 33,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "The attitude of a fault plane was measured to be 350°, 75°E. The rake of the slickenline on the fault plane was found to be 90°. Which of the faults listed below satisfy(ies) these observations?",
+    "options": {
+      "A": "Dip-slip fault",
+      "B": "Normal fault",
+      "C": "Reverse fault",
+      "D": "Strike-slip fault"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q033.webp",
+    "sourcePages": [
+      19
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Fault kinematics",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "jam-gg-2023-034",
+    "year": 2023,
+    "questionNumber": 34,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "What type(s) of fossil remains is/are studied in ichnology?",
+    "options": {
+      "A": "Fishes and amphibians",
+      "B": "Spores and pollens",
+      "C": "Tracks and trails",
+      "D": "Burrows and bioturbation"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q034.webp",
+    "sourcePages": [
+      20
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Trace fossils",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "jam-gg-2023-035",
+    "year": 2023,
+    "questionNumber": 35,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "Which of the following combinations of Basin and Formation is/are CORRECT?",
+    "options": {
+      "A": "Cauvery Basin – Niniyur Formation",
+      "B": "Assam Basin – Tipam Formation",
+      "C": "Bengal Basin – Jalangi Formation",
+      "D": "Kutch Basin – Dhok Pathan Formation"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q035.webp",
+    "sourcePages": [
+      20
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Indian sedimentary basins",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "jam-gg-2023-036",
+    "year": 2023,
+    "questionNumber": 36,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "Which of the following optical properties CORRECTLY indentify(ies) the apatite {0001} section?",
+    "options": {
+      "A": "Isotropic under crossed nicols",
+      "B": "Second-order interference colour",
+      "C": "Centered uniaxial interference figure",
+      "D": "High birefringence"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q036.webp",
+    "sourcePages": [
+      21
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Optical properties of apatite",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "A",
+      "C"
+    ]
+  },
+  {
+    "id": "jam-gg-2023-037",
+    "year": 2023,
+    "questionNumber": 37,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "The AFM diagram given below shows stability of minerals in the garnet zone. If P, Q, R and S represent the compositions of different pelitic rocks, which of the following is/are characterised by the equilibrium assemblage of muscovite + garnet + biotite + quartz?",
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q037.webp",
+    "sourcePages": [
+      22
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "AFM diagrams and mineral assemblages",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "A",
+      "C"
+    ]
+  },
+  {
+    "id": "jam-gg-2023-038",
+    "year": 2023,
+    "questionNumber": 38,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "Which of the following sedimentary structures is/are tool marks?",
+    "options": {
+      "A": "Bounce marks",
+      "B": "Wrinkle marks",
+      "C": "Prod marks",
+      "D": "Skip marks"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q038.webp",
+    "sourcePages": [
+      23
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Sedimentary tool marks",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "A",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "jam-gg-2023-039",
+    "year": 2023,
+    "questionNumber": 39,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "Which of the following is/are NOT copper-bearing mineral(s)?",
+    "options": {
+      "A": "Bornite",
+      "B": "Chalcocite",
+      "C": "Braunite",
+      "D": "Chrysocolla"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q039.webp",
+    "sourcePages": [
+      23
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Copper minerals",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "C"
+    ]
+  },
+  {
+    "id": "jam-gg-2023-040",
+    "year": 2023,
+    "questionNumber": 40,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "Which of the following is/are used to estimate the strength of a rock mass?",
+    "options": {
+      "A": "API gravity",
+      "B": "Resistivity",
+      "C": "Kriging",
+      "D": "RQD"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q040.webp",
+    "sourcePages": [
+      24
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Rock quality designation",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "D"
+    ]
+  },
+  {
+    "id": "jam-gg-2023-041",
+    "year": 2023,
+    "questionNumber": 41,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "The amplitude recorded at a station for a magnitude 5 earthquake is 𝑥. If another earthquake recorded at the same station has an amplitude of 15𝑥, then the magnitude of this earthquake is _______. (Round off to two decimal places)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q041.webp",
+    "sourcePages": [
+      24
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Earthquake magnitude",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 6.15,
+      "max": 6.19
+    }
+  },
+  {
+    "id": "jam-gg-2023-042",
+    "year": 2023,
+    "questionNumber": 42,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "If the intercepts of crystallographic axes are 0.5a : 1b : 0.75c on a crystallographic plane {h k l}, the value of ‘l’ is _________. (In integer)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q042.webp",
+    "sourcePages": [
+      24
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Miller indices",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 4.0,
+      "max": 4.0
+    }
+  },
+  {
+    "id": "jam-gg-2023-043",
+    "year": 2023,
+    "questionNumber": 43,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "An ocean wave with a wavelength of 200 m approaches the coast. If water depth at the observation point is 75 m, the wave velocity is ___________ m/s. (Round off to two decimal places) (Use g = 10 m/s²)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q043.webp",
+    "sourcePages": [
+      24
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Ocean wave velocity",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 17.5,
+      "max": 18.0
+    }
+  },
+  {
+    "id": "jam-gg-2023-044",
+    "year": 2023,
+    "questionNumber": 44,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "A bed with an attitude 045°, 20°SE is rotated 60° clockwise (looking down) about a vertical axis. The strike value (in the azimuthal convention following right hand rule) of the rotated bed is ________ degrees. (In integer)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q044.webp",
+    "sourcePages": [
+      25
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Rotation of bedding",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 105.0,
+      "max": 105.0
+    }
+  },
+  {
+    "id": "jam-gg-2023-045",
+    "year": 2023,
+    "questionNumber": 45,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "A one-meter deep and sheet-like waterflow on a sandy beach developed antidunes. The minimum velocity of the waterflow was ______________ m/s. (Round off to two decimal places) (Use g = 10 m/s²)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q045.webp",
+    "sourcePages": [
+      25
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Antidunes and critical flow",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 3.1,
+      "max": 3.2
+    }
+  },
+  {
+    "id": "jam-gg-2023-046",
+    "year": 2023,
+    "questionNumber": 46,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "If the angular aperture of a 20X objective is 46°, the numerical aperture of the water immersion objective is __________. (Round off to two decimal places) (Use RI of water = 1.33)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q046.webp",
+    "sourcePages": [
+      25
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Numerical aperture",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 0.5,
+      "max": 0.54
+    }
+  },
+  {
+    "id": "jam-gg-2023-047",
+    "year": 2023,
+    "questionNumber": 47,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "A metamorphic rock is composed of grossular garnet (Ca₃Al₂Si₃O₁₂), kyanite (Al₂SiO₅), anorthite (CaAl₂Si₂O₈) and quartz (SiO₂). If these minerals show an univariant reaction relationship, the number of components in this assemblage is ___________. (In integer)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q047.webp",
+    "sourcePages": [
+      25
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Metamorphic components and reactions",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 3.0,
+      "max": 3.0
+    }
+  },
+  {
+    "id": "jam-gg-2023-048",
+    "year": 2023,
+    "questionNumber": 48,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "If the dip separation vector on a normal fault plane has an attitude 60° → 040° and a magnitude of 6 m, the heave on the fault is ___________ m. (In integer)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q048.webp",
+    "sourcePages": [
+      25
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Fault heave",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 3.0,
+      "max": 3.0
+    }
+  },
+  {
+    "id": "jam-gg-2023-049",
+    "year": 2023,
+    "questionNumber": 49,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "A hillslope with an angle of 40° consists of soil having an internal friction angle of 30°. The factor of safety of the hillslope is ________________. (Round off to two decimal places)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q049.webp",
+    "sourcePages": [
+      26
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Slope stability",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 0.65,
+      "max": 0.75
+    }
+  },
+  {
+    "id": "jam-gg-2023-050",
+    "year": 2023,
+    "questionNumber": 50,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "The water table over an area of 1 km² was lowered by 4 m. If the porosity of rock is 30% and the specific retention is 10%, the change in the groundwater storage is __________ × 10³ m³. (In integer)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q050.webp",
+    "sourcePages": [
+      26
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Specific yield and groundwater storage",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 800.0,
+      "max": 800.0
+    }
+  },
+  {
+    "id": "jam-gg-2023-051",
+    "year": 2023,
+    "questionNumber": 51,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "The ¹⁴³Nd/¹⁴⁴Nd and ¹⁴⁷Sm/¹⁴⁴Nd ratios of a rock are 0.516 and 0.389, respectively. The rock evolved as a closed system. As per the exact parent-daughter relationship equation, the ¹⁴³Nd/¹⁴⁴Nd ratio of the rock 4.6 × 10⁹ years ago was __________. (Round off to three decimal places) (Use decay constant for ¹⁴⁷Sm = 6.54 × 10⁻¹² y⁻¹)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q051.webp",
+    "sourcePages": [
+      26
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Sm–Nd isotope evolution",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 0.502,
+      "max": 0.506
+    }
+  },
+  {
+    "id": "jam-gg-2023-052",
+    "year": 2023,
+    "questionNumber": 52,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "A longitudinal profile of a river is shown in the figure below. If the average discharge of the river at reach AB is 200 m³/s and increases to 300 m³/s at reach CD, then the stream power from the reach AB to CD will change by a factor of ____________. (Round off to two decimal places) (Use g = 10 m/s², ρwater = 1000 kg/m³)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q052.webp",
+    "sourcePages": [
+      27
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Stream power",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 0.75,
+      "max": 0.75
+    }
+  },
+  {
+    "id": "jam-gg-2023-053",
+    "year": 2023,
+    "questionNumber": 53,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "An underground vertical dyke is intercepted by an inclined borehole as shown in the figure below. The length of the dyke core intercepted by the borehole is 4 m. If the true thickness of the dyke is 2 m, the inclination of the borehole from the vertical is __________ degrees. (In integer)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q053.webp",
+    "sourcePages": [
+      28
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "True and apparent thickness",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 30.0,
+      "max": 30.0
+    },
+    "alternativeAnswers": [
+      {
+        "min": 150.0,
+        "max": 150.0
+      }
+    ]
+  },
+  {
+    "id": "jam-gg-2023-054",
+    "year": 2023,
+    "questionNumber": 54,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "A cylindrical copper ore body has a vertical thickness of 45 m and a diameter of 14 m with a density of 2.9 g/cm³. The reserve of the copper ore body is _________ tons. (In integer)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q054.webp",
+    "sourcePages": [
+      28
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Ore reserve estimation",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 20070.0,
+      "max": 20100.0
+    }
+  },
+  {
+    "id": "jam-gg-2023-055",
+    "year": 2023,
+    "questionNumber": 55,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "The density of a FCC unit cell is 6.5 g/cm³. If the mass of a single atom is 60 g/mol, the diagonal length of the face {100} is ______________ Å. (Round off to two decimal places) (Use Nₐ = 6.022 × 10²³)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q055.webp",
+    "sourcePages": [
+      28
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Unit cell density and geometry",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 5.55,
+      "max": 5.59
+    }
+  },
+  {
+    "id": "jam-gg-2023-056",
+    "year": 2023,
+    "questionNumber": 56,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "The following figure shows an isobaric temperature-composition (T-X) phase diagram for the binary system A-B. If ‘P’ is the initial composition of liquid, the amount of liquid that remains in the system when the liquid cools from 1800 °C (point L₁) to 1500 °C (point L₂) is ____________ %. (In integer)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q056.webp",
+    "sourcePages": [
+      29
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Binary phase diagrams and lever rule",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 20.0,
+      "max": 20.0
+    }
+  },
+  {
+    "id": "jam-gg-2023-057",
+    "year": 2023,
+    "questionNumber": 57,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "A water flow transports spherical particles (diameter = 2 mm; density = 3 g/cm³) in suspension mode. If additional particles of density 2 g/cm³ are added into the flow, then the diameter of the particles that can be transported without a change in terminal fall velocity, using Stokes law, is ____________ mm. (Round off to two decimal places) (Use density of water = 1 g/cm³)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q057.webp",
+    "sourcePages": [
+      29
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Hydraulic equivalence and Stokes law",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 2.8,
+      "max": 2.84
+    }
+  },
+  {
+    "id": "jam-gg-2023-058",
+    "year": 2023,
+    "questionNumber": 58,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "If an iron ore body contains 50% hematite (Fe₂O₃) and 50% magnetite (Fe₃O₄), then the grade of the iron ore body is ________%. (Round off to two decimal places) (Use atomic weight of Fe = 55.85 amu and O = 16 amu).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q058.webp",
+    "sourcePages": [
+      30
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Iron ore grade",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 70.5,
+      "max": 71.5
+    }
+  },
+  {
+    "id": "jam-gg-2023-059",
+    "year": 2023,
+    "questionNumber": 59,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "The schematic stereographic projection below shows dip amount and dip direction of three sets of joints (J₁, J₂ and J₃) on a hillslope. If the internal friction angle of the hillslope material is 30°, the strike of the potential failure joint plane (in azimuthal convention following right hand rule) is ____________ degrees. (In integer)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q059.webp",
+    "sourcePages": [
+      30
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Stereographic analysis of slope failure",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 355.0,
+      "max": 355.0
+    }
+  },
+  {
+    "id": "jam-gg-2023-060",
+    "year": 2023,
+    "questionNumber": 60,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "The hydraulic conductivity of a 100 cm long cylindrical core is estimated as 1.2 cm/min when hydraulic head difference is 20 cm in an experimental setup. If the effective porosity of the core is 20%, then, assuming steady state Darcy flow, the average interstitial velocity of groundwater through the core is __________ m/day. (Round off to two decimal places)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2023/q060.webp",
+    "sourcePages": [
+      31
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Darcy flow and seepage velocity",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 17.2,
+      "max": 17.4
+    }
+  }
+]

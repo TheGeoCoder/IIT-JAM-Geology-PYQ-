@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "jam-gg-2021-001",
+    "year": 2021,
+    "questionNumber": 1,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Among the following rocks, the one with highest metamorphic grade is",
+    "options": {
+      "A": "chlorite schist",
+      "B": "glaucophane schist",
+      "C": "phyllite",
+      "D": "gneiss"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q001.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Metamorphic petrology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "D"
+  },
+  {
+    "id": "jam-gg-2021-002",
+    "year": 2021,
+    "questionNumber": 2,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "The Earth’s radius is maximum at which one of the following latitudes?",
+    "options": {
+      "A": "0°",
+      "B": "40° N",
+      "C": "60° S",
+      "D": "90°"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q002.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Earth systems",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "A"
+  },
+  {
+    "id": "jam-gg-2021-003",
+    "year": 2021,
+    "questionNumber": 3,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "The closest value to the percentage of the Earth’s surface covered by the oceans is",
+    "options": {
+      "A": "30%",
+      "B": "50%",
+      "C": "70%",
+      "D": "90%"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q003.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Earth systems",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "C"
+  },
+  {
+    "id": "jam-gg-2021-004",
+    "year": 2021,
+    "questionNumber": 4,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Which is the shallowest among the marine environments listed below?",
+    "options": {
+      "A": "Neritic",
+      "B": "Littoral",
+      "C": "Abyssal",
+      "D": "Bathyal"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q004.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Rocks and their origins",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "B"
+  },
+  {
+    "id": "jam-gg-2021-005",
+    "year": 2021,
+    "questionNumber": 5,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Among the following, the tungsten-bearing mineral is",
+    "options": {
+      "A": "bornite",
+      "B": "cassiterite",
+      "C": "scheelite",
+      "D": "greenockite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q005.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Mineral resources",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "C"
+  },
+  {
+    "id": "jam-gg-2021-006",
+    "year": 2021,
+    "questionNumber": 6,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "The host rock of Pb-Zn deposit at Zawar is",
+    "options": {
+      "A": "quartzite",
+      "B": "phyllite",
+      "C": "dolomite",
+      "D": "gneiss"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q006.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Ore deposits",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "C"
+  },
+  {
+    "id": "jam-gg-2021-007",
+    "year": 2021,
+    "questionNumber": 7,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Bituminous coal deposits in India occur in which one of the following formations?",
+    "options": {
+      "A": "Barren Measures Formation",
+      "B": "Barakar Formation",
+      "C": "Naredi Formation",
+      "D": "Cuddalore Formation"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q007.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Fuels",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "B"
+  },
+  {
+    "id": "jam-gg-2021-008",
+    "year": 2021,
+    "questionNumber": 8,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Identify the plant fossil from the following list.",
+    "options": {
+      "A": "Glossopteris",
+      "B": "Fenestella",
+      "C": "Productus",
+      "D": "Cidaris"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q008.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Palaeobotany",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "A"
+  },
+  {
+    "id": "jam-gg-2021-009",
+    "year": 2021,
+    "questionNumber": 9,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "The igneous body with dome or mushroom-like shape is known as a",
+    "options": {
+      "A": "lopolith",
+      "B": "ring dike",
+      "C": "sill",
+      "D": "laccolith"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q009.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Igneous petrology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "D"
+  },
+  {
+    "id": "jam-gg-2021-010",
+    "year": 2021,
+    "questionNumber": 10,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 1,
+    "questionText": "Which one of the following stratigraphic units belongs to the Cretaceous?",
+    "options": {
+      "A": "Lameta Formation",
+      "B": "Talchir Boulder Bed",
+      "C": "Fenestella Shale",
+      "D": "Kasauli Formation"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q010.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Indian stratigraphy",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "A"
+  },
+  {
+    "id": "jam-gg-2021-011",
+    "year": 2021,
+    "questionNumber": 11,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Select the youngest volcanic event out of the following.",
+    "options": {
+      "A": "Rajmahal volcanics",
+      "B": "Dalma volcanics",
+      "C": "Panjal volcanics",
+      "D": "Deccan volcanics"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q011.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Stratigraphic relationships",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "D"
+  },
+  {
+    "id": "jam-gg-2021-012",
+    "year": 2021,
+    "questionNumber": 12,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which among the following is the only possible plunge for a lineation located on the foliation plane striking 20° N and dipping 40° southeasterly?",
+    "options": {
+      "A": "20° SE",
+      "B": "20° NW",
+      "C": "45° SE",
+      "D": "40° NW"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q012.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Structural geometry",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "A"
+  },
+  {
+    "id": "jam-gg-2021-013",
+    "year": 2021,
+    "questionNumber": 13,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one of the following tectonic plates has the maximum average velocity?",
+    "options": {
+      "A": "Eurasian",
+      "B": "Pacific",
+      "C": "African",
+      "D": "North American"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q013.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Plate tectonics",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "B"
+  },
+  {
+    "id": "jam-gg-2021-014",
+    "year": 2021,
+    "questionNumber": 14,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "A limestone contains lime mud and around 25% allochems, which are separated from each other. The name of the rock as per Dunham’s classification is",
+    "options": {
+      "A": "mudstone",
+      "B": "wackestone",
+      "C": "packstone",
+      "D": "grainstone"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q014.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Sedimentary petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "B"
+  },
+  {
+    "id": "jam-gg-2021-015",
+    "year": 2021,
+    "questionNumber": 15,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Find the CORRECT statement out of the following.",
+    "options": {
+      "A": "Convolute laminae form by desiccation.",
+      "B": "Load cast is an erosional structure.",
+      "C": "Prod mark is found at the bottom of a bed.",
+      "D": "Wave ripple occurs at the top of a turbidite deposit."
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q015.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Rocks and their origins",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "C"
+  },
+  {
+    "id": "jam-gg-2021-016",
+    "year": 2021,
+    "questionNumber": 16,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one of the following crystal forms DOES NOT belong to the di-tetragonal pyramidal class?",
+    "options": {
+      "A": "c-Pedion",
+      "B": "Prism of 1st order",
+      "C": "Di-tetragonal prism",
+      "D": "Tetragonal dipyramid"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q016.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Crystallography",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "D"
+  },
+  {
+    "id": "jam-gg-2021-017",
+    "year": 2021,
+    "questionNumber": 17,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "If a coarse-grained igneous rock is composed of >90% of plagioclase and <10% of olivine and pyroxene, then the name of this rock according to the IUGS classification is",
+    "options": {
+      "A": "anorthosite",
+      "B": "olivine gabbro",
+      "C": "tonalite",
+      "D": "olivine websterite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q017.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Sedimentary petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "A"
+  },
+  {
+    "id": "jam-gg-2021-018",
+    "year": 2021,
+    "questionNumber": 18,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one of the following represents the compositional change in plagioclase during the crystallization of mafic magma?",
+    "options": {
+      "A": "Na/Ca ratio decreases; Al/Si ratio increases",
+      "B": "Both Na/Ca and Al/Si ratios increase",
+      "C": "Na/Ca ratio increases; Al/Si ratio decreases",
+      "D": "Both Na/Ca and Al/Si ratios decrease"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q018.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Igneous petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "C"
+  },
+  {
+    "id": "jam-gg-2021-019",
+    "year": 2021,
+    "questionNumber": 19,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Choose the CORRECT sequence of older to younger formations in the stratigraphy of the Cuddapah Supergroup",
+    "options": {
+      "A": "Pulivendla-Gulcheru-Vempalle-Tadpatri",
+      "B": "Gulcheru-Vempalle-Pulivendla-Tadpatri",
+      "C": "Gulcheru-Pulivendla-Tadpatri-Vempalle",
+      "D": "Vempalle-Gulcheru-Tadpatri-Pulivendla"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q019.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Indian stratigraphy",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "B"
+  },
+  {
+    "id": "jam-gg-2021-020",
+    "year": 2021,
+    "questionNumber": 20,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Match the economic deposits (Group I) with their places of occurrence (Group II). Group I Group II P. Iron ore 1. Bhatan Q. Base metal 2. Sukinda R. Chromite 3. Rampura-Agucha S. Uranium 4. Bellary",
+    "options": {
+      "A": "P-4; Q-1; R-2; S-3",
+      "B": "P-2; Q-4; R-3; S-1",
+      "C": "P-2; Q-3; R-1; S-4",
+      "D": "P-4; Q-3; R-2; S-1"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q020.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Ore deposits",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "D"
+  },
+  {
+    "id": "jam-gg-2021-021",
+    "year": 2021,
+    "questionNumber": 21,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Select the answer that is a CORRECT match for the three types of unconformities. (Grey bands = sediments, [ + ] = igneous rock). P. Disconformity 1. Q. Non-conformity 2. R. Angular Unconformity 3.",
+    "options": {
+      "A": "P-2; Q-3; R-1",
+      "B": "P-2; Q-1; R-3",
+      "C": "P-1; Q-3; R-2",
+      "D": "P-3; Q-2; R-1"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q021.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Unconformities",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "A"
+  },
+  {
+    "id": "jam-gg-2021-022",
+    "year": 2021,
+    "questionNumber": 22,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one of the following statements is FALSE?",
+    "options": {
+      "A": "Ammonites have fluted septa.",
+      "B": "Brachiopods have a pedicle.",
+      "C": "Echinoids have genal spines.",
+      "D": "Trilobites have a pygidium."
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q022.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Fossil identification",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "C"
+  },
+  {
+    "id": "jam-gg-2021-023",
+    "year": 2021,
+    "questionNumber": 23,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "In the context of phylogeny of horses, the CORRECT chronological order from old to young is",
+    "options": {
+      "A": "Hyracotherium, Mesohippus, Merychippus, Equus",
+      "B": "Hyracotherium, Merychippus, Mesohippus, Equus",
+      "C": "Equus, Merychippus, Mesohippus, Hyracotherium",
+      "D": "Merychippus, Equus, Mesohippus, Hyracotherium"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q023.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Vertebrate palaeontology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "A"
+  },
+  {
+    "id": "jam-gg-2021-024",
+    "year": 2021,
+    "questionNumber": 24,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Choose the CORRECT match between items in Group I with the items in Group II. Group I Group II P. Polarity zone 1. Biostratigraphy Q. Formation 2. Chronostratigraphy R. Biozone 3. Magnetostratigraphy S. Epoch 4. Lithostratigraphy",
+    "options": {
+      "A": "P-1; Q-2; R-3; S-4",
+      "B": "P-2; Q-3; R-1; S-4",
+      "C": "P-3; Q-4; R-1; S-2",
+      "D": "P-3; Q-4; R-2; S-1"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q024.webp",
+    "sourcePages": [
+      8
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Geological time scale",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "C"
+  },
+  {
+    "id": "jam-gg-2021-025",
+    "year": 2021,
+    "questionNumber": 25,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "The following diagram represents the prograde sequence of metamorphic zones that develop during Buchan-type of metamorphism (<4 kbar) of typical pelites. Identify the zones labelled P, Q and R.",
+    "options": {
+      "A": "P - Biotite zone; Q - Garnet zone; R - Kyanite zone",
+      "B": "P - Garnet zone; Q - Kyanite zone; R - Staurolite zone",
+      "C": "P - Biotite zone; Q - Cordierite zone; R - Andalusite zone",
+      "D": "P - Andalusite zone; Q - Biotite zone; R - Cordierite zone"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q025.webp",
+    "sourcePages": [
+      8
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Metamorphic petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "C"
+  },
+  {
+    "id": "jam-gg-2021-026",
+    "year": 2021,
+    "questionNumber": 26,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Match the minerals in Group I with the corresponding composition in Group II. Group I Group II P. Leucite 1. (K,Na)AlSi3O8 Q. Andradite 2. NaAlSi2O6 R. Sanidine 3. KAlSi2O6 S. Jadeite 4. Ca3Fe2Si3O12",
+    "options": {
+      "A": "P-3; Q-1; R-4; S-2",
+      "B": "P-2; Q-3; R-1; S-4",
+      "C": "P-1; Q-4; R-2; S-3",
+      "D": "P-3; Q-4; R-1; S-2"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q026.webp",
+    "sourcePages": [
+      9
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Mineral chemistry",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "D"
+  },
+  {
+    "id": "jam-gg-2021-027",
+    "year": 2021,
+    "questionNumber": 27,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Choose the CORRECT pair of crystal systems that represents the optic orientation shown in the figure. (X,Y,Z are the principal optical vibration directions and a,b,c are the crystallographic axes).",
+    "options": {
+      "A": "Orthorhombic - Triclinic",
+      "B": "Orthorhombic - Monoclinic",
+      "C": "Cubic - Hexagonal",
+      "D": "Tetragonal - Monoclinic"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q027.webp",
+    "sourcePages": [
+      9
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Optical mineralogy",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "B"
+  },
+  {
+    "id": "jam-gg-2021-028",
+    "year": 2021,
+    "questionNumber": 28,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Match the environment representing physical geological processes in Group I with the corresponding geomorphic landform/feature in Group II. Group I Group II P. Aeolian 1. Drumlin Q. Glacial 2. Tombolo R. Fluvial 3. Yardang S. Coastal 4. Natural levee",
+    "options": {
+      "A": "P-2; Q-1; R-4; S-3",
+      "B": "P-2; Q-4; R-1; S-3",
+      "C": "P-3; Q-1; R-4; S-2",
+      "D": "P-3; Q-4; R-1; S-2"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q028.webp",
+    "sourcePages": [
+      10
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Rocks and their origins",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "C"
+  },
+  {
+    "id": "jam-gg-2021-029",
+    "year": 2021,
+    "questionNumber": 29,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Match the items in Group I with the corresponding items in Group II. Group I Group II P. Chalcocite 1. Supergene enrichment Q. Bauxite 2. Mechanical accumulation R. Monazite placers 3. Magmatic crystallization S. Chromite 4. Residual processes",
+    "options": {
+      "A": "P-1; Q-4; R-2; S-3",
+      "B": "P-2; Q-3; R-4; S-1",
+      "C": "P-2; Q-4; R-1; S-3",
+      "D": "P-1; Q-3; R-2; S-4"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q029.webp",
+    "sourcePages": [
+      10
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Ore genesis",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "A"
+  },
+  {
+    "id": "jam-gg-2021-030",
+    "year": 2021,
+    "questionNumber": 30,
+    "section": "A",
+    "type": "MCQ",
+    "marks": 2,
+    "questionText": "Which one of the following statements is FALSE?",
+    "options": {
+      "A": "Perched water table exists within the zone of aeration.",
+      "B": "Juvenile water is derived from sediment diagenesis.",
+      "C": "Zone of aeration lies above the zone of saturation.",
+      "D": "Both aquiclude and aquifuge are impermeable."
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q030.webp",
+    "sourcePages": [
+      10
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Geological applications",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": "B"
+  },
+  {
+    "id": "jam-gg-2021-031",
+    "year": 2021,
+    "questionNumber": 31,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "Fossils from which of the following invertebrate classes show pentameral symmetry?",
+    "options": {
+      "A": "Echinoidea",
+      "B": "Anthozoa",
+      "C": "Cephalopoda",
+      "D": "Trilobita"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q031.webp",
+    "sourcePages": [
+      11
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "A"
+    ],
+    "alternativeAnswers": [
+      [
+        "A",
+        "B"
+      ]
+    ]
+  },
+  {
+    "id": "jam-gg-2021-032",
+    "year": 2021,
+    "questionNumber": 32,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "The attitude of the two limbs of a fold was measured as striking 4° N, dipping 85° easterly and striking 30° N, dipping 60° easterly. Which of the following is/are TRUE for describing the geometry of the fold?",
+    "options": {
+      "A": "Synform",
+      "B": "Antiform",
+      "C": "Overturned",
+      "D": "Plunging"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q032.webp",
+    "sourcePages": [
+      11
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Folds",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "jam-gg-2021-033",
+    "year": 2021,
+    "questionNumber": 33,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "Which of the following statement(s) is/are CORRECT regarding ophitic texture?",
+    "options": {
+      "A": "Plagioclase laths are completely enclosed by large pyroxene crystals.",
+      "B": "Intergrowth occurs between quartz and alkali-feldspar.",
+      "C": "It is a variety of poikilitic texture.",
+      "D": "It is a texture observed in peridotite."
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q033.webp",
+    "sourcePages": [
+      11
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Igneous petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "A",
+      "C"
+    ]
+  },
+  {
+    "id": "jam-gg-2021-034",
+    "year": 2021,
+    "questionNumber": 34,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "On the basis of the following schematic diagram, choose the CORRECT statement(s).",
+    "options": {
+      "A": "Minerals X and Y predate matrix foliation (S2).",
+      "B": "Mineral X grew after the development of matrix foliation (S2).",
+      "C": "Mineral Y grew during or after the development of internal foliation (S1).",
+      "D": "Minerals X and Y postdate matrix foliation (S2)."
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q034.webp",
+    "sourcePages": [
+      12
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Rocks and their origins",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "jam-gg-2021-035",
+    "year": 2021,
+    "questionNumber": 35,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "A marine organic-rich, black shale with tiny pyrite crystals shows complete absence of body or trace fossils. Which of the following statement(s) is/are TRUE?",
+    "options": {
+      "A": "The sediments were deposited in low-energy conditions.",
+      "B": "The deposition took place in dysoxic to anoxic conditions.",
+      "C": "The rate of sedimentation was high.",
+      "D": "The environment was stressful for survival of living organisms."
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q035.webp",
+    "sourcePages": [
+      12
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Sedimentary petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "A",
+      "B",
+      "D"
+    ]
+  },
+  {
+    "id": "jam-gg-2021-036",
+    "year": 2021,
+    "questionNumber": 36,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "Which mineral(s) among the following represent(s) AB2O4 composition?",
+    "options": {
+      "A": "Spinel",
+      "B": "Magnetite",
+      "C": "Chromite",
+      "D": "Ilmenite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q036.webp",
+    "sourcePages": [
+      12
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Mineral chemistry",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "jam-gg-2021-037",
+    "year": 2021,
+    "questionNumber": 37,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "Which among the following statement(s) is/are TRUE?",
+    "options": {
+      "A": "Attrition is more dominant in aeolian than in glacial environment.",
+      "B": "Centrifugal force drives the sediment-laden water outward when the river channel meanders.",
+      "C": "U-shaped valley is a common fluvial geomorphic feature.",
+      "D": "The downstream water velocity in a river channel increases upward from the channel bed towards the water surface."
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q037.webp",
+    "sourcePages": [
+      13
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Landforms and surface processes",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "A",
+      "B",
+      "D"
+    ]
+  },
+  {
+    "id": "jam-gg-2021-038",
+    "year": 2021,
+    "questionNumber": 38,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "Which of the following statement(s) regarding hydrocarbon occurrence is/are CORRECT?",
+    "options": {
+      "A": "Gandhar field is in Cambay basin.",
+      "B": "Oil and gas occur in Mesozoic reservoir rocks in Bombay High field.",
+      "C": "Digboi field is in Assam basin.",
+      "D": "Hydrocarbon occurs in limestone reservoir in Ankleshwar field."
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q038.webp",
+    "sourcePages": [
+      13
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Fuels",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "A",
+      "C"
+    ]
+  },
+  {
+    "id": "jam-gg-2021-039",
+    "year": 2021,
+    "questionNumber": 39,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "Following are the statements regarding types of sandstone as per Pettijohn’s classification. Which is/are the CORRECT statement(s) out of the following?",
+    "options": {
+      "A": "Arkose contains more than 25% feldspar.",
+      "B": "Greywacke contains more than 90% matrix.",
+      "C": "Litharenite contains more than 25% lithic fragment.",
+      "D": "Quartz arenite contains more than 95% quartz."
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q039.webp",
+    "sourcePages": [
+      13
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Sedimentary petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "A",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "id": "jam-gg-2021-040",
+    "year": 2021,
+    "questionNumber": 40,
+    "section": "B",
+    "type": "MSQ",
+    "marks": 2,
+    "questionText": "Choose the CORRECT statement(s) out of the following.",
+    "options": {
+      "A": "Shoreline shifts landward during transgression.",
+      "B": "Shoreline shifts seaward during transgression.",
+      "C": "Delta deposits preserve the record of transgression.",
+      "D": "Incised river valley forms because of transgression."
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q040.webp",
+    "sourcePages": [
+      13
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Stratigraphic relationships",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": [
+      "A"
+    ]
+  },
+  {
+    "id": "jam-gg-2021-041",
+    "year": 2021,
+    "questionNumber": 41,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "The given section with uniform lithology and sedimentation rate records two ash layers dated at 77 Ma and 76 Ma, respectively. An index fossil species present in the lower part of the section becomes extinct at a horizon 7m above the base. The estimated age of the extinction event is _________________ Ma. (Answer in integer).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q041.webp",
+    "sourcePages": [
+      14
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Sedimentary petrology",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 74.0,
+      "max": 74.0
+    }
+  },
+  {
+    "id": "jam-gg-2021-042",
+    "year": 2021,
+    "questionNumber": 42,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "A hollow discoid (cylindrical) microfossil has an outer diameter of 20 m, height 10 m and wall thickness 1 m. The internal volume that can be occupied by the organism is _______ m3. (use  = 3.14) (Round off to one decimal place).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q042.webp",
+    "sourcePages": [
+      14
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Fossil identification",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 2543.0,
+      "max": 2546.0
+    }
+  },
+  {
+    "id": "jam-gg-2021-043",
+    "year": 2021,
+    "questionNumber": 43,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "In the following isobaric temperature-composition diagram, the number of common phases in all the invariant points is ____________. (Answer in integer).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q043.webp",
+    "sourcePages": [
+      14
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Phase equilibria",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 2.0,
+      "max": 2.0
+    }
+  },
+  {
+    "id": "jam-gg-2021-044",
+    "year": 2021,
+    "questionNumber": 44,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "A muscovite has the following composition in which iron is ferrous. The amount of ‘Al’ in the tetrahedral site is _____________ (per formula unit). (Round off to two decimal places). Muscovite composition: KAl2.50Fe0.25Si3.25O10(OH)2",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q044.webp",
+    "sourcePages": [
+      14
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Mineral chemistry",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 0.75,
+      "max": 0.75
+    }
+  },
+  {
+    "id": "jam-gg-2021-045",
+    "year": 2021,
+    "questionNumber": 45,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "The density of a 200 g gabbro sample, cut in the form of a cube, is 3125 kg/m3. The length of the sample is ________ mm. (Answer in integer).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q045.webp",
+    "sourcePages": [
+      15
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Geological applications",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 40.0,
+      "max": 40.0
+    }
+  },
+  {
+    "id": "jam-gg-2021-046",
+    "year": 2021,
+    "questionNumber": 46,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "A drill run of 3 m was carried out in a coalfield site, where rock core samples were recovered only for a cumulative length of 255 cm. The core loss in percentage is equal to ______. (Answer in integer).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q046.webp",
+    "sourcePages": [
+      15
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Fuels",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 15.0,
+      "max": 15.0
+    }
+  },
+  {
+    "id": "jam-gg-2021-047",
+    "year": 2021,
+    "questionNumber": 47,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "During concretionary growth of a spherical grain of radius 2 Å, the rate of change of surface area with respect to change in radius of the grain is ______ 10−8 cm (use  = 3.14) (Round off to two decimal places).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q047.webp",
+    "sourcePages": [
+      15
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Sedimentary petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 50.2,
+      "max": 50.3
+    }
+  },
+  {
+    "id": "jam-gg-2021-048",
+    "year": 2021,
+    "questionNumber": 48,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "The weight loss during the conversion of 1 mole of gypsum to anhydrite is ______ % (atomic weights of Ca = 40.0, S = 32.0, O = 16.0, H = 1.0). (Round off to two decimal places).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q048.webp",
+    "sourcePages": [
+      15
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Rocks and their origins",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 20.9,
+      "max": 20.95
+    }
+  },
+  {
+    "id": "jam-gg-2021-049",
+    "year": 2021,
+    "questionNumber": 49,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "A bed with an attitude 020°, 30° NW is rotated 55° counter-clockwise (looking northerly) along its strike line. The dip of the bed after rotation will be _______° NW. (Answer in integer).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q049.webp",
+    "sourcePages": [
+      15
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Structural geometry",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 85.0,
+      "max": 85.0
+    }
+  },
+  {
+    "id": "jam-gg-2021-050",
+    "year": 2021,
+    "questionNumber": 50,
+    "section": "C",
+    "type": "NAT",
+    "marks": 1,
+    "questionText": "The width of the outcrop of a fault zone on a flat surface is 100 m as shown in the figure. A vertical borehole through the fault zone measured its vertical thickness to be 100 m. The true thickness of the fault zone is ________ m. (Round off to two decimal places).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q050.webp",
+    "sourcePages": [
+      15
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Faults and shear zones",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 70.0,
+      "max": 71.5
+    }
+  },
+  {
+    "id": "jam-gg-2021-051",
+    "year": 2021,
+    "questionNumber": 51,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "In an oblique slip fault with an attitude 000, 30° E, the net slip vector has a length of 20 m and a rake of 30° S on the fault plane. The displacement of a horizontal bed along the fault trace in a plane perpendicular to the strike of the fault is ___________ m. (Answer in integer).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q051.webp",
+    "sourcePages": [
+      15
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Faults and shear zones",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 10.0,
+      "max": 10.0
+    }
+  },
+  {
+    "id": "jam-gg-2021-052",
+    "year": 2021,
+    "questionNumber": 52,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "If the activity of a radioactive mineral falls from 800 counts/s to 500 counts/s in 80 minutes, half-life of the mineral is _______ minutes. (Round off to two decimal places).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q052.webp",
+    "sourcePages": [
+      15
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Geochronology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 117.4,
+      "max": 118.16
+    }
+  },
+  {
+    "id": "jam-gg-2021-053",
+    "year": 2021,
+    "questionNumber": 53,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "In a laboratory experiment, water discharge through a porous rock sample in 2 hours was 10 cm3. The cylindrical rock sample is 10 cm long and has a diameter of 50 mm. If the discharge occurred at a constant head of 300 cm, the coefficient of permeability of the rock sample is _____  10−6 cm/s. (Round off to two decimal places).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q053.webp",
+    "sourcePages": [
+      16
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Hydrogeology",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 2.3,
+      "max": 2.4
+    }
+  },
+  {
+    "id": "jam-gg-2021-054",
+    "year": 2021,
+    "questionNumber": 54,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "The following diagram represents a binary phase diagram for the system A–B at atmospheric pressure. If ‘X’ is the initial composition of melt, then the amount of melt that converts to solid when the magma cools from 1400 °C to 1250 °C is ____________ %. (Round off to two decimal places).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q054.webp",
+    "sourcePages": [
+      16
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Phase equilibria",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 56.4,
+      "max": 56.8
+    }
+  },
+  {
+    "id": "jam-gg-2021-055",
+    "year": 2021,
+    "questionNumber": 55,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "The following table shows modal abundance and mineral composition data of a plutonic igneous rock. The amount of SiO2 in bulk composition of the rock is ____________ %. (Round off to two decimal places). Mineral Mode (%) SiO2 (wt. %) CaO (wt. %) MgO (wt. %) Olivine 45 34 - 66 Clinopyroxene 35 55 25 20 Orthopyroxene 20 58 - 42",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q055.webp",
+    "sourcePages": [
+      16
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Igneous petrology",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 45.0,
+      "max": 47.0
+    }
+  },
+  {
+    "id": "jam-gg-2021-056",
+    "year": 2021,
+    "questionNumber": 56,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "Refer to the schematic sketch given (not to scale). Assume average saturated density of oceanic crustal rocks = 3200 kg/m3, density of ocean water = 1000 kg/m3, and acceleration due to gravity = 10 m/s2. The overburden pressure at a point (P) located 2 km below seabed and 4 km below the ocean surface is ________________ MPa. (Answer in integer).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q056.webp",
+    "sourcePages": [
+      16
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Geophysics",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 84.0,
+      "max": 84.0
+    }
+  },
+  {
+    "id": "jam-gg-2021-057",
+    "year": 2021,
+    "questionNumber": 57,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "If the indices of refraction of a uniaxial section are  = 1.653 and  = 1.544, and the retardation between the two rays is 550 nm, then the thickness of the section is _______ m. (Round off to two decimal places).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q057.webp",
+    "sourcePages": [
+      17
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Optical mineralogy",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 5.0,
+      "max": 5.08
+    }
+  },
+  {
+    "id": "jam-gg-2021-058",
+    "year": 2021,
+    "questionNumber": 58,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "A crystal has lattice parameters of a : 4.26 Å, b : 10 Å and c : 3.44 Å, respectively. A plane intercepts on the a, b and c axes at 2.13 Å, 10 Å and 1.72 Å, respectively. The Miller Indices for the plane, written as an integer, is _____________(Answer in integer).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q058.webp",
+    "sourcePages": [
+      17
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Crystallography",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 212.0,
+      "max": 212.0
+    }
+  },
+  {
+    "id": "jam-gg-2021-059",
+    "year": 2021,
+    "questionNumber": 59,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "In the uvavorite garnet (Ca3+2Cr2+3Si3+4O12), Ca is in cubic coordination, Cr is in octahedral coordination and Si is in tetrahedral coordination. The electrostatic bond strength of the Ca2+ central ion is _______. (Round off to two decimal places).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q059.webp",
+    "sourcePages": [
+      17
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Mineral chemistry",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 0.25,
+      "max": 0.25
+    }
+  },
+  {
+    "id": "jam-gg-2021-060",
+    "year": 2021,
+    "questionNumber": 60,
+    "section": "C",
+    "type": "NAT",
+    "marks": 2,
+    "questionText": "In a structurally controlled fluvial setting, an asymmetric flight of river terraces T1, T2, T3 shown in the figure was sampled at location L1. The age of the sample at L1 was 30 ka (kiloyears). Assuming that the terraces were formed entirely due to deformation related uplift, the average uplift rate in the past 30 ka in the region was _______________ mm/yr. (Answer in integer).",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2021/q060.webp",
+    "sourcePages": [
+      17
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Fluvial processes",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": {
+      "min": 10.0,
+      "max": 10.0
+    }
+  }
+]

@@ -1,0 +1,1166 @@
+[
+  {
+    "id": "jam-gg-2006-001",
+    "year": 2006,
+    "questionNumber": 1,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "phyllosilicates, the tetrahedral cation to oxygen ratio is",
+    "options": {
+      "A": "1 : 2",
+      "B": "1 : 3",
+      "C": "2 : 5",
+      "D": "4 : 11"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q001.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Mineral chemistry",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-002",
+    "year": 2006,
+    "questionNumber": 2,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Which one of the following groups of organisms belongs to terrestrial / fresh-water environment?",
+    "options": {
+      "A": "Echinoids",
+      "B": "Brachiopods",
+      "C": "Corals",
+      "D": "Pulmonate gastropods"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q002.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Fossil identification",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-003",
+    "year": 2006,
+    "questionNumber": 3,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "A hill face slopes at an angle 40o due east. The joint set most likely to cause landslide is the one dipping at",
+    "options": {
+      "A": "20o due west",
+      "B": "30o due east",
+      "C": "60o due east",
+      "D": "65o due south-east"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q003.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Engineering geology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-004",
+    "year": 2006,
+    "questionNumber": 4,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Octahedron and Tetrahedron both have the same symbol {111}. The difference between the two in symmetry is",
+    "options": {
+      "A": "3 2/m and 2/m 3",
+      "B": "4/m 3 2/m and 4 3 m",
+      "C": "4 2 m and 4/m 2/m 2/m",
+      "D": "4 and 4 2 m"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q004.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Crystallography",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-005",
+    "year": 2006,
+    "questionNumber": 5,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The orthopyroxene – clinopyroxene – plagioclase mineral assemblage in metabasic rocks is diagnostic of",
+    "options": {
+      "A": "granulite facies",
+      "B": "amphibolite facies",
+      "C": "eclogite facies",
+      "D": "greenschist facies"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q005.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Rocks and their origins",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-006",
+    "year": 2006,
+    "questionNumber": 6,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The optical indicatrix of garnet is",
+    "options": {
+      "A": "prolate",
+      "B": "oblate",
+      "C": "sphere",
+      "D": "triaxial ellipsoid"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q006.webp",
+    "sourcePages": [
+      2
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Optical mineralogy",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-007",
+    "year": 2006,
+    "questionNumber": 7,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Match the following Group I Group II (P) Micraster (1) Trilobite (Q) Phacops (2) Dinosaur (R) Equus (3) Mammal (S) Barappasaurus (4) Echinoid",
+    "options": {
+      "A": "P – 1 Q – 2 R – 3 S – 4",
+      "B": "P – 2 Q – 1 R – 4 S – 3",
+      "C": "P – 3 Q – 4 R – 2 S – 1",
+      "D": "P – 4 Q – 1 R – 3 S – 2"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q007.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-008",
+    "year": 2006,
+    "questionNumber": 8,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "In clastic sedimentary rocks, grains ranging in size from 0.0625 mm to 2.0 mm are called",
+    "options": {
+      "A": "granule",
+      "B": "sand",
+      "C": "silt",
+      "D": "clay"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q008.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Sedimentary petrology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-009",
+    "year": 2006,
+    "questionNumber": 9,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Acme zone indicates the",
+    "options": {
+      "A": "range of a fossil species",
+      "B": "absence of a fossil species",
+      "C": "maximum abundance of a fossil species",
+      "D": "migration of a fossil species"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q009.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Stratigraphic relationships",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-010",
+    "year": 2006,
+    "questionNumber": 10,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Which one of the following sedimentary features can be used to determine the unidirectional palaeocurrent?",
+    "options": {
+      "A": "Asymmetrical ripple marks",
+      "B": "Symmetrical ripple marks",
+      "C": "Parting lineation",
+      "D": "Load cast"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q010.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Sedimentary petrology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-011",
+    "year": 2006,
+    "questionNumber": 11,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Match the following Group I Group II (P) plutonic rocks 1. sanidine (Q) subduction zone 2. stishovite (R) impact crater 3. microcline (S) volcanic rocks 4. jadeite",
+    "options": {
+      "A": "P – 2 Q – 3 R – 4 S – 1",
+      "B": "P – 3 Q – 1 R – 2 S – 4",
+      "C": "P – 4 Q – 1 R – 2 S – 3",
+      "D": "P – 3 Q – 4 R – 2 S – 1"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q011.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Igneous petrology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-012",
+    "year": 2006,
+    "questionNumber": 12,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The feldspathoid present in phonolite is",
+    "options": {
+      "A": "nepheline",
+      "B": "sanidine",
+      "C": "kalsilite",
+      "D": "albite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q012.webp",
+    "sourcePages": [
+      3
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Rocks and their origins",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-013",
+    "year": 2006,
+    "questionNumber": 13,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Match the following Group I Group II (P) braid bars (1) wind (Q) moraines (2) riverine (R) barchans (3) marine (S) atoll (4) glacial",
+    "options": {
+      "A": "P – 1 Q – 2 R – 3 S – 4",
+      "B": "P – 2 Q – 4 R – 1 S – 3",
+      "C": "P – 4 Q – 2 R – 3 S – 1",
+      "D": "P – 3 Q – 4 R – 1 S – 2"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q013.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Fluvial processes",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-014",
+    "year": 2006,
+    "questionNumber": 14,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The presence of pillow structures in igneous rocks is indicative of",
+    "options": {
+      "A": "layered basic intrusion",
+      "B": "subaerial volcanism",
+      "C": "submarine volcanism",
+      "D": "shield volcanism"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q014.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Igneous petrology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-015",
+    "year": 2006,
+    "questionNumber": 15,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Mesas are common in the",
+    "options": {
+      "A": "Eastern Ghats granulite belt",
+      "B": "Himalayan mountain range",
+      "C": "Deccan Traps",
+      "D": "Dharwar greenstone belt"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q015.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Landforms and surface processes",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-016",
+    "year": 2006,
+    "questionNumber": 16,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Chromite deposits result from",
+    "options": {
+      "A": "early magmatic dissemination",
+      "B": "early magmatic segregation",
+      "C": "early magmatic injection",
+      "D": "late magmatic residual fluid injection"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q016.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Ore deposits",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-017",
+    "year": 2006,
+    "questionNumber": 17,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "In a normal stratigraphic sequence, erosion can sometimes expose older rocks within younger rocks. Such exposures are called",
+    "options": {
+      "A": "inlier",
+      "B": "window",
+      "C": "outlier",
+      "D": "klippe"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q017.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Geological time scale",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-018",
+    "year": 2006,
+    "questionNumber": 18,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The largest known kyanite deposit in the world is in",
+    "options": {
+      "A": "Jharkhand",
+      "B": "Bihar",
+      "C": "Assam",
+      "D": "Tamil Nadu"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q018.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Ore deposits",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-019",
+    "year": 2006,
+    "questionNumber": 19,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Match the following Group I Group II (P) Lameta Formation (1) Elephas (Q) Raniganj Formation (2) Glossopteris (R) Pinjor Formation (3) Titanosaurus (S) Umaria Marine Beds (4) Productus",
+    "options": {
+      "A": "P – 4 Q – 1 R – 2 S – 3",
+      "B": "P – 1 Q – 3 R – 4 S – 2",
+      "C": "P – 2 Q – 1 R – 3 S – 4",
+      "D": "P – 3 Q – 2 R – 1 S – 4"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q019.webp",
+    "sourcePages": [
+      4
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Indian stratigraphy",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-020",
+    "year": 2006,
+    "questionNumber": 20,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Ophiolitic mélange is characteristic of",
+    "options": {
+      "A": "Lesser Himalaya",
+      "B": "Higher Himalaya",
+      "C": "Outer Himalaya",
+      "D": "Indus Suture Zone"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q020.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Earth systems",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-021",
+    "year": 2006,
+    "questionNumber": 21,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The angle between the “Y” vibration direction and the optic axis of a monoclinic mineral is",
+    "options": {
+      "A": "0o",
+      "B": "45o",
+      "C": "90o",
+      "D": "102o"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q021.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Optical mineralogy",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-022",
+    "year": 2006,
+    "questionNumber": 22,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Identify the incorrect pair",
+    "options": {
+      "A": "Lithostratigraphy - Formation",
+      "B": "Biostratigraphy - Interval Zone",
+      "C": "Chronostratigraphy - Series",
+      "D": "Geochronology - System"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q022.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Stratigraphic relationships",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-023",
+    "year": 2006,
+    "questionNumber": 23,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "On a Survey of India toposheet number 53 J/3, a distance of four centimeters between two points represents an actual ground distance of",
+    "options": {
+      "A": "1 km",
+      "B": "2 km",
+      "C": "8 km",
+      "D": "16 km"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q023.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Hydrogeology",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-024",
+    "year": 2006,
+    "questionNumber": 24,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "A rock that is porous but not permeable is",
+    "options": {
+      "A": "sandstone",
+      "B": "siltstone",
+      "C": "shale",
+      "D": "marble"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q024.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Hydrogeology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-025",
+    "year": 2006,
+    "questionNumber": 25,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The upper mantle of the earth is composed largely of",
+    "options": {
+      "A": "peridotite",
+      "B": "gabbro",
+      "C": "mafic granulite",
+      "D": "eclogite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q025.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Geophysics",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-026",
+    "year": 2006,
+    "questionNumber": 26,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Refer to the geological map, which shows the development of a metamorphic aureole around a granite intrusion in a sedimentary sequence. Which one of the following combinations of rocks exposed at locations X, Y and Z is correct? X Y Z",
+    "options": {
+      "A": "marble quartzite hornfels",
+      "B": "quartzite hornfels marble",
+      "C": "hornfels quartzite marble",
+      "D": "marble hornfels quartzite"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q026.webp",
+    "sourcePages": [
+      5
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Geological maps and sections",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-027",
+    "year": 2006,
+    "questionNumber": 27,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Match the following Group I Group II (P) Oil (1) Bokaro (Q) Coal (2) Zawar (R) Lead – zinc (3) Jamar Kotra (S) Phosphate (4) Ankleshwar",
+    "options": {
+      "A": "P – 1 Q – 3 R – 2 S – 4",
+      "B": "P – 2 Q – 4 R – 3 S – 1",
+      "C": "P – 4 Q – 1 R – 3 S – 2",
+      "D": "P – 4 Q – 1 R – 2 S – 3"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q027.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Fuels",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-028",
+    "year": 2006,
+    "questionNumber": 28,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Which one of the following series of rock formations is arranged in the correct stratigraphic order (i.e. from older to younger) ?",
+    "options": {
+      "A": "Malani volcanics - Panjal volcanics – Rajmahal volcanics – Deccan volcanics",
+      "B": "Dhokpathan – Tatrot – Boulder Conglomerate – Pinjor",
+      "C": "Uttatur – Ariyalur – Niniyur – Trichinopoly",
+      "D": "Talchir – Panchet – Damuda – Mahadeva"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q028.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Indian stratigraphy",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-029",
+    "year": 2006,
+    "questionNumber": 29,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "Match the following Group I Group II (P) Plunging antiform (Q) Plunging synform (R) Recumbent fold (S) Reclined fold",
+    "options": {
+      "A": "P – 1 Q – 2 R – 3 S – 4",
+      "B": "P – 2 Q – 1 R – 4 S – 3",
+      "C": "P – 3 Q – 4 R – 1 S – 2",
+      "D": "P – 4 Q – 3 R – 2 S – 1"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q029.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Folds",
+    "difficulty": "Medium",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-030",
+    "year": 2006,
+    "questionNumber": 30,
+    "section": "Objective",
+    "type": "MCQ",
+    "marks": 3,
+    "questionText": "The method applied for isotope dating of the Holocene rocks involves",
+    "options": {
+      "A": "K – Ar",
+      "B": "C14",
+      "C": "U – Pb",
+      "D": "Rb - Sr"
+    },
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q030.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Geochronology",
+    "difficulty": "Easy",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-031",
+    "year": 2006,
+    "questionNumber": 31,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "the following with neat sketches (a) (i) What is a meandering stream ? (3) (ii) Indicate the sites of erosion and deposition in it. (3+3) (b) How is an oxbow lake formed? (6)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q031.webp",
+    "sourcePages": [
+      6
+    ],
+    "imageIncludesText": true,
+    "topic": "Geomorphology",
+    "subtopic": "Fluvial processes",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-032",
+    "year": 2006,
+    "questionNumber": 32,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) A mineral belonging to the hexagonal crystal system is optically negative with principal indices of refraction 1.486 and 1.658. Answer the following. (i) What is the maximum birefringence of the mineral? (3) (ii) Giving reason, state the value of nω ? (3) (b) (i) Draw and label the interference figure of the above mineral for orientation perpendicular to the c – axis. Show vibration directions of the ordinary and extraordinary rays in all the quadrants. (3+3) (ii) Which three optical properties do you study in section parallel to (010) of a monoclinic crystal? (3)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q032.webp",
+    "sourcePages": [
+      6,
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Optical mineralogy",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-033",
+    "year": 2006,
+    "questionNumber": 33,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) (i) What is an aquifer ? (3) (ii) Define the term ‘water table’. (3) (iii) Draw a neat, labeled sketch to show perched water table (3) (b) (i) Define a confined aquifer. (3) (ii) Define an aquifuge. (3)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q033.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Applied Geology",
+    "subtopic": "Hydrogeology",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-034",
+    "year": 2006,
+    "questionNumber": 34,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) (i) Draw a labeled diagram to show the earth’s ‘S-wave shadow zone’. (6) (ii) Mention its significance. (3) (b) Name the submarine mechanisms that can trigger a ‘Tsunami’. (6)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q034.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Geophysics",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-035",
+    "year": 2006,
+    "questionNumber": 35,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "The map below shows the outcrop pattern of a folded sequence of beds A, B, C and D. Also shown is the projected cross bed in the north-western part of the map. (a) (i) Interpret the structure. (6) (ii) Locate the possible hinge zone on the map, and give justification. (3) (b) Draw a section along X-Y and establish the stratigraphic sequence, based on the assumption that there is no stratigraphic inversion of strata. (3+3)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q035.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Folds",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-036",
+    "year": 2006,
+    "questionNumber": 36,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "The geological map shows the outcrop pattern of the first appearance of mineral/mineral assemblage in metamorphic rocks of fixed bulk composition. Answer the following questions. (a) (i) What is the protolith of these rocks? (3) (ii) What are these lines called? (3) (iii) Name a model metamorphic reaction, which produces K-feldspar-sillimanite assemblage. (3) (b) (i) Name the metamorphic facies series and the tectonic setting, which explain the occurrence of these minerals. (3) (ii) Can garnet reappear in any other part of the metamorphic sequence? Justify. (3)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q036.webp",
+    "sourcePages": [
+      7
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Geological maps and sections",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-037",
+    "year": 2006,
+    "questionNumber": 37,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "The cross-section below shows the relationship between different igneous features. Also shown are the igneous textures related to some of these igneous features. (a) (i) Name the igneous features in locales B, C and D. (3) (ii) Identify the igneous textures in A and B. (3) (iii) Name the rocks at A, B and D. (3) (b) What causes textural variation in rocks A, B and D? (6)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q037.webp",
+    "sourcePages": [
+      7,
+      8
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Igneous petrology",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-038",
+    "year": 2006,
+    "questionNumber": 38,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "Study the isobaric binary phase diagram of NaAlSiO4 - SiO2 given below and answer the following questions. (i) Find out the mineral assemblages in A, B, C, D, and the line Y and composition X. (9) (ii) Using this diagram, explain why nepheline and quartz do not co-exist in nepheline syenite. (6)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q038.webp",
+    "sourcePages": [
+      8
+    ],
+    "imageIncludesText": true,
+    "topic": "Petrology",
+    "subtopic": "Phase equilibria",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-039",
+    "year": 2006,
+    "questionNumber": 39,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "Name the three main suture types found in ammonoid cephalopods, and give labeled diagrams for each. (3+3+3) (b) (i) How does a brachiopod shell differ from a pelecypod shell with respect to the valve size and the plane of symmetry? (3) (ii) Name one formation known for yielding late Cretaceous dinosaurs in India. (3)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q039.webp",
+    "sourcePages": [
+      8
+    ],
+    "imageIncludesText": true,
+    "topic": "Palaeontology",
+    "subtopic": "Invertebrate palaeontology",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-040",
+    "year": 2006,
+    "questionNumber": 40,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "Name the following (i) Precambrian basement underlying the Proterozoic succession in the Aravalli belt. (3) (ii) Early Cretaceous continental flood basalts in Peninsular India. (3) (iii) Youngest formation of the Siwalik Group. (3) (b) Name the following (i) Any three chronostratigraphic units and their corresponding geochronologic equivalents. (3) (ii) The three successive tectonic divisions of the Himalaya starting from the southernmost division. (3)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q040.webp",
+    "sourcePages": [
+      8
+    ],
+    "imageIncludesText": true,
+    "topic": "Stratigraphy",
+    "subtopic": "Geological time scale",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-041",
+    "year": 2006,
+    "questionNumber": 41,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(i) Why does a SiO4 tetrahedra never share edges or faces with its neighbouring tetrahedra ? (3) (ii) Why does a five -, seven - or ten - fold symmetry not exist in crystals? (3) (iii) Deduce the H-M symbol from the stereogram given below. (3) b) (i) State three reasons that can cause twinning in minerals. (3) (ii) What is a twin law? (3)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q041.webp",
+    "sourcePages": [
+      9
+    ],
+    "imageIncludesText": true,
+    "topic": "Mineralogy",
+    "subtopic": "Crystallography",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-042",
+    "year": 2006,
+    "questionNumber": 42,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(i) What is sublimation process? (ii) What are stockwork and saddle reef ore deposits? (iii) Name at least three common surface mining methods. (3+3+3) b) (i) What are eluvial placer deposits? (3) (ii) Name any two lignite deposits of India. (3)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q042.webp",
+    "sourcePages": [
+      9
+    ],
+    "imageIncludesText": true,
+    "topic": "Economic Geology",
+    "subtopic": "Fuels",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-043",
+    "year": 2006,
+    "questionNumber": 43,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) Define (i) throw and heave of a fault. (ii) disconformity and nonconformity . (3+3) (b) A sequence of beds A, B and C dipping due west, is affected by a vertical strike fault with downthrown block to the east. If the fault is passing through the western- most bed, show the effect of faulting and erosion on the outcrop pattern through block diagrams. (9)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q043.webp",
+    "sourcePages": [
+      9
+    ],
+    "imageIncludesText": true,
+    "topic": "Structural Geology",
+    "subtopic": "Faults and shear zones",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  },
+  {
+    "id": "jam-gg-2006-044",
+    "year": 2006,
+    "questionNumber": 44,
+    "section": "Descriptive",
+    "type": "Written",
+    "marks": 15,
+    "questionText": "(a) Draw a labeled diagram to show three major plate boundaries. (3+3+3) (b) Mention the four evidences for continental drift. (6)",
+    "options": null,
+    "hasImage": true,
+    "imageUrl": "/images/questions/2006/q044.webp",
+    "sourcePages": [
+      9
+    ],
+    "imageIncludesText": true,
+    "topic": "The Planet Earth",
+    "subtopic": "Plate tectonics",
+    "difficulty": "Hard",
+    "explanation": null,
+    "explanationStatus": "Pending",
+    "transcription": "PDF",
+    "correctAnswer": null
+  }
+]
